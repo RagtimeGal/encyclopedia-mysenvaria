@@ -1,5 +1,5 @@
 ---
-title: "Lore Ledger 4.26"
+title: "Lore Ledger 26.04"
 enableToc: true
 tags:
   - topic/meta/ledger
@@ -15,7 +15,7 @@ ledger_data:
 > [!example|callout-ledger] [[Meta/Meta|Meta]] || Lore Ledger #13!
 > This article serves as a brief changelog and project update announcement for the *Mysenvaria*.
 >
-> ... [[Meta/Ledgers/Ledger 46.2025|Lore Ledger 46.25]], **Lore Ledger 4.26**, [[Meta/Ledgers/Ledger 10.2026|Lore Ledger 10.26]] ...
+> ... [[Meta/Ledgers/Ledger 25.46|Lore Ledger 46.25]], **Lore Ledger 4.26**, [[Meta/Ledgers/Ledger 26.10|Lore Ledger 10.26]] ...
 
 This week the previous push-program which generated the Index of Articles by Status has been replaced with a far more complex and robust program which now generates all Indexes across the Encyclopedia! For the sake of simplicity I'm only listing edited pages which did not have to do with the introduction of this new automated system.
 

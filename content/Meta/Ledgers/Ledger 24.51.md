@@ -1,5 +1,5 @@
 ---
-title: "Lore Ledger 51.24"
+title: "Lore Ledger 24.51"
 enableToc: true
 tags:
   - topic/meta/ledger
@@ -15,7 +15,7 @@ ledger_data:
 > [!example|callout-ledger] [[Meta/Meta|Meta]] || Lore Ledger #5!
 > This article serves as a brief changelog and project update announcement for the *Mysenvaria*.
 >
-> ... [[Meta/Ledgers/Ledger 50.2024|Lore Ledger 50.24]], **Lore Ledger 51.24**, [[Meta/Ledgers/Ledger 2.2025|Lore Ledger 2.25]] ...
+> ... [[Meta/Ledgers/Ledger 24.50|Lore Ledger 50.24]], **Lore Ledger 51.24**, [[Meta/Ledgers/Ledger 25.02|Lore Ledger 2.25]] ...
 
 Welcome to the fifth ledger! Work on the history of the God-War has been going smoothed and progressed nicely. The timeline of the war has been squished down from nearly 600 years to only 178. There is a brand new section of indexes in the History topic, the centuries and decades which can be more properly explored using the Timeline page. Though they are empty at the moment the pages related to the God-War portion of history (BT (Before Treaty)) should be filled and completed alongside the God-War History project.
 # Project Updates

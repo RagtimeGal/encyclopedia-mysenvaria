@@ -1,5 +1,5 @@
 ---
-title: "Lore Ledger 47.24"
+title: "Lore Ledger 24.47"
 enableToc: true
 tags:
   - topic/meta/ledger
@@ -15,7 +15,7 @@ ledger_data:
 > [!example|callout-ledger] [[Meta/Meta|Meta]] || Lore Ledger #2!
 > This article serves as a brief changelog and project update announcement for the *Mysenvaria*.
 >
-> ... [[Meta/Ledgers/Ledger 46.2024|Lore Ledger 46.24]], **Lore Ledger 47.24**, [[Meta/Ledgers/Ledger 48.2024|Lore Ledger 48.24]] ...
+> ... [[Meta/Ledgers/Ledger 24.46|Lore Ledger 46.24]], **Lore Ledger 47.24**, [[Meta/Ledgers/Ledger 24.48|Lore Ledger 48.24]] ...
 
 Another week another Lore Ledger for the Encyclopedia! This week didn't see many edits to the text across the Encyclopedia, though there was plenty of progress regarding the foundational aspects of the setting. A notable change across the Encyclopedia is the renaming of mythril, now known as [[Encyclopedia Mysenvaria/Science/Phenomena/Limn|limn]]. Mythril was always a temporary name, and I believe limn fits the material much better.
 # Project Updates

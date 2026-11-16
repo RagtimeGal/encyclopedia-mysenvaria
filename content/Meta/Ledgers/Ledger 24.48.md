@@ -1,5 +1,5 @@
 ---
-title: "Lore Ledger 48.24"
+title: "Lore Ledger 24.48"
 enableToc: true
 tags:
   - topic/meta/ledger
@@ -15,7 +15,7 @@ ledger_data:
 > [!example|callout-ledger] [[Meta/Meta|Meta]] || Lore Ledger #3!
 > This article serves as a brief changelog and project update announcement for the *Mysenvaria*.
 >
-> ... [[Meta/Ledgers/Ledger 47.2024|Lore Ledger 47.24]], **Lore Ledger 48.24**, [[Meta/Ledgers/Ledger 50.2024|Lore Ledger 50.24]] ...
+> ... [[Meta/Ledgers/Ledger 24.47|Lore Ledger 47.24]], **Lore Ledger 48.24**, [[Meta/Ledgers/Ledger 24.50|Lore Ledger 50.24]] ...
 
 Welcome to the third Lore Ledger. Not many changes have been made to the Encyclopedia, though there has been progress on the climate. Unfortunately, due to limited free time, the climate project has not met its deadline. Though it should be done some time in the following week.
 # Project Updates

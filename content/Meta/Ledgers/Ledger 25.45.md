@@ -1,5 +1,5 @@
 ---
-title: "Lore Ledger 45.25"
+title: "Lore Ledger 25.45"
 enableToc: true
 tags:
   - topic/meta/ledger
@@ -15,7 +15,7 @@ ledger_data:
 > [!example|callout-ledger] [[Meta/Meta|Meta]] || Lore Ledger #11!
 > This article serves as a brief changelog and project update announcement for the *Mysenvaria*.
 >
-> ... [[Meta/Ledgers/Ledger 38.2025|Lore Ledger 38.25]], **Lore Ledger 45.25**, [[Meta/Ledgers/Ledger 46.2025|Lore Ledger 46.25]] ...
+> ... [[Meta/Ledgers/Ledger 25.38|Lore Ledger 38.25]], **Lore Ledger 45.25**, [[Meta/Ledgers/Ledger 25.46|Lore Ledger 46.25]] ...
 
 | **Type of Edit**                                                                                           | List of Pages                                                                           |
 | ---------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |

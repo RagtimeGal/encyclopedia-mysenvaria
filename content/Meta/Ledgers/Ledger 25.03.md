@@ -1,5 +1,5 @@
 ---
-title: "Lore Ledger 3.25"
+title: "Lore Ledger 25.03"
 enableToc: true
 tags:
   - topic/meta/ledger
@@ -15,7 +15,7 @@ ledger_data:
 > [!example|callout-ledger] [[Meta/Meta|Meta]] || Lore Ledger #7!
 > This article serves as a brief changelog and project update announcement for the *Mysenvaria*.
 >
-> ... [[Meta/Ledgers/Ledger 2.2025|Lore Ledger 2.25]], **Lore Ledger 3.25**, [[Meta/Ledgers/Ledger 17.2025|Lore Ledger 17.25]] ...
+> ... [[Meta/Ledgers/Ledger 25.02|Lore Ledger 2.25]], **Lore Ledger 3.25**, [[Meta/Ledgers/Ledger 25.17|Lore Ledger 17.25]] ...
 
 Welcome to the seventh Lore Ledger. This week saw a lot of progress towards the God-War history goal. Though I don't believe it will be complete 'on-time'. I am debating the removal of project deadlines in favor of less tangible but more achievable goals? As it stands the deadlines are more of a hinderance.
 # Project Updates
