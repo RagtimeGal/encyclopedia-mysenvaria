@@ -15,7 +15,7 @@ ledger_data:
 > [!example|callout-ledger] [[Meta/Meta|Meta]] || Lore Ledger #8!
 > This article serves as a brief changelog and project update announcement for the *Mysenvaria*.
 >
-> ... [[Meta/Ledgers/Ledger 25.03|Lore Ledger 3.25]], **Lore Ledger 17.25**, [[Meta/Ledgers/Ledger 25.34|Lore Ledger 34.25]] ...
+> ... [[Meta/Ledgers/Ledger 25.03|Lore Ledger 25.03]], **Lore Ledger 25.17**, [[Meta/Ledgers/Ledger 25.34|Lore Ledger 25.34]] ...
 
 Long time no see? I've decided to update Lore Ledgers to improve my morale. They now serve simply as weekly changelogs, instead of 'progress trackers'.
 ## Added

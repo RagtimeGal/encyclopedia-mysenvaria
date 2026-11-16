@@ -15,7 +15,7 @@ ledger_data:
 > [!example|callout-ledger] [[Meta/Meta|Meta]] || Lore Ledger #4!
 > This article serves as a brief changelog and project update announcement for the *Mysenvaria*.
 >
-> ... [[Meta/Ledgers/Ledger 24.48|Lore Ledger 48.24]], **Lore Ledger 50.24**, [[Meta/Ledgers/Ledger 24.51|Lore Ledger 51.24]] ...
+> ... [[Meta/Ledgers/Ledger 24.48|Lore Ledger 24.48]], **Lore Ledger 24.50**, [[Meta/Ledgers/Ledger 24.51|Lore Ledger 24.51]] ...
 
 Welcome to the fourth ledger, though we happened to skip one last week! In the last two weeks the climate of Mysenvar has been complete, although most of the pages relating to the climate remain blank. I am not quite happy with the climate, though I am considering it complete, I'm placing my focus on the God-War era at the moment and when I am happy with the history of the God-War I will return to the climate before moving on to the Post-War era.
 # Project Updates

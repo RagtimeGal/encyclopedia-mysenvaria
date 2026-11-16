@@ -15,7 +15,7 @@ ledger_data:
 > [!example|callout-ledger] [[Meta/Meta|Meta]] || Lore Ledger #12!
 > This article serves as a brief changelog and project update announcement for the *Mysenvaria*.
 >
-> ... [[Meta/Ledgers/Ledger 25.45|Lore Ledger 45.25]], **Lore Ledger 46.25**, [[Meta/Ledgers/Ledger 26.04|Lore Ledger 4.26]] ...
+> ... [[Meta/Ledgers/Ledger 25.45|Lore Ledger 25.45]], **Lore Ledger 25.46**, [[Meta/Ledgers/Ledger 26.04|Lore Ledger 26.04]] ...
 
 This week a new push-program has been added to the Encyclopedia which fills out the decade pages based off of year information in the YAML metadata of pages! This program may see some minor edits in future ledgers.
 

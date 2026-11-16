@@ -463,6 +463,7 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - Terbium Isotopes Star
 - Thallium Isotopes Star
 - [[Encyclopedia Mysenvaria/History/God-War Era/First Death|The First Death]]
+- [[Encyclopedia Mysenvaria/Geography/Abstract Features/The Quadrants|The Quadrants]]
 - Third Carbon Molecules Star
 - Third Elemental States Star
 - Third Generation Rocks Star
@@ -565,7 +566,6 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[Encyclopedia Mysenvaria/Science/Models/Food Chain|Food Chain]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Star Systems/Forever Alone|Forever Alone]]
 - [[Encyclopedia Mysenvaria/Science/Models/Formation Theory|Formation Theory]]
-- [[Encyclopedia Mysenvaria/Geography/Abstract Features/Four Quadrants|Four Quadrants]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Frontier Beyond|Frontier Beyond]]
 - [[Meta/Templates/Arts/Games Template|Games Template]]
 - [[Encyclopedia Mysenvaria/Science/Branches/Genetics|Genetics]]
@@ -746,7 +746,6 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[Encyclopedia Mysenvaria/Science/Phenomena/Ice Sheets|Ice Sheets]]
 - [[Encyclopedia Mysenvaria/Biology/Organs/Immune System|Immune System]]
 - [[Encyclopedia Mysenvaria/Geography/Natural Features/Inland Sea|Inland Sea]]
-- [[Encyclopedia Mysenvaria/Geography/Abstract Features/Inner Circle|Inner Circle]]
 - [[Encyclopedia Mysenvaria/Science/Technologies/Instruments|Instruments]]
 - [[Encyclopedia Mysenvaria/History/Modern Era/Iridium Experiments|Irididum Experiments]]
 - [[Encyclopedia Mysenvaria/Science/Phenomena/Island|Island]]
@@ -792,7 +791,6 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[Encyclopedia Mysenvaria/Science/Phenomena/Organisms of Mass Destruction|Organisms of Mass Destruction]]
 - [[Meta/Templates/Culture/Organization Template|Organization Template]]
 - [[Encyclopedia Mysenvaria/Science/Technologies/Orrery|Orrery]]
-- [[Encyclopedia Mysenvaria/Geography/Abstract Features/Outer Ring|Outer Ring]]
 - [[Encyclopedia Mysenvaria/Science/Branches/Paleontology|Paleontology]]
 - [[Meta/Templates/Arts/Performative Arts Template|Performance Template]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Phenomena Gods|Phenomena Gods]]
@@ -851,6 +849,12 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[Encyclopedia Mysenvaria/Culture/Occupations & Crafts/Wizard|Wizard]]
 - [[Encyclopedia Mysenvaria/Science/Technologies/Writing|Writing]]
 - [[Encyclopedia Mysenvaria/Science/Branches/Zoology|Zoology]]
+## idea
+- [[Encyclopedia Mysenvaria/Science/Phenomena/Soils|Soils]]
+## outdated
+- [[Encyclopedia Mysenvaria/Science/Branches/Astronomy|Astronomy]]
+- [[Encyclopedia Mysenvaria/Science/Phenomena/Organisms|Organisms]]
+- [[Encyclopedia Mysenvaria/Science/Phenomena/Sophonts|Sophonts]]
 ## stub
 - [[Encyclopedia Mysenvaria/Culture/Beliefs/Afterlife|Afterlife]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Afterlife System/Afterlife Star|Afterlife Star]]
@@ -862,7 +866,6 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[Encyclopedia Mysenvaria/Geography/Stars/Star Systems/Apology System|Apology System]]
 - [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Arctic Squid|Arctic Squid]]
 - [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Arm-wrestling Crab|Arm-wrestling Crab]]
-- [[Encyclopedia Mysenvaria/Science/Branches/Astronomy|Astronomy]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Carbonprint|Carbonprint]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Census System/Census Star|Census Star]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Star Systems/Census System|Census System]]
@@ -946,9 +949,7 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[Encyclopedia Mysenvaria/Geography/Stars/Star Systems/Relatives Star System|Relatives Star System]]
 - [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Screaming Butterflies|Screaming Butterflies]]
 - [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Snake Bird|Snake Bird]]
-- [[Encyclopedia Mysenvaria/Science/Phenomena/Soils|Soils]]
 - [[Encyclopedia Mysenvaria/Culture/Events & Holidays/Solstice|Solstice]]
-- [[Encyclopedia Mysenvaria/Science/Phenomena/Sophonts|Sophonts]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Spatial Act|Spatial Act]]
 - [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Stacking Birds|Stacking Birds]]
 - [[Encyclopedia Mysenvaria/Biology/Organisms/Plants/Summoning Grass|Summoning Grass]]
@@ -977,8 +978,9 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[Encyclopedia Mysenvaria/Geography/Abstract Features/Harmony Line|Harmony Line]]
 - [[Encyclopedia Mysenvaria/Geography/Abstract Features/Heaven|Heaven]]
 - [[Encyclopedia Mysenvaria/History/History|History]]
+- [[Encyclopedia Mysenvaria/Geography/Abstract Features/Inner Circle|Inner Circle]]
 - [[Encyclopedia Mysenvaria/Science/Phenomena/Oceanic Circulation|Oceanic Circulation]]
-- [[Encyclopedia Mysenvaria/Science/Phenomena/Organisms|Organisms]]
+- [[Encyclopedia Mysenvaria/Geography/Abstract Features/Outer Ring|Outer Ring]]
 - [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane]]
 - [[Encyclopedia Mysenvaria/History/God-War Era/Religion During the God-War|Religion During the God-War]]
 - [[Encyclopedia Mysenvaria/Science/Science|Science]]

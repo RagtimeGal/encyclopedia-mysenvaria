@@ -15,7 +15,7 @@ ledger_data:
 > [!example|callout-ledger] [[Meta/Meta|Meta]] || Lore Ledger #1!
 > This article serves as a brief changelog and project update announcement for the *Mysenvaria*.
 >
-> ... N/A, **Lore Ledger 46.24**, [[Meta/Ledgers/Ledger 24.47|Lore Ledger 47.24]] ...
+> ... N/A, **Lore Ledger 24.46**, [[Meta/Ledgers/Ledger 24.47|Lore Ledger 24.47]] ...
 
 This is the very first Lore Ledger for the Encyclopedia Mysenvaria. Lore Ledgers are meta pages, intended to be weekly overviews of the Encyclopedia's progress and update readers on the current focus. Ledgers are meant to create clear and concise goals which I work towards over one or more weeks, with the intention of improving the quality of the Encyclopedia over time by encouraging myself to work on it weekly!
 # Project Updates

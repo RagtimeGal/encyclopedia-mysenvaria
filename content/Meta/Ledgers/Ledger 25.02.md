@@ -15,7 +15,7 @@ ledger_data:
 > [!example|callout-ledger] [[Meta/Meta|Meta]] || Lore Ledger #6!
 > This article serves as a brief changelog and project update announcement for the *Mysenvaria*.
 >
-> ... [[Meta/Ledgers/Ledger 24.51|Lore Ledger 51.24]], **Lore Ledger 2.25**, [[Meta/Ledgers/Ledger 25.03|Lore Ledger 3.25]] ...
+> ... [[Meta/Ledgers/Ledger 24.51|Lore Ledger 24.51]], **Lore Ledger 25.02**, [[Meta/Ledgers/Ledger 25.03|Lore Ledger 25.03]] ...
 
 Welcome to the sixth Lore Ledger. This time around we do have a lot to cover, though not much has happened on the pages front. I have pushed the deadline date for the current God-War project back because I am a master procrastinator, but also because the scope was larger than I had initially hoped for, including a rewrite of the entire God-War Era]page.
 # Project Updates

@@ -15,7 +15,7 @@ ledger_data:
 > [!example|callout-ledger] [[Meta/Meta|Meta]] || Lore Ledger #15!
 > This article serves as a brief changelog and project update announcement for the *Mysenvaria*.
 >
-> ... [[Meta/Ledgers/Ledger 26.10|Lore Ledger 10.26]], **Lore Ledger 12.26**, [[Meta/Ledgers/Ledger 26.36|Lore Ledger 36.26]] ...
+> ... [[Meta/Ledgers/Ledger 26.10|Lore Ledger 26.10]], **Lore Ledger 26.12**, [[Meta/Ledgers/Ledger 26.36|Lore Ledger 26.36]] ...
 
 This week pretty much every article across the entire Encyclopedia has been edited in some way.
 

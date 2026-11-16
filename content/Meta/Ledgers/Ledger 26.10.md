@@ -15,7 +15,7 @@ ledger_data:
 > [!example|callout-ledger] [[Meta/Meta|Meta]] || Lore Ledger #14!
 > This article serves as a brief changelog and project update announcement for the *Mysenvaria*.
 >
-> ... [[Meta/Ledgers/Ledger 26.04|Lore Ledger 4.26]], **Lore Ledger 10.26**, [[Meta/Ledgers/Ledger 26.12|Lore Ledger 12.26]] ...
+> ... [[Meta/Ledgers/Ledger 26.04|Lore Ledger 26.04]], **Lore Ledger 26.10**, [[Meta/Ledgers/Ledger 26.12|Lore Ledger 26.12]] ...
 
 This week the URL for the Encyclopedia has changed! As part of a larger push from myself to work on other projects the URL has changed from `https://mysenvaria.ragno.wiki` to `https://mysenvaria.ragno.studio`! If it's properly set up the prior URL should redirect to the new URL for the next year-or-so until my payment expires.
 

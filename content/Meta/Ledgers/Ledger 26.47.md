@@ -15,6 +15,6 @@ ledger_data:
 > [!example|callout-ledger] [[Meta/Meta|Meta]] || Lore Ledger #18!
 > This article serves as a brief changelog and project update announcement for the *Mysenvaria*.
 >
-> ... [[Meta/Ledgers/Ledger 26.46|Lore Ledger 46.26]], **Lore Ledger 47.26**, Upcoming ...
+> ... [[Meta/Ledgers/Ledger 26.46|Lore Ledger 26.46]], **Lore Ledger 26.47**, Upcoming ...
 
 # Changes
