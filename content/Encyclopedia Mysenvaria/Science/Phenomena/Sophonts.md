@@ -6,12 +6,12 @@ tags:
 type: article
 status:
   scope: standard
-  progress: stub
+  progress: outdated
   future: [rewrite]
 ---
 
-> [!note|callout-stub] [[Meta/Meta|Meta]] || This Article's a Stub!
-> This article provides a short overview of its topic but it needs to be more comprehensive before being considered complete. Think it's in urgent need of development? File a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
+> [!note|callout-outdated] [[Meta/Meta|Meta]] || This Article's Outdated!
+> This article is known to no longer provide a sufficiently comprehensive and up-to-date overview of its topic. Think it's in urgent need of being rewritten? File a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 
 Sophonts are seemingly living [[Encyclopedia Mysenvaria/Science/Phenomena/Organisms|organism]]-like objects capable of self-reflection which are aware of their own existence. Known sophonts are humans, [[Encyclopedia Mysenvaria/Biology/Organisms/Plants/Elven Fungus|elves]], dwarves, [[Encyclopedia Mysenvaria/Science/Phenomena/Gods|Gods]], and [[Encyclopedia Mysenvaria/Science/Phenomena/Half-Gods|Half-Gods]]. The first sophonts outside of Gods were humans. The exact mechanics of sophonce are unknown and widely debated across many [[Encyclopedia Mysenvaria/Indexes/Science/Branches/List of Scientific Branches|branches]] of [[Encyclopedia Mysenvaria/Science/Science|science]].
 # Definition

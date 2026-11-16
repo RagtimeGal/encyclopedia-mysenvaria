@@ -6,14 +6,14 @@ tags:
 type: article
 status:
   scope: standard
-  progress: wip
+  progress: outdated
   future: []
 needs:
   - graphics
 ---
 
-> [!note|callout-wip] [[Meta/Meta|Meta]] || This Article's a Work in Progress!
-> This article is currently actively in the process of being written, information it provides may not be canonical, accurate, or otherwise coherent. Think it's in urgent need of completion? File a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
+> [!note|callout-outdated] [[Meta/Meta|Meta]] || This Article's Outdated!
+> This article is known to no longer provide a sufficiently comprehensive and up-to-date overview of its topic. Think it's in urgent need of being rewritten? File a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 
 Organisms are living things, created by the [[Encyclopedia Mysenvaria/Science/Phenomena/Gods|Gods]] during the [[Encyclopedia Mysenvaria/History/God-War Era/God-War Era|God-War Era]] as a means of autonomous work. The first organism, an unknown algae-like asexual plant, was created by the [[Encyclopedia Mysenvaria/History/Biographies/Gods/Compound Gods/God of Hydrogen Cyanide|God of Hydrogen Cyanide]], documented in the [[Encyclopedia Mysenvaria/Geography/Stars/Star Systems/Plant Star System|Plant Star System]]. This creation would lead to what is known as the [[Encyclopedia Mysenvaria/History/God-War Era/Iteration Period|Iteration Period]], birthing all the organisms known across the [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane]] today. [[Encyclopedia Mysenvaria/Biology/Biology|Biology]] is the study of organisms, an umbrella science which covers a host of other sciences like [[Encyclopedia Mysenvaria/Science/Branches/Anatomy|anatomy]], [[Encyclopedia Mysenvaria/Science/Branches/Taxonomy|taxonomy]], [[Encyclopedia Mysenvaria/Science/Branches/Ecology|ecology]], [[Encyclopedia Mysenvaria/Science/Branches/Paleontology|paleontology]], and [[Encyclopedia Mysenvaria/Science/Branches/Genetics|genetics]].
 

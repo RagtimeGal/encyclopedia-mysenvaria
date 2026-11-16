@@ -42,7 +42,7 @@ needs:
 ```YAML
 status: # Status contains data used to gauge an articles lore content.
   scope: brief # The current scope of the article. Defaults to `brief`. Accepts: `brief`, `standard`, `overview`, or `generated`.
-  progress: empty # The current progress of the article. Defaults to `empty`. Accepts: `empty`, `idea`, `wip`, `stub`, or `complete`.
+  progress: empty # The current progress of the article. Defaults to `empty`. Accepts: `empty`, `idea`, `wip`, `stub`, `outdated`, or `complete`.
   future: [] # How the article may fare in the future. Can have multiple values, defaults to being empty. Accepts: `pending`, `rewrite`, or `review`.
 ```
 Status is required on articles of the types: `article`, `index`, `addendum`, `canvas`, and `template`. 
@@ -56,6 +56,7 @@ Status is required on articles of the types: `article`, `index`, `addendum`, `ca
 - `idea` articles are bare bones skeletons, they consist of disjointed notes or bullet point lists which are not coherent, canon, or accurate.
 - `wip` articles are in the process of being written.
 - `stub` articles are textually cohesive, but do not meet their intended `scope`.
+- `outdated` articles are known to have gaps in their lore which can be resolved.
 - `complete` articles are complete.
 ## Future
 - `pending` applies to articles which have known gaps in their lore but which cannot be expanded upon until the setting's lore has grown.
@@ -233,7 +234,7 @@ featured_data:
 %%
 "featured_description_example": "A short and concise description of the article's contents."
 "featured_image_example": "![[Media/Images/example.png|example.png]]"
-"fun_fact1": "A short fun fact relating to the article's contents. Should be formated to be followed by "Did you know..."."
+"fun_fact1": "A short fun fact relating to the article's contents. Should be formated to follow "Did you know..."."
 %%
 ```
 

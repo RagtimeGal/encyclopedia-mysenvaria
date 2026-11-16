@@ -348,7 +348,7 @@ def legacy_flat_view(data=None):
 # The values themselves are documented in Meta/Metadata.md (the aggregator reads
 # its allowed lists from there); these are the fallbacks and the order of the ladder.
 SCOPES = ["brief", "standard", "overview", "generated"]
-PROGRESSES = ["empty", "idea", "wip", "stub", "complete"]   # least to most finished
+PROGRESSES = ["empty", "idea", "wip", "stub", "outdated", "complete"]   # least to most finished
 FUTURES = ["pending", "rewrite", "review"]
 STATUS_DEFAULTS = {"scope": "brief", "progress": "empty", "future": []}
 # Page types that carry a `status` block (see Meta/Metadata.md).

@@ -29,11 +29,7 @@
       ],
       "when": {
         "tags": "topic/meta*"
-      },
-      "replaces": [
-        "^> \\[!abstract\\] \\[\\[Meta/Meta\\|Meta\\]\\]\\s*$"
-      ],
-      "replaces_mode": "if_applies"
+      }
     },
     {
       "id": "addendum",
@@ -46,10 +42,7 @@
       ],
       "when": {
         "type": "addendum"
-      },
-      "replaces": [
-        "\\[\\[Meta/Callouts#Addenda"
-      ]
+      }
     },
     {
       "id": "template",
@@ -64,10 +57,7 @@
       ],
       "when": {
         "type": "template"
-      },
-      "replaces": [
-        "\\[\\[Meta/Callouts#Template"
-      ]
+      }
     },
     {
       "id": "ledger",
@@ -115,10 +105,7 @@
       ],
       "when": {
         "status.progress": "empty"
-      },
-      "replaces": [
-        "\\[\\[Meta/Callouts#(Empty|Idea|WIP|Stub|Incomplete)[|\\]]"
-      ]
+      }
     },
     {
       "id": "idea",
@@ -131,10 +118,7 @@
       ],
       "when": {
         "status.progress": "idea"
-      },
-      "replaces": [
-        "\\[\\[Meta/Callouts#(Empty|Idea|WIP|Stub|Incomplete)[|\\]]"
-      ]
+      }
     },
     {
       "id": "wip",
@@ -147,10 +131,7 @@
       ],
       "when": {
         "status.progress": "wip"
-      },
-      "replaces": [
-        "\\[\\[Meta/Callouts#(Empty|Idea|WIP|Stub|Incomplete)[|\\]]"
-      ]
+      }
     },
     {
       "id": "stub",
@@ -163,10 +144,20 @@
       ],
       "when": {
         "status.progress": "stub"
-      },
-      "replaces": [
-        "\\[\\[Meta/Callouts#(Empty|Idea|WIP|Stub|Incomplete)[|\\]]"
-      ]
+      }
+    },
+    {
+      "id": "outdated",
+      "type": "note",
+      "position": "top",
+      "order": 60,
+      "title": "This Article's Outdated!",
+      "text": [
+        "This article is known to no longer provide a sufficiently comprehensive and up-to-date overview of its topic. Think it's in urgent need of being rewritten? File a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose)."
+      ],
+      "when": {
+        "status.progress": "outdated"
+      }
     },
     {
       "id": "pending",
@@ -179,10 +170,7 @@
       ],
       "when": {
         "status.future": "pending"
-      },
-      "replaces": [
-        "\\[\\[Meta/Callouts#(Pending Future|Update Needed)[|\\]]"
-      ]
+      }
     },
     {
       "id": "rewrite",
@@ -195,10 +183,7 @@
       ],
       "when": {
         "status.future": "rewrite"
-      },
-      "replaces": [
-        "\\[\\[Meta/Callouts#(Future Rewrite|Rewrite Needed)[|\\]]"
-      ]
+      }
     },
     {
       "id": "review",
@@ -211,10 +196,7 @@
       ],
       "when": {
         "status.future": "review"
-      },
-      "replaces": [
-        "\\[\\[Meta/Callouts#(Future Review|Review Needed)[|\\]]"
-      ]
+      }
     },
     {
       "id": "has-addendum",
@@ -230,10 +212,7 @@
         "type": {
           "not": "addendum"
         }
-      },
-      "replaces": [
-        "\\[\\[Meta/Callouts#Addenda"
-      ]
+      }
     },
     {
       "id": "generated",
@@ -246,10 +225,7 @@
       ],
       "when": {
         "status.scope": "generated"
-      },
-      "replaces": [
-        "\\[\\[Meta/Callouts#(Generated|Auto-Generated)[|\\]]"
-      ]
+      }
     }
   ]
 }

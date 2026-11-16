@@ -138,6 +138,18 @@ status:
 ```JSON
 "id": "stub"
 ```
+### Outdated
+```yaml
+status:
+  progress: outdated
+```
+
+> [!note] [[Meta/Meta|Meta]] || This Article's Outdated!
+> This article is known to no longer provide a sufficiently comprehensive and up-to-date overview of its topic. Think it's in urgent need of being rewritten? File a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
+
+```JSON
+"id": "outdated"
+```
 ## An Article's Future
 ### Pending Future
 ```yaml
