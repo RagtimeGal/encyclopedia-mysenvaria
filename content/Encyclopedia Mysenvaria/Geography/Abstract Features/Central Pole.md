@@ -16,10 +16,10 @@ has:
 featured_data:
   fun_facts: ["ff1"]
 callout_notes:
-  pending: "*The History header could be expanded upon as to how the Central Pole became important to sophont history. A section on the ecology surrounding the Central Pole could also be added.*"
+  pending: "*This article's history section could be expanded upon, especially in regards to the Pole's importance to later history. This article coule use a section on the ecoloy of the Pole.*"
 ---
 %%
-ff1: ... that the [[Encyclopedia Mysenvaria/Geography/Abstract Features/Central Pole|Central Pole]] is an abstract geographic feature equidistant from all points of the [[Encyclopedia Mysenvaria/Geography/Abstract Features/Edge|Edge]] which represents the absolute center of the [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane]]?
+ff1: ... that the [[Encyclopedia Mysenvaria/Geography/Abstract Features/Central Pole|Central Pole]] is an abstract geographic feature equidistant from all points of the [[Encyclopedia Mysenvaria/Geography/Abstract Features/Edge|Edge]] and represents the absolute center of the [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane]]?
 %%
 
 The Central Pole, or just the Pole, is an abstract geographic feature equidistant from all points of the [[Encyclopedia Mysenvaria/Geography/Abstract Features/Edge|Edge]] which represents the absolute center of the [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane]]. The Pole is visibly locatable via the [[Encyclopedia Mysenvaria/Geography/Stars/First Epoch Star|First Epoch Star]], which rests directly above the point and has since its creation. The Pole is an important [[Encyclopedia Mysenvaria/Geography/Geography|geographic]] reference point, serving as the center for various coordinate systems like [[Encyclopedia Mysenvaria/Geography/Abstract Features/Span & Reach|S&R]], but it is also an important scientific curiosity that explains a lot about the natural world.[^figure1]
@@ -37,4 +37,4 @@ On multiple occasions throughout the God-War, primarily during the [[Encyclopedi
 > [!abstract|callout-pending] [[Meta/Meta|Meta]] || Pending Future Development!
 > When the setting has developed further some sections of this article could be elaborated on. If you believe that the article requires urgent expansion please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 >
-> *The History header could be expanded upon as to how the Central Pole became important to sophont history. A section on the ecology surrounding the Central Pole could also be added.*
+> *This article's history section could be expanded upon, especially in regards to the Pole's importance to later history. This article coule use a section on the ecoloy of the Pole.*

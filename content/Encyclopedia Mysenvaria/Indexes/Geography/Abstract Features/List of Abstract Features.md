@@ -29,7 +29,7 @@ The following is an index of all articles describing [[Encyclopedia Mysenvaria/G
 ## E
 - [[Encyclopedia Mysenvaria/Geography/Abstract Features/Edge|Edge]]
 ## F
-- [[Encyclopedia Mysenvaria/Geography/Abstract Features/Four Quadrants|Four Quadrants]]
+- [[Encyclopedia Mysenvaria/Geography/Abstract Features/The Quadrants|The Quadrants]]
 ## H
 - [[Encyclopedia Mysenvaria/Geography/Abstract Features/Harmony Line|Harmony Line]]
 - [[Encyclopedia Mysenvaria/Geography/Abstract Features/Heaven|Heaven]]

@@ -35,7 +35,7 @@ The following is an index of all articles describing [[Encyclopedia Mysenvaria/G
 - [[Encyclopedia Mysenvaria/Geography/Natural Features/Eastern Archipelago|Eastern Archipelago]]
 - [[Encyclopedia Mysenvaria/Geography/Abstract Features/Edge|Edge]]
 ## F
-- [[Encyclopedia Mysenvaria/Geography/Abstract Features/Four Quadrants|Four Quadrants]]
+- [[Encyclopedia Mysenvaria/Geography/Abstract Features/The Quadrants|The Quadrants]]
 ## G
 - [[Encyclopedia Mysenvaria/Geography/Geography|Geography]]
 - [[Encyclopedia Mysenvaria/History/God-War Era/Geography During the God-War|Geography During the God-War]]

@@ -5,7 +5,7 @@ tags:
   - topic/science/technology
 type: article
 status:
-  scope: standard
+  scope: brief
   progress: empty
   future: []
 has:

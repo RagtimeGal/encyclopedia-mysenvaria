@@ -6,14 +6,14 @@ tags:
 type: article
 status:
   scope: brief
-  progress: stub
+  progress: idea
   future: []
 needs:
   - graphics
 ---
 
-> [!note|callout-stub] [[Meta/Meta|Meta]] || This Article's a Stub!
-> This article provides a short overview of its topic but it needs to be more comprehensive before being considered complete. Think it's in urgent need of development? File a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
+> [!note|callout-idea] [[Meta/Meta|Meta]] || This Article's an Idea!
+> This article is in early infancy and the information it provides may not be canonical, accurate, or otherwise coherent. Think it's in urgent need of cohesion? File a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 
 # History
 

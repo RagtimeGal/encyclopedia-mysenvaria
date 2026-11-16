@@ -10,7 +10,7 @@ tags:
   - topic/geography/abstract
 type: article
 status:
-  scope: standard
+  scope: brief
   progress: complete
   future: [pending]
 has:
@@ -20,7 +20,7 @@ needs:
 featured_data:
   fun_facts: ["ff1"]
 callout_notes:
-  pending: "*Could really use a section on the history of its invention and the impact it's had on science and the Plane.*"
+  pending: "*This article could use a subsection describing the history of its invention and the impact it made on the Plane.*"
 ---
 %%
 ff1: ... that [[Encyclopedia Mysenvaria/Geography/Abstract Features/Azimuth, Altitude, & Distance|azimuth, altitude, and distance]] is the most commonly used coordinate system for [[Encyclopedia Mysenvaria/Science/Technologies/Measurement|measuring]] and describing the position of [[Encyclopedia Mysenvaria/Geography/Abstract Features/Heaven|heavenly]] objects?
@@ -37,4 +37,4 @@ A position in the coordinate system is represented in the format (Azimuth°, Alt
 > [!abstract|callout-pending] [[Meta/Meta|Meta]] || Pending Future Development!
 > When the setting has developed further some sections of this article could be elaborated on. If you believe that the article requires urgent expansion please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 >
-> *Could really use a section on the history of its invention and the impact it's had on science and the Plane.*
+> *This article could use a subsection describing the history of its invention and the impact it made on the Plane.*
