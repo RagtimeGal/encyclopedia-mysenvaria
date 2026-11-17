@@ -17,7 +17,7 @@ Starscript is a complex written-only [[Encyclopedia Mysenvaria/Culture/Culture#L
 
 Starscript is the primary focus of the study of astronomy, whose practitioners look to learn the language and use it to translate true stars and create new artificial stars. Starscript is an incredibly complex language, where in-progress written verses are completely visually different than when they are finished. 
 
-In-progress star surfaces are often described as resembling waves or flames, and when complete are described as 'coming alive'. Once grammatically complete the surfaces of a star changes completely, beginning to move and 'reach' and taking on a new color.
+In-progress star surfaces are often described as resembling waves or flames, and when complete are described as 'coming alive'. Once grammatically complete the surface of a star changes completely, beginning to move and 'reach' and taking on a new color.
 
 Starscript is often transcribed by astronomers using two dimensional projections of the star's surface. These projections are standardized by various institutions to help with the efforts of translation.
 

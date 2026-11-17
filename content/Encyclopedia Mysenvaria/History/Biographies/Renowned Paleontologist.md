@@ -1,5 +1,5 @@
 ---
-title: "Renouned Paleontologist"
+title: "Renowned Paleontologist"
 enableToc: true
 tags:
   - topic/history/biography
@@ -11,7 +11,7 @@ status:
 needs:
   - infobox
 person:
-  - name: "Renouned Paleontologist"
+  - name: "Renowned Paleontologist"
     birth_date: []
     death_date: []
     major_event: false

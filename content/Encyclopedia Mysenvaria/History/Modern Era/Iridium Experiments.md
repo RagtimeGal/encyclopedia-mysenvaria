@@ -1,5 +1,5 @@
 ---
-title: "Irididum Experiments"
+title: "Iridium Experiments"
 enableToc: true
 tags:
   - topic/history/modern_era

@@ -582,7 +582,6 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - God of Astatine
 - God of Barium
 - God of Berkelium
-- God of Berylium
 - God of Beryllium
 - God of Bismuth
 - God of Bohrium
@@ -659,10 +658,10 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - God of Neon
 - God of Neptunium
 - God of Nickel
+- God of Nihonium
 - God of Niobium
 - God of Nitrogen
 - God of Nobelium
-- God of Nohonium
 - God of Oganesson
 - God of Osmium
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Elemental Gods/God of Oxygen|God of Oxygen]]
@@ -675,8 +674,8 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Phenomena Gods/Gods of Earth/God of Porous Rock|God of Porous Rock]]
 - God of Potassium
 - God of Praseodymium
-- God of Proactinium
 - God of Promethium
+- God of Protactinium
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Phenomena Gods/Gods of Earth/God of Pyrolite|God of Pyrolite]]
 - God of Radium
 - God of Radon
@@ -747,7 +746,7 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[Encyclopedia Mysenvaria/Biology/Organs/Immune System|Immune System]]
 - [[Encyclopedia Mysenvaria/Geography/Natural Features/Inland Sea|Inland Sea]]
 - [[Encyclopedia Mysenvaria/Science/Technologies/Instruments|Instruments]]
-- [[Encyclopedia Mysenvaria/History/Modern Era/Iridium Experiments|Irididum Experiments]]
+- [[Encyclopedia Mysenvaria/History/Modern Era/Iridium Experiments|Iridium Experiments]]
 - [[Encyclopedia Mysenvaria/Science/Phenomena/Island|Island]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Isotope Gods|Isotope Gods]]
 - [[Encyclopedia Mysenvaria/History/God-War Era/Iteration Period|Iteration Period]]
@@ -803,7 +802,7 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[Encyclopedia Mysenvaria/Science/Branches/Psychology|Psychology]]
 - [[Encyclopedia Mysenvaria/Science/Branches/Relatics|Relatics]]
 - [[Encyclopedia Mysenvaria/Culture/Languages/Concepts/Relationships (linguistics)|Relationships (linguistics)]]
-- [[Encyclopedia Mysenvaria/History/Biographies/Renouned Paleontologist|Renouned Paleontologist]]
+- [[Encyclopedia Mysenvaria/History/Biographies/Renowned Paleontologist|Renowned Paleontologist]]
 - [[Encyclopedia Mysenvaria/Science/Phenomena/Rift|Rift]]
 - [[Encyclopedia Mysenvaria/Science/Phenomena/Rivers|Rivers]]
 - [[Encyclopedia Mysenvaria/Culture/Occupations & Crafts/Sailor|Sailor]]
@@ -831,7 +830,7 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[Encyclopedia Mysenvaria/History/God-War Era/The Great Poleward Fog Migration|The Great Poleward Fog Migration]]
 - [[Encyclopedia Mysenvaria/Arts/Useful Arts/Literature/Non-fiction/The Mechanisms & Evolution of Starscript|The Mechanisms & Evolution of Starscript]]
 - [[Encyclopedia Mysenvaria/Arts/Useful Arts/Literature/Non-fiction/The Nature of Gods|The Nature of Gods]]
-- [[Encyclopedia Mysenvaria/Arts/Useful Arts/Literature/Non-fiction/The Phonological Directory of God's Tongues|The Phonlogical Directory of God's Tongues]]
+- [[Encyclopedia Mysenvaria/Arts/Useful Arts/Literature/Non-fiction/The Phonological Directory of God's Tongues|The Phonological Directory of God's Tongues]]
 - [[Encyclopedia Mysenvaria/Science/Branches/Theogenesis|Theogenesis]]
 - [[Encyclopedia Mysenvaria/Science/Phenomena/Tides|Tides]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Time Wizard Man|Time Wizard Man]]

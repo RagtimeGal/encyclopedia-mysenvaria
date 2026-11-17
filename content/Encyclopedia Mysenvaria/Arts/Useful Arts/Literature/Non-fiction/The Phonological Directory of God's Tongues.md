@@ -1,5 +1,5 @@
 ---
-title: "The Phonlogical Directory of God's Tongues"
+title: "The Phonological Directory of God's Tongues"
 enableToc: true
 tags:
   - topic/art/literature/non-fiction

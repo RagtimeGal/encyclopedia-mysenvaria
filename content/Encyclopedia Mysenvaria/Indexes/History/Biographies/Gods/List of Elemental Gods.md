@@ -36,7 +36,6 @@ This page serves as an index of [[Encyclopedia Mysenvaria/History/Biographies/Go
 ## B
 - God of Barium
 - God of Berkelium
-- God of Berylium
 - God of Beryllium
 - God of Bismuth
 - God of Bohrium
@@ -106,10 +105,10 @@ This page serves as an index of [[Encyclopedia Mysenvaria/History/Biographies/Go
 - God of Neon
 - God of Neptunium
 - God of Nickel
+- God of Nihonium
 - God of Niobium
 - God of Nitrogen
 - God of Nobelium
-- God of Nohonium
 ## O
 - God of Oganesson
 - God of Osmium
@@ -122,8 +121,8 @@ This page serves as an index of [[Encyclopedia Mysenvaria/History/Biographies/Go
 - God of Polonium
 - God of Potassium
 - God of Praseodymium
-- God of Proactinium
 - God of Promethium
+- God of Protactinium
 ## R
 - God of Radium
 - God of Radon

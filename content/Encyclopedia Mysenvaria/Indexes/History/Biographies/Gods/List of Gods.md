@@ -34,7 +34,6 @@ The following is an index of all [[Encyclopedia Mysenvaria/Science/Phenomena/God
 ## B
 - God of Barium
 - God of Berkelium
-- God of Berylium
 - God of Beryllium
 - God of Bismuth
 - God of Bohrium
@@ -131,10 +130,10 @@ The following is an index of all [[Encyclopedia Mysenvaria/Science/Phenomena/God
 - God of Neon
 - God of Neptunium
 - God of Nickel
+- God of Nihonium
 - God of Niobium
 - God of Nitrogen
 - God of Nobelium
-- God of Nohonium
 ## O
 - God of Oganesson
 - God of Osmium
@@ -153,8 +152,8 @@ The following is an index of all [[Encyclopedia Mysenvaria/Science/Phenomena/God
 - God of Potassium
 - God of Praseodymium
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of Past, Present, and Future|God of Present]]
-- God of Proactinium
 - God of Promethium
+- God of Protactinium
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Phenomena Gods/Gods of Earth/God of Pyrolite|God of Pyrolite]]
 ## R
 - God of Radium

@@ -34,7 +34,6 @@ This page serves as an index of lesser-[[Encyclopedia Mysenvaria/Science/Phenome
 ## B
 - God of Barium
 - God of Berkelium
-- God of Berylium
 - God of Beryllium
 - God of Bismuth
 - God of Bohrium
@@ -122,10 +121,10 @@ This page serves as an index of lesser-[[Encyclopedia Mysenvaria/Science/Phenome
 - God of Neon
 - God of Neptunium
 - God of Nickel
+- God of Nihonium
 - God of Niobium
 - God of Nitrogen
 - God of Nobelium
-- God of Nohonium
 ## O
 - God of Oganesson
 - God of Osmium
@@ -140,8 +139,8 @@ This page serves as an index of lesser-[[Encyclopedia Mysenvaria/Science/Phenome
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Phenomena Gods/Gods of Earth/God of Porous Rock|God of Porous Rock]]
 - God of Potassium
 - God of Praseodymium
-- God of Proactinium
 - God of Promethium
+- God of Protactinium
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Phenomena Gods/Gods of Earth/God of Pyrolite|God of Pyrolite]]
 ## R
 - God of Radium

@@ -10,7 +10,6 @@ aliases:
   - "God of Astatine"
   - "God of Barium"
   - "God of Berkelium"
-  - "God of Berylium"
   - "God of Beryllium"
   - "God of Bismuth"
   - "God of Bohrium"
@@ -62,7 +61,7 @@ aliases:
   - "God of Neon"
   - "God of Neptunium"
   - "God of Nickel"
-  - "God of Nohonium"
+  - "God of Nihonium"
   - "God of Niobium"
   - "God of Nitrogen"
   - "God of Nobelium"
@@ -75,7 +74,7 @@ aliases:
   - "God of Potassium"
   - "God of Praseodymium"
   - "God of Promethium"
-  - "God of Proactinium"
+  - "God of Protactinium"
   - "God of Radium"
   - "God of Radon"
   - "God of Rhenium"
@@ -228,18 +227,6 @@ subpage:
       - subject/god/elemental_god
     person:
       - name: "God of Berkelium"
-        birth_date: [-178,328]
-        major_event: false
-  - title: "God of Berylium"
-    aliases:
-      - "Berylium"
-    link: "god_of_berylium"
-    tags:
-      - topic/history/biography
-      - subject/god/lesser-god
-      - subject/god/elemental_god
-    person:
-      - name: "God of Berylium"
         birth_date: [-178,328]
         major_event: false
   - title: "God of Beryllium"
@@ -854,16 +841,16 @@ subpage:
       - name: "God of Nickel"
         birth_date: [-178,328]
         major_event: false
-  - title: "God of Nohonium"
+  - title: "God of Nihonium"
     aliases:
-      - "Nohonium"
-    link: "god_of_nohonium"
+      - "Nihonium"
+    link: "god_of_nihonium"
     tags:
       - topic/history/biography
       - subject/god/lesser-god
       - subject/god/elemental_god
     person:
-      - name: "God of Nohonium"
+      - name: "God of Nihonium"
         birth_date: [-178,328]
         major_event: false
   - title: "God of Niobium"
@@ -1010,16 +997,16 @@ subpage:
       - name: "God of Promethium"
         birth_date: [-178,328]
         major_event: false
-  - title: "God of Proactinium"
+  - title: "God of Protactinium"
     aliases:
-      - "Proactinium"
-    link: "god_of_proactinium"
+      - "Protactinium"
+    link: "god_of_protactinium"
     tags:
       - topic/history/biography
       - subject/god/lesser-god
       - subject/god/elemental_god
     person:
-      - name: "God of Proactinium"
+      - name: "God of Protactinium"
         birth_date: [-178,328]
         major_event: false
   - title: "God of Radium"
@@ -1459,7 +1446,6 @@ Elemental Gods, much like the material elements are divided into two groups: the
 "god_of_astatine": "God of Astatine"
 "god_of_barium": "God of Barium"
 "god_of_berkelium": "God of Berkelium"
-"god_of_berylium": "God of Berylium"
 "god_of_beryllium": "God of Beryllium"
 "god_of_bismuth": "God of Bismuth"
 "god_of_bohrium": "God of Bohrium"
@@ -1511,7 +1497,7 @@ Elemental Gods, much like the material elements are divided into two groups: the
 "god_of_neon": "God of Neon"
 "god_of_neptunium": "God of Neptunium"
 "god_of_nickel": "God of Nickel"
-"god_of_nohonium": "God of Nohonium"
+"god_of_nihonium": "God of Nihonium"
 "god_of_niobium": "God of Niobium"
 "god_of_nitrogen": "God of Nitrogen"
 "god_of_nobelium": "God of Nobelium"
@@ -1524,7 +1510,7 @@ Elemental Gods, much like the material elements are divided into two groups: the
 "god_of_potassium": "God of Potassium"
 "god_of_praseodymium": "God of Praseodymium"
 "god_of_promethium": "God of Promethium"
-"god_of_proactinium": "God of Proactinium"
+"god_of_protactinium": "God of Protactinium"
 "god_of_radium": "God of Radium"
 "god_of_radon": "God of Radon"
 "god_of_rhenium": "God of Rhenium"
