@@ -457,3 +457,80 @@ def read_status_text(text, indent=0):
     if old_status is not None or (old_future is not None and not block):
         return status_of({"status": old_status, "future": old_future, "type": page_type})
     return status_of({"status": block})
+
+
+# ---------- word counts ----------
+# One shared counter so wordcount.py and generate_table.py can't drift apart.
+
+_FRONTMATTER_RE = re.compile(r"^---\s*\n(.*?)\n---\s*\n", re.DOTALL)
+_COMMENT_RE     = re.compile(r"%%.*?%%", re.DOTALL)
+_DEF_KEY_RE     = re.compile(r'^\s*"?[A-Za-z0-9_]+"?\s*:\s*')
+_WIKILINK_RE    = re.compile(r"\[\[(?:[^\]|]*\|)?([^\]|]*)\]\]")
+_MDLINK_RE      = re.compile(r"\[([^\]]+)\]\([^)]+\)")
+_HEADING_RE     = re.compile(r"^(#{1,6})\s+(.+?)\s*#*\s*$")
+
+
+def index_headings(text):
+    """Headings on this page whose contents the index generator writes.
+
+    Read straight from the `index:` block in front matter, without a YAML
+    library, so that programs reading pages from disk can use it too.
+    """
+    fm = _FRONTMATTER_RE.match(text)
+    if not fm:
+        return set()
+    block = re.search(r"^index:[ \t]*\n(.*?)(?=^\S|\Z)", fm.group(1) + "\n",
+                      re.MULTILINE | re.DOTALL)
+    if not block:
+        return set()
+    return {h.strip().strip('"').strip("'")
+            for h in re.findall(r"^\s*-?\s*heading:[ \t]*(.+?)\s*$",
+                                block.group(1), re.MULTILINE)}
+
+
+def _definition_prose(match):
+    """The written text inside a %% block: key names dropped, link-only values skipped."""
+    out = []
+    for line in match.group(0).split("\n"):
+        if line.strip() in ("%%", ""):
+            continue
+        value = _DEF_KEY_RE.sub("", line).strip().strip('",')
+        # A value that is nothing but wikilinks is a cross-reference, not prose.
+        if value and not re.sub(r"[\s\W_]+", "", _WIKILINK_RE.sub("", value)):
+            continue
+        out.append(value)
+    return "\n".join(out)
+
+
+def count_words(text):
+    """Words of prose the author actually wrote on a page.
+
+    Excluded: front matter; callouts; code; the key names in %% definition
+    blocks; definition values that are only a link; the folder half of a
+    wikilink; and tables written by the index generator, whose cells are
+    resolved copies of definitions counted above. Hand-written tables stay.
+    """
+    generated = index_headings(text)
+    body = _FRONTMATTER_RE.sub("", text, count=1)
+    body = _COMMENT_RE.sub(_definition_prose, body)
+
+    kept, heading = [], None
+    for line in body.splitlines():
+        h = _HEADING_RE.match(line)
+        if h:
+            heading = h.group(2).strip()
+        stripped = line.lstrip()
+        if stripped.startswith(">"):
+            continue
+        if stripped.startswith("|") and heading in generated:
+            continue
+        kept.append(line)
+    body = "\n".join(kept)
+
+    body = re.sub(r"```.*?```", "", body, flags=re.DOTALL)
+    body = re.sub(r"`.*?`", "", body)
+    body = re.sub(r"^#{1,6}\s*", "", body, flags=re.MULTILINE)
+    body = _WIKILINK_RE.sub(r"\1", body)
+    body = _MDLINK_RE.sub(r"\1", body)
+    body = re.sub(r"[*_~]", "", body)
+    return len(re.findall(r"\b[\w'-]+\b", body))
