@@ -1,8 +1,8 @@
 ---
-title: "Disease Template"
+title: "Disorder Template"
 enableToc: true
 tags:
-  - topic/biology/disease
+  - topic/biology/disorder
 draft: true
 type: template
 status:

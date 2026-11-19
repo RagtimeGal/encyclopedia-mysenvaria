@@ -113,9 +113,9 @@ tags:
 # These are the biology tags:
 ###
   - topic/biology # This article covers a topic relating to biology.
-  - topic/biology/organism # This article covers a specific taxon of plant.
+  - topic/biology/organism # This article covers a specific organism.
   - topic/biology/animal # This article covers a specific taxon of animal.
-  - topic/biology/disease # This page covers a specific disease or affliction.
+  - topic/biology/disorder # This page covers a specific disease or affliction.
 ###
 # These are the culture tags:
 ###
