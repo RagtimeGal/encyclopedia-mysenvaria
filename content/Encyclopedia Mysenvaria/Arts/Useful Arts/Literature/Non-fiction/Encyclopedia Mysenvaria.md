@@ -5,9 +5,9 @@ tags:
   - topic/art/literature/non-fiction
 type: article
 status:
-  scope: standard
-  progress: stub
-  future: []
+  scope: brief
+  progress: complete
+  future: [pending]
 event:
   - start_desc: "start_desc1"
     start_date: [1313]
@@ -65,9 +65,9 @@ event:
 "start_desc13": "**The** ***[[Encyclopedia Mysenvaria/Arts/Useful Arts/Literature/Non-fiction/Encyclopedia Mysenvaria|Thirteenth Edition Encyclopedia Mysenvaria]]*** is published by [[Encyclopedia Mysenvaria/Culture/Organizations/Academy Publishing|Academy Publishing]]."
 %%
 
-> [!note|callout-stub] [[Meta/Meta|Meta]] || This Article's a Stub!
-> This article provides a short overview of its topic but it needs to be more comprehensive before being considered complete. Think it's in urgent need of development? File a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
-
 The *Encyclopedia Mysenvaria* is a series of encyclopedic works which have been produced and published since [[Encyclopedia Mysenvaria/Indexes/History/Decades/1310s AT#1313 AT|1313]]. Originally hand written, compiled, and published independently by [[Encyclopedia Mysenvaria/History/Biographies/Academy Publishing Founder|Academy Publishing Founder]], today the encyclopedia is published by [[Encyclopedia Mysenvaria/Culture/Organizations/Academy Publishing|Academy Publishing]] and written by a diverse cast of scholarly contributors. The *Mysenvaria*, over its 183 years of publication, has released 13 editions. The latest edition spans 26 volumes including: 2 indexes, 14 micro-article volumes, and 10 macro-article volumes.
 
 The *Mysenvaria* during its publication history has gained its title as one of the most accredited encyclopedic works ever written.
+
+> [!abstract|callout-pending] [[Meta/Meta|Meta]] || Pending Future Development!
+> When the setting has developed further some sections of this article could be elaborated on. If you believe that the article requires urgent expansion please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).

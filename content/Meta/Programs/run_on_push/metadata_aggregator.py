@@ -177,8 +177,9 @@ WIKILINK_RE = re.compile(r"!?\[\[([^\]\|#]*)(#[^\]\|]*)?(?:\\?\|[^\]]*)?\]\]")
 HEADING_RE = re.compile(r"^(#{1,6})\s+(.+?)\s*#*\s*$", re.MULTILINE)
 CODE_FENCE_RE = re.compile(r"^```.*?^```", re.MULTILINE | re.DOTALL)
 KEYLIKE_RE = re.compile(r"[A-Za-z][A-Za-z0-9_\-]*")
-LEDGER_FILE_RE = re.compile(r"Ledger (\d+)\.(\d{4})\.md$")
-LEDGER_TITLE_RE = re.compile(r"Lore Ledger (\d+)\.(\d{2})$")
+# Lore Ledgers are named YY.WW: two-digit year first, then the week.
+LEDGER_FILE_RE = re.compile(r"Ledger (\d{2})\.(\d{2})\.md$")
+LEDGER_TITLE_RE = re.compile(r"Lore Ledger (\d{2})\.(\d{2})$")
 
 
 def looks_like_key(value):
@@ -689,11 +690,11 @@ class MetadataAggregator:
         tm = LEDGER_TITLE_RE.search(str(data.get("title", "")))
         parts = []
         if fm:
-            parts.append(("file name", int(fm.group(1)), int(fm.group(2))))
+            parts.append(("file name", int(fm.group(2)), 2000 + int(fm.group(1))))
         if tm:
-            parts.append(("title", int(tm.group(1)), 2000 + int(tm.group(2))))
+            parts.append(("title", int(tm.group(2)), 2000 + int(tm.group(1))))
         elif data.get("title"):
-            self.report.add("ledger-mismatch", src, f"Title \"{data.get('title')}\" isn't in the form \"Lore Ledger WW.YY\".")
+            self.report.add("ledger-mismatch", src, f"Title \"{data.get('title')}\" isn't in the form \"Lore Ledger YY.WW\".")
         if "week" in ld or "year" in ld:
             parts.append(("ledger_data", ld.get("week"), ld.get("year")))
         if len({(w, y) for _, w, y in parts}) > 1:

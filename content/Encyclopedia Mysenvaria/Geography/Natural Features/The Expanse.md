@@ -1,5 +1,7 @@
 ---
-title: "Great Fog"
+title: "The Expanse"
+aliases:
+  - "Expanse"
 enableToc: true
 tags:
   - topic/geography/natural

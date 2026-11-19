@@ -202,7 +202,7 @@
       "id": "has-addendum",
       "type": "hint",
       "position": "bottom",
-      "order": 20,
+      "order": 9,
       "title": "Addendum Ahead!",
       "text": [
         "This article has an addendum which provides metatextual context about this article. Visit the addendum here: {addendum_article}!"

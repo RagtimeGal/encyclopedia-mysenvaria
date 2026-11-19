@@ -6,13 +6,13 @@ tags:
 type: article
 status:
   scope: brief
-  progress: stub
-  future: []
+  progress: complete
+  future: [pending]
 needs:
   - infobox
 ---
 
-> [!note|callout-stub] [[Meta/Meta|Meta]] || This Article's a Stub!
-> This article provides a short overview of its topic but it needs to be more comprehensive before being considered complete. Think it's in urgent need of development? File a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
-
 Terrestrial squid is a group of squid made up of individuals who can live on land for extended periods of time. Individuals range across the [[Encyclopedia Mysenvaria/Geography/Natural Features/Northern Continent|New]] and [[Encyclopedia Mysenvaria/Geography/Natural Features/Southern Continent|Old World]] in highly humid and wet areas, ranging from the tropics to the arctic.
+
+> [!abstract|callout-pending] [[Meta/Meta|Meta]] || Pending Future Development!
+> When the setting has developed further some sections of this article could be elaborated on. If you believe that the article requires urgent expansion please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).

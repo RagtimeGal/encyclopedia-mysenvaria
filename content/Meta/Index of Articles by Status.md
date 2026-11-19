@@ -69,15 +69,16 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - Acidic Chemicals Star
 - Acoustics Star
 - Adjective Rocks Star
+- [[Encyclopedia Mysenvaria/Culture/Beliefs/Afterlife|Afterlife]]
 - Aluminum Isotopes Star
 - Americium Isotopes Star
 - Antimony Isotopes Star
+- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Arctic Squid|Arctic Squid]]
 - Argon Isotopes Star
+- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Arm-wrestling Crab|Arm-wrestling Crab]]
 - Arsenic Allotropes Star
 - Arsenic Isotopes Star
 - Astatine Isotopes Star
-- [[Encyclopedia Mysenvaria/Science/Phenomena/Atmospheric Cells|Atmospheric Cells]]
-- [[Encyclopedia Mysenvaria/Science/Models/Atmospheric Circulation|Atmospheric Circulation]]
 - [[Meta/Encyclopedia Mysenvaria/Science/Models/Atmospheric Circulation|Atmospheric Circulation (Addendum)]]
 - [[Encyclopedia Mysenvaria/Geography/Abstract Features/Azimuth, Altitude, & Distance|Azimuth, Altitude, & Distance]]
 - Barium Isotopes Star
@@ -103,20 +104,25 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - Cobalt Isotopes Star
 - [[Meta/Code of Conduct|Code of Conduct]]
 - Combined Mechanics Star
+- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Communion Moth|Communion Moth]]
 - [[Meta/Encyclopedia Mysenvaria/Biology/Organisms/Animals/Communion Moth|Communion Moth (Addendum)]]
+- [[Encyclopedia Mysenvaria/Biology/Organisms/Plants/Communion Trees|Communion Trees]]
 - [[Meta/Community Use Policy|Community Use Policy]]
 - [[Meta/Contributors|Contributors]]
 - Copernicium Isotopes Star
 - Copper Isotopes Star
 - Curium Isotopes Star
 - Darmstadtium Isotopes Star
-- [[Encyclopedia Mysenvaria/Science/Phenomena/Day|Day]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Unknown Gods/Death's Star's Publisher|Death's Star's Publisher]]
+- [[Encyclopedia Mysenvaria/Culture/Beliefs/Deities|Deities]]
 - Divided Fluid Mechanics Star
 - Divided Lightning Star
 - Divided Rain Star
 - Divided Solidifying Mechanics Star
 - Divided Weather Star
+- [[Encyclopedia Mysenvaria/Culture/Events & Holidays/Dragon Hunt Celebration|Dragon Hunt Celebration]]
+- [[Encyclopedia Mysenvaria/Arts/Useful Arts/Cuisine/Dragon Waste Stew|Dragon Waste Stew]]
+- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Dragons|Dragons]]
 - Dubnium Isotopes Star
 - [[Encyclopedia Mysenvaria/History/God-War Era/Dying Period|Dying Period]]
 - Dynamic Time Star
@@ -129,10 +135,13 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - Eleventh Elemental States Star
 - Eleventh Generation Rocks Star
 - [[_index|Encyclopedia Home]]
+- [[Encyclopedia Mysenvaria/Arts/Useful Arts/Literature/Non-fiction/Encyclopedia Mysenvaria|Encyclopedia Mysenvaria]]
 - Energy Division Star
 - [[Encyclopedia Mysenvaria/Science/Phenomena/Entity (Phenomenon)|Entity (phenomenon)]]
 - Erbium Isotopes Star
 - Europium Isotopes Star
+- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Fairy Cats|Fairy Cats]]
+- [[Encyclopedia Mysenvaria/Biology/Organisms/Plants/Ferment Fruit|Ferment Fruit]]
 - Fermium Isotopes Star
 - Fifth Elemental States Star
 - Fifth Generation Rocks Star
@@ -312,17 +321,21 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - Gallium Isotopes Star
 - [[Encyclopedia Mysenvaria/History/God-War Era/Geography During the God-War|Geography During the God-War]]
 - Germanium Isotopes Star
+- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Giant Carreon Ants|Giant Carreon Ants]]
+- [[Encyclopedia Mysenvaria/Culture/Languages/God Tongue|God Tongue]]
 - [[Encyclopedia Mysenvaria/Science/Phenomena/Gods|Gods]]
 - Gold Isotopes Star
 - Granularity Star
+- [[Encyclopedia Mysenvaria/Culture/Beliefs/Greater God Conspiracy|Greater God Conspiracy]]
 - Hafnium Isotopes Star
 - [[Encyclopedia Mysenvaria/Science/Phenomena/Half-Gods|Half-Gods]]
 - Hassium Isotopes Star
-- [[Encyclopedia Mysenvaria/Geography/Abstract Features/Heavens|Heavens]]
+- [[Encyclopedia Mysenvaria/Geography/Natural Features/Heaven|Heaven]]
 - Helium Isotopes Star
 - Holmium Isotopes Star
 - Hydrogen Isotopes Star
 - Indium Isotopes Star
+- [[Encyclopedia Mysenvaria/Geography/Abstract Features/Inner Circle|Inner Circle]]
 - Iodine Isotopes Star
 - Iridium Isotopes Star
 - Iron Isotopes Star
@@ -331,13 +344,21 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - Lawrencium Isotopes Star
 - Lead Isotopes Star
 - [[Meta/License|License]]
+- [[Encyclopedia Mysenvaria/Biology/Organisms/Plants/Lightning Shrooms|Lightning Shrooms]]
 - [[Encyclopedia Mysenvaria/Science/Phenomena/Limn|Limn]]
+- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Limn Ants|Limn Ants]]
+- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Limn Rollers|Limn Rollers]]
+- [[Encyclopedia Mysenvaria/Biology/Organs/Limnary Press|Limnary Press]]
 - Lithium Isotopes Star
 - Livermorium Isotopes Star
+- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Logbugs & Leafbugs|Logbugs & Leafbugs]]
 - Lutetium Isotopes Star
 - Magma Star
 - Magnesium Isotopes Star
+- [[Encyclopedia Mysenvaria/Biology/Disorders/Malaise|Malaise]]
 - Manganese Isotopes Star
+- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Masked Hyper-Predators|Masked Hyper-Predators]]
+- [[Encyclopedia Mysenvaria/Science/Models/Material|Material]]
 - [[Meta/Encyclopedia Mysenvaria/Science/Models/Material|Material (Addendum)]]
 - Material States Star
 - Mechanical Waves Star
@@ -347,10 +368,14 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[Meta/Meta|Meta]]
 - [[Meta/Metadata|Metadata]]
 - Metal Allotropes Star
+- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Mimic Cuttlefish|Mimic Cuttlefish]]
+- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Mimic Owl|Mimic Owl]]
+- [[Encyclopedia Mysenvaria/Biology/Organisms/Plants/Mirror Flowers|Mirror Flowers]]
 - Molybdenum Isotopes Star
 - Moscovium Isotopes Star
 - Motion & Movement Star
 - [[Encyclopedia Mysenvaria/Science/Phenomena/Natural Personification|Natural Personification]]
+- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Necromantic Beetles|Necromantic Beetles]]
 - Neodymium Isotopes Star
 - Neon Isotopes Star
 - Neptunium Isotopes Star
@@ -373,6 +398,7 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - Orbital Systems Star
 - Oscillation Star
 - Osmium Isotopes Star
+- [[Encyclopedia Mysenvaria/Geography/Abstract Features/Outer Ring|Outer Ring]]
 - Oxygen Allotropes Star
 - Oxygen Isotopes Star
 - Palladium Isotopes Star
@@ -386,6 +412,8 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - Praseodymium Isotopes Star
 - Promethium Isotopes Star
 - Protactinium Isotopes Star
+- [[Encyclopedia Mysenvaria/Biology/Disorders/Purple Lung|Purple Lung]]
+- [[Encyclopedia Mysenvaria/Geography/Abstract Features/Quadrants|Quadrants]]
 - [[Encyclopedia Mysenvaria/History/God-War Era/Quickening|Quickening]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Star Systems/Quickening System|Quickening System]]
 - Radium Isotopes Star
@@ -401,6 +429,7 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - Rutherfordium Isotopes Star
 - Samarium Isotopes Star
 - Scandium Isotopes Star
+- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Screaming Butterflies|Screaming Butterflies]]
 - Seaborgium Isotopes Star
 - Second ???-5 Molecules Star
 - Second ???-16 Molecules Star
@@ -438,12 +467,15 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - Silver Isotopes Star
 - Sixth Elemental States Star
 - Sixth Generation Rocks Star
+- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Snake Bird|Snake Bird]]
 - Sodium Isotopes Star
+- [[Encyclopedia Mysenvaria/Culture/Events & Holidays/Solstice|Solstice]]
 - Sound Star
 - [[Encyclopedia Mysenvaria/Geography/Abstract Features/Span & Reach|Span & Reach]]
 - Split Mechanics Star
 - Split Plane Star
 - Split Plate Tectonics Star
+- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Stacking Birds|Stacking Birds]]
 - [[Meta/Encyclopedia Mysenvaria/Biology/Organisms/Animals/Stacking Birds|Stacking Birds (Addendum)]]
 - [[Encyclopedia Mysenvaria/Science/Phenomena/Stars|Stars]]
 - [[Encyclopedia Mysenvaria/Culture/Languages/Starscript|Starscript]]
@@ -452,6 +484,7 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - Sublimation Star
 - Sulfur Allotropes Star
 - Sulfur Isotopes Star
+- [[Encyclopedia Mysenvaria/Biology/Organisms/Plants/Summoning Grass|Summoning Grass]]
 - Supercooling Star
 - Tantalum Isotopes Star
 - Technetium Isotopes Star
@@ -461,9 +494,9 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - Tenth Elemental States Star
 - Tenth Generation Rocks Star
 - Terbium Isotopes Star
+- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Terrestrial Squid|Terrestrial Squid]]
 - Thallium Isotopes Star
 - [[Encyclopedia Mysenvaria/History/God-War Era/First Death|The First Death]]
-- [[Encyclopedia Mysenvaria/Geography/Abstract Features/The Quadrants|The Quadrants]]
 - Third Carbon Molecules Star
 - Third Elemental States Star
 - Third Generation Rocks Star
@@ -490,6 +523,7 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[Encyclopedia Mysenvaria/Science/Models/Visibility-Aggression Filter|Visibility-Aggression Filter]]
 - Volcanic Lightning Star
 - Volcanism Star
+- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Walking Snail|Walking Snail]]
 - Weather Star
 - Xenon Isotopes Star
 - Ytterbium Isotopes Star
@@ -537,7 +571,7 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[Encyclopedia Mysenvaria/Geography/Stars/Demi-Human|Demi-Human]]
 - [[Encyclopedia Mysenvaria/Science/Models/Dietary Classification|Dietary Classification]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Discoverer of Evolution|Discoverer of Evolution]]
-- [[Meta/Templates/Biology/Disease Template|Disease Template]]
+- [[Meta/Templates/Biology/Disorder Template|Disorder Template]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Distress Signal Star|Distress Signal Star]]
 - [[Encyclopedia Mysenvaria/Culture/Occupations & Crafts/Doctor|Doctor]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Dwarf Soundwife|Dwarf Soundwife]]
@@ -727,7 +761,6 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[Encyclopedia Mysenvaria/Culture/Organizations/Great Astronomy Foundation|Great Astronomy Foundation]]
 - [[Encyclopedia Mysenvaria/History/Post-War Era/Great Dying|Great Dying]]
 - [[Encyclopedia Mysenvaria/History/God-War Era/Great Flood|Great Flood]]
-- [[Encyclopedia Mysenvaria/Geography/Natural Features/Great Fog|Great Fog]]
 - [[Encyclopedia Mysenvaria/Geography/Natural Features/Great Oceanic Crater|Great Oceanic Crater]]
 - [[Encyclopedia Mysenvaria/History/Post-War Era/Great Silence|Great Silence]]
 - [[Encyclopedia Mysenvaria/Geography/Natural Features/Great Tear|Great Tear]]
@@ -825,13 +858,14 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[Encyclopedia Mysenvaria/Geography/Artificial Features/Tectonic City-State|Tectonic City-State]]
 - [[Encyclopedia Mysenvaria/Science/Technologies/Telescope|Telescope]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Temporary Kaleidoscope|Temporary Kaleidoscope]]
+- [[Encyclopedia Mysenvaria/Geography/Natural Features/The Brume|The Brume]]
 - [[Encyclopedia Mysenvaria/Arts/Useful Arts/Literature/Non-fiction/The Collected Works of Kaleidoscope|The Collected Works of Kaleidoscope]]
+- [[Encyclopedia Mysenvaria/Geography/Natural Features/The Expanse|The Expanse]]
 - [[Encyclopedia Mysenvaria/Arts/Useful Arts/Literature/Non-fiction/The Fourth Edition Natural Lexicon|The Fourth Edition Natural Lexicon]]
 - [[Encyclopedia Mysenvaria/History/God-War Era/The Great Poleward Fog Migration|The Great Poleward Fog Migration]]
 - [[Encyclopedia Mysenvaria/Arts/Useful Arts/Literature/Non-fiction/The Mechanisms & Evolution of Starscript|The Mechanisms & Evolution of Starscript]]
 - [[Encyclopedia Mysenvaria/Arts/Useful Arts/Literature/Non-fiction/The Nature of Gods|The Nature of Gods]]
 - [[Encyclopedia Mysenvaria/Arts/Useful Arts/Literature/Non-fiction/The Phonological Directory of God's Tongues|The Phonological Directory of God's Tongues]]
-- [[Encyclopedia Mysenvaria/Science/Branches/Theogenesis|Theogenesis]]
 - [[Encyclopedia Mysenvaria/Science/Phenomena/Tides|Tides]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Time Wizard Man|Time Wizard Man]]
 - [[Encyclopedia Mysenvaria/Science/Technologies/Trade Secret|Trade Secret]]
@@ -852,10 +886,20 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[Encyclopedia Mysenvaria/Science/Phenomena/Soils|Soils]]
 ## outdated
 - [[Encyclopedia Mysenvaria/Science/Branches/Astronomy|Astronomy]]
+- [[Encyclopedia Mysenvaria/Science/Phenomena/Atmospheric Cells|Atmospheric Cells]]
+- [[Encyclopedia Mysenvaria/Science/Models/Atmospheric Circulation|Atmospheric Circulation]]
+- [[Encyclopedia Mysenvaria/Biology/Biology|Biology]]
+- [[Encyclopedia Mysenvaria/Science/Models/Classification of Organisms|Classification of Organisms]]
+- [[Encyclopedia Mysenvaria/Science/Models/Criterial Classification|Criterial Classification]]
+- [[Encyclopedia Mysenvaria/Culture/Culture|Culture]]
+- [[Encyclopedia Mysenvaria/Science/Phenomena/Day|Day]]
+- [[Encyclopedia Mysenvaria/Science/Models/Evolutionary Classification|Evolutionary Classification]]
+- [[Encyclopedia Mysenvaria/Geography/Geography|Geography]]
+- [[Encyclopedia Mysenvaria/History/History|History]]
 - [[Encyclopedia Mysenvaria/Science/Phenomena/Organisms|Organisms]]
+- [[Encyclopedia Mysenvaria/Science/Science|Science]]
 - [[Encyclopedia Mysenvaria/Science/Phenomena/Sophonts|Sophonts]]
 ## stub
-- [[Encyclopedia Mysenvaria/Culture/Beliefs/Afterlife|Afterlife]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Afterlife System/Afterlife Star|Afterlife Star]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Star Systems/Afterlife System|Afterlife System]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Alex's Star System/Alex's Star|Alex's Star]]
@@ -863,22 +907,12 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[Encyclopedia Mysenvaria/Geography/Stars/Anti-Womb Agreement|Anti-Womb Agreement]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Apology System/Apology Star|Apology Star]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Star Systems/Apology System|Apology System]]
-- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Arctic Squid|Arctic Squid]]
-- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Arm-wrestling Crab|Arm-wrestling Crab]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Carbonprint|Carbonprint]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Census System/Census Star|Census Star]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Star Systems/Census System|Census System]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Cilia Star|Cilia Star]]
-- [[Encyclopedia Mysenvaria/Science/Models/Classification of Organisms|Classification of Organisms]]
-- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Communion Moth|Communion Moth]]
-- [[Encyclopedia Mysenvaria/Biology/Organisms/Plants/Communion Trees|Communion Trees]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Convening Star|Convening Star]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Creations Act|Creations Act]]
-- [[Encyclopedia Mysenvaria/Science/Models/Criterial Classification|Criterial Classification]]
-- [[Encyclopedia Mysenvaria/Culture/Beliefs/Deities|Deities]]
-- [[Encyclopedia Mysenvaria/Culture/Events & Holidays/Dragon Hunt Celebration|Dragon Hunt Celebration]]
-- [[Encyclopedia Mysenvaria/Arts/Useful Arts/Cuisine/Dragon Waste Stew|Dragon Waste Stew]]
-- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Dragons|Dragons]]
 - [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Dwarf|Dwarf]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Dwarven Star System/Dwarf Star|Dwarf Star]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Star Systems/Dwarven Star System|Dwarven Star System]]
@@ -889,15 +923,11 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[Encyclopedia Mysenvaria/Culture/Languages/Elven Languages|Elven Languages]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Star Systems/Elven Star System|Elven Star System]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Elven Star System/Elves Star|Elves Star]]
-- [[Encyclopedia Mysenvaria/Arts/Useful Arts/Literature/Non-fiction/Encyclopedia Mysenvaria|Encyclopedia Mysenvaria]]
-- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Fairy Cats|Fairy Cats]]
-- [[Encyclopedia Mysenvaria/Biology/Organisms/Plants/Ferment Fruit|Ferment Fruit]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/First Crater System/First Crater Star|First Crater Star]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Star Systems/First Crater System|First Crater System]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/First Epoch Star|First Epoch Star]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Flood System/Flood Star|Flood Star]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Star Systems/Flood System|Flood System]]
-- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Giant Carreon Ants|Giant Carreon Ants]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of Matter, Energy, Time, and Space|God of Energy]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Material State Gods#Gasses|God of Gasses]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Material State Gods#Liquids|God of Liquids]]
@@ -908,8 +938,6 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of Matter, Energy, Time, and Space|God of Time]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Energy Gods/Gods of Kinetic & Potential Energy|Gods of Kinetic & Potential Energy]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of Matter, Energy, Time, and Space|Gods of Matter, Energy, Time, and Space]]
-- [[Encyclopedia Mysenvaria/Science/Phenomena/Gravity|Gravity]]
-- [[Encyclopedia Mysenvaria/Culture/Beliefs/Greater God Conspiracy|Greater God Conspiracy]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Afterlife System/Greater God Star|Greater God Star]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Half-life System/Half-life Star|Half-life Star]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Star Systems/Half-life System|Half-life System]]
@@ -919,72 +947,45 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[Encyclopedia Mysenvaria/Geography/Stars/Star Systems/Human Minds System|Human Minds System]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Humanity Recycled|Humanity Recycled]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Plant Star System/Hydrogen Cyanide's Plants|Hydrogen Cyanide's Plants]]
-- [[Encyclopedia Mysenvaria/Biology/Organisms/Plants/Lightning Shrooms|Lightning Shrooms]]
-- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Limn Ants|Limn Ants]]
-- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Limn Rollers|Limn Rollers]]
-- [[Encyclopedia Mysenvaria/Biology/Organs/Limnary Press|Limnary Press]]
-- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Logbugs & Leafbugs|Logbugs & Leafbugs]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Star Systems/Lover's Stars|Lover's Stars]]
-- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Masked Hyper-Predators|Masked Hyper-Predators]]
-- [[Encyclopedia Mysenvaria/Science/Models/Material|Material]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Material State Gods|Material State Gods]]
-- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Mimic Cuttlefish|Mimic Cuttlefish]]
-- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Mimic Owl|Mimic Owl]]
-- [[Encyclopedia Mysenvaria/Biology/Organisms/Plants/Mirror Flowers|Mirror Flowers]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Mitosis Star System/Mitosis Star|Mitosis Star]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Star Systems/Mitosis Star System|Mitosis Star System]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Mortality Revisited|Mortality Revisited]]
-- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Necromantic Beetles|Necromantic Beetles]]
-- [[Encyclopedia Mysenvaria/Arts/Fine Arts/Games/Nemein|Nemein]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Mitosis Star System/Organic Destruction|Organic Destruction]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Star Systems/Plant Star System|Plant Star System]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Plea Star|Plea Star]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Population, Zero|Population, Zero]]
-- [[Encyclopedia Mysenvaria/Culture/Languages/Proto-Human Language|Proto-Human Language]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Prototype Star|Prototype Star]]
-- [[Encyclopedia Mysenvaria/Biology/Disease/Purple Lung|Purple Lung]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Relations Act|Relations Act]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Relatives Star System/Relatives Star|Relatives Star]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Star Systems/Relatives Star System|Relatives Star System]]
-- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Screaming Butterflies|Screaming Butterflies]]
-- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Snake Bird|Snake Bird]]
-- [[Encyclopedia Mysenvaria/Culture/Events & Holidays/Solstice|Solstice]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Spatial Act|Spatial Act]]
-- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Stacking Birds|Stacking Birds]]
-- [[Encyclopedia Mysenvaria/Biology/Organisms/Plants/Summoning Grass|Summoning Grass]]
-- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Terrestrial Squid|Terrestrial Squid]]
-- [[Encyclopedia Mysenvaria/History/God-War Era/Territories During the God-War|Territories During the God-War]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Two Breasts|Two Breasts]]
-- [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Walking Snail|Walking Snail]]
 ## wip
 - [[Encyclopedia Mysenvaria/Arts/Art|Art]]
-- [[Encyclopedia Mysenvaria/Biology/Biology|Biology]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Star Families/Census Stars|Census Stars]]
-- [[Encyclopedia Mysenvaria/Culture/Culture|Culture]]
 - [[Encyclopedia Mysenvaria/Science/Phenomena/Day & Night|Day & Night]]
 - Death's Star
 - [[Encyclopedia Mysenvaria/Geography/Stars/Star Systems/Death's System|Death's System]]
-- [[Encyclopedia Mysenvaria/Science/Models/Evolutionary Classification|Evolutionary Classification]]
 - [[Encyclopedia Mysenvaria/History/God-War Era/First Convening|First Convening]]
-- [[Encyclopedia Mysenvaria/Geography/Geography|Geography]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of Past, Present, and Future|God of Future]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of Past, Present, and Future|God of Past]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of Past, Present, and Future|God of Present]]
-- [[Encyclopedia Mysenvaria/Culture/Languages/God Tongue|God Tongue]]
 - [[Encyclopedia Mysenvaria/Science/Models/Godly Lineage Models|Godly Lineage Models]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of Past, Present, and Future|Gods of Past, Present, and Future]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of What Is and Is Not|Gods of What Is and Is Not]]
+- [[Encyclopedia Mysenvaria/Science/Phenomena/Gravity|Gravity]]
 - [[Encyclopedia Mysenvaria/Geography/Abstract Features/Harmony Line|Harmony Line]]
-- [[Encyclopedia Mysenvaria/Geography/Abstract Features/Heaven|Heaven]]
-- [[Encyclopedia Mysenvaria/History/History|History]]
-- [[Encyclopedia Mysenvaria/Geography/Abstract Features/Inner Circle|Inner Circle]]
+- [[Encyclopedia Mysenvaria/Arts/Fine Arts/Games/Nemein|Nemein]]
 - [[Encyclopedia Mysenvaria/Science/Phenomena/Oceanic Circulation|Oceanic Circulation]]
-- [[Encyclopedia Mysenvaria/Geography/Abstract Features/Outer Ring|Outer Ring]]
 - [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane]]
+- [[Encyclopedia Mysenvaria/Culture/Languages/Proto-Human Language|Proto-Human Language]]
 - [[Encyclopedia Mysenvaria/History/God-War Era/Religion During the God-War|Religion During the God-War]]
-- [[Encyclopedia Mysenvaria/Science/Science|Science]]
 - [[Encyclopedia Mysenvaria/Science/Models/Star Families|Star Families]]
 - [[Encyclopedia Mysenvaria/Science/Models/Tectonics|Tectonics]]
+- [[Encyclopedia Mysenvaria/History/God-War Era/Territories During the God-War|Territories During the God-War]]
+- [[Encyclopedia Mysenvaria/Science/Branches/Theogenesis|Theogenesis]]
 
 > [!abstract|callout-generated] [[Meta/Meta|Meta]] || Beep Boop!
 > All of, or a portion of, this article is generated by a program. If you believe there's an error in the generation of this article please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).

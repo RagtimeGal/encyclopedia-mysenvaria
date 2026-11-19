@@ -6,13 +6,16 @@ tags:
 type: article
 status:
   scope: standard
-  progress: complete
+  progress: outdated
   future: [pending]
 has:
   - video
 callout_notes:
   pending: "*This article could use elaboration in its history section.*"
 ---
+
+> [!note|callout-outdated] [[Meta/Meta|Meta]] || This Article's Outdated!
+> This article is known to no longer provide a sufficiently comprehensive and up-to-date overview of its topic. Think it's in urgent need of being rewritten? File a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 
 Day is a period of time and localized event which occurs across the Plane. Days, as a [[Encyclopedia Mysenvaria/Science/Technologies/Measurement|measurement]] of time, are defined as a period of 24 hours or the total time it takes for the [[Encyclopedia Mysenvaria/Geography/Stars/Harmonic Treaty|Harmonic Treaty]] to make a complete orbit around the [[Encyclopedia Mysenvaria/Geography/Abstract Features/Central Pole|pole]]. A period of 90 days is called a [[Encyclopedia Mysenvaria/Science/Phenomena/Seasons|season]], and four seasons create one year. As the Treaty moves in its orbit it illuminates portions of the [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane]], similarly to how a [[Encyclopedia Mysenvaria/Science/Technologies/Lamp|lamp]] might. The spherical area around the Treaty which it illuminates is known as its 'area of influence'[^figure1].
 

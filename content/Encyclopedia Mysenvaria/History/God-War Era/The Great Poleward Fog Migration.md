@@ -14,7 +14,7 @@ event:
     major_event: true
 ---
 %%
-"start_desc": **[[Encyclopedia Mysenvaria/History/God-War Era/The Great Poleward Fog Migration|The Great Poleward Fog Migration]]** begins following the [[Encyclopedia Mysenvaria/History/God-War Era/God Councils#First Council|First God Council]]. The [[Encyclopedia Mysenvaria/Geography/Natural Features/Great Fog|Great Fog]] is shrunk drastically, to the scope known in the modern day, displacing hundreds of thousands of [[Encyclopedia Mysenvaria/Science/Phenomena/Gods|Gods]] who migrate poleward.
+"start_desc": **[[Encyclopedia Mysenvaria/History/God-War Era/The Great Poleward Fog Migration|The Great Poleward Fog Migration]]** begins following the [[Encyclopedia Mysenvaria/History/God-War Era/God Councils#First Council|First God Council]]. [[Encyclopedia Mysenvaria/Geography/Natural Features/The Brume|The Brume]] is shrunk drastically, to the scope known in the modern day, displacing hundreds of thousands of [[Encyclopedia Mysenvaria/Science/Phenomena/Gods|Gods]] who migrate poleward.
 %%
 
 > [!note|callout-empty] [[Meta/Meta|Meta]] || Here be Dragons!

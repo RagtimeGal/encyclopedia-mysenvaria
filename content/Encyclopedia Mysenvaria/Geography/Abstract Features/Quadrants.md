@@ -1,5 +1,5 @@
 ---
-title: "The Quadrants"
+title: "Quadrants"
 aliases:
   - "Quadrants"
 enableToc: true

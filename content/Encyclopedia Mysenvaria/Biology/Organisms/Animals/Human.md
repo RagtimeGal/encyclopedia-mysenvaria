@@ -6,7 +6,7 @@ tags:
   - subject/humans
 type: article
 status:
-  scope: brief
+  scope: standard
   progress: stub
   future: []
 needs:

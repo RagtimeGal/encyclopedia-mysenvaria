@@ -6,7 +6,7 @@ tags:
 type: article
 status:
   scope: standard
-  progress: complete
+  progress: outdated
   future: [pending]
 has:
   - image
@@ -21,6 +21,9 @@ callout_notes:
 %%
 ff1: ... that [[Meta/Encyclopedia Mysenvaria/Science/Models/Atmospheric Circulation|atmospheric circulation]] is a scientific model which describes how air in the [[Encyclopedia Mysenvaria/Geography/Natural Features/Atmosphere|atmosphere]] of the [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane]] moves from the [[Encyclopedia Mysenvaria/Geography/Abstract Features/Central Pole|central pole]] or [[Encyclopedia Mysenvaria/Geography/Abstract Features/Edge|edge]] to the [[Encyclopedia Mysenvaria/Geography/Abstract Features/Harmony Line|harmony line]] and vice-versa?
 %%
+
+> [!note|callout-outdated] [[Meta/Meta|Meta]] || This Article's Outdated!
+> This article is known to no longer provide a sufficiently comprehensive and up-to-date overview of its topic. Think it's in urgent need of being rewritten? File a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 
 Atmospheric circulation is a [[Encyclopedia Mysenvaria/Science/Science#Models|scientific model]] which describes how air in the [[Encyclopedia Mysenvaria/Geography/Natural Features/Atmosphere|atmosphere]] of the [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane]] moves from the [[Encyclopedia Mysenvaria/Geography/Abstract Features/Central Pole|central pole]] or [[Encyclopedia Mysenvaria/Geography/Abstract Features/Edge|edge]] to the [[Encyclopedia Mysenvaria/Geography/Abstract Features/Harmony Line|harmony line]] and vice versa. Understanding atmospheric circulation is vital to research into weather and climate and is the primary focus of [[Encyclopedia Mysenvaria/Science/Branches/Meteorology|meteorological]] studies.
 
@@ -44,10 +47,10 @@ On the contrary, at some points of the year when it is in its transitionary peri
 [^figure2]: ![[Media/Images/Infographics/atmospheric_cells.png]]
 [^figure3]: ![[Media/Videos/10-year-from-creation-simulation.mp4]]
 
+> [!hint|callout-has-addendum] [[Meta/Meta|Meta]] || Addendum Ahead!
+> This article has an addendum which provides metatextual context about this article. Visit the addendum here: [[Meta/Encyclopedia Mysenvaria/Science/Models/Atmospheric Circulation|Atmospheric Circulation (Addendum)]]!
+
 > [!abstract|callout-pending] [[Meta/Meta|Meta]] || Pending Future Development!
 > When the setting has developed further some sections of this article could be elaborated on. If you believe that the article requires urgent expansion please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 >
 > *This article could use a section on the history of its discovery.*
-
-> [!hint|callout-has-addendum] [[Meta/Meta|Meta]] || Addendum Ahead!
-> This article has an addendum which provides metatextual context about this article. Visit the addendum here: [[Meta/Encyclopedia Mysenvaria/Science/Models/Atmospheric Circulation|Atmospheric Circulation (Addendum)]]!

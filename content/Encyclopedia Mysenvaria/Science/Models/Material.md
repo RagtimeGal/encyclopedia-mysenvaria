@@ -5,15 +5,12 @@ tags:
   - topic/science/model
 type: article
 status:
-  scope: standard
-  progress: stub
-  future: []
+  scope: brief
+  progress: complete
+  future: [pending]
 has:
   - addendum
 ---
-
-> [!note|callout-stub] [[Meta/Meta|Meta]] || This Article's a Stub!
-> This article provides a short overview of its topic but it needs to be more comprehensive before being considered complete. Think it's in urgent need of development? File a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 
 [[Encyclopedia Mysenvaria/Science/Phenomena/Entity (phenomenon)|Entities]] are physically composed of, or are themselves, materials like elements and molecules. Materials are structured in specific patterns, determined by their [[Encyclopedia Mysenvaria/Science/Models/Relationships (model)|relationships]], which define their entity's attributes and properties. The most basal entities and materials are elements. With the sole exception of [[Encyclopedia Mysenvaria/Science/Phenomena/Limn|limn]], everything that exists physically in Reality is made up of elements.
 
@@ -23,3 +20,6 @@ Molecules are constructed out of two or more elements which are bonded together 
 
 > [!hint|callout-has-addendum] [[Meta/Meta|Meta]] || Addendum Ahead!
 > This article has an addendum which provides metatextual context about this article. Visit the addendum here: [[Meta/Encyclopedia Mysenvaria/Science/Models/Material|Material (Addendum)]]!
+
+> [!abstract|callout-pending] [[Meta/Meta|Meta]] || Pending Future Development!
+> When the setting has developed further some sections of this article could be elaborated on. If you believe that the article requires urgent expansion please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).

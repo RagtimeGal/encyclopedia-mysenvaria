@@ -5,7 +5,7 @@ tags:
   - topic/science/model
 type: article
 status:
-  scope: standard
+  scope: brief
   progress: complete
   future: [pending]
 needs:

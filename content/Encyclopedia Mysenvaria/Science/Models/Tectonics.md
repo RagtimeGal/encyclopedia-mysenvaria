@@ -5,9 +5,9 @@ tags:
   - topic/science/model
 type: article
 status:
-  scope: standard
+  scope: brief
   progress: wip
-  future: [pending]
+  future: []
 has:
   - image
 ---
@@ -28,6 +28,3 @@ Plate boundaries are where plates meet and are where geological phenomena like e
 
 Hotspots are areas where the crust has become exceedingly thin or where the mantle is exceedingly hot, creating an upwelling of magma from the mantle which sometimes breaks through the surface of the crust. This process leads the formation of volcanoes outside of plate boundaries.
 [^figure1]: ![[Media/Images/Infographics/tectonic_diagram.png|tectonic_diagram.png]]
-
-> [!abstract|callout-pending] [[Meta/Meta|Meta]] || Pending Future Development!
-> When the setting has developed further some sections of this article could be elaborated on. If you believe that the article requires urgent expansion please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).

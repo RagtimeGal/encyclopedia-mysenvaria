@@ -59,7 +59,7 @@ Womb-Gods' material manipulation abilities seem significantly more powerful than
 
 Unlike Demi-Gods, Womb-Gods do not just possess an innate understanding of God Tongue's mechanics, they are also capable of innately speaking and writing in the language—though not as proficiently as well-educated scholars. Womb-Gods also possess a minor understanding of the mechanics behind Starscript, and well-trained and educated individuals are capable of forging stars written in it.
 
-Womb-Gods, like true Gods, are capable of publishing stars to the [[Encyclopedia Mysenvaria/Geography/Abstract Features/Heaven|heavens]]. Womb-Gods appear incapable of publishing legal or index stars, but they are capable of readily publishing documentary stars.
+Womb-Gods, like true Gods, are capable of publishing stars to the [[Encyclopedia Mysenvaria/Geography/Natural Features/Heaven|heavens]]. Womb-Gods appear incapable of publishing legal or index stars, but they are capable of readily publishing documentary stars.
 
 > [!abstract|callout-pending] [[Meta/Meta|Meta]] || Pending Future Development!
 > When the setting has developed further some sections of this article could be elaborated on. If you believe that the article requires urgent expansion please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).

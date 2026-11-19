@@ -24,13 +24,13 @@ featured_data:
 %%
 "ff1": "... that it's highly debated between [[Encyclopedia Mysenvaria/Science/Branches/Theogenesis|theogenists]] whether the [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of What Is and Is Not|Gods of What Is and Is Not]] are one or two Gods?"
 "ff2": "... that the [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of What Is and Is Not|Gods of What Is and Is Not]] were the first Gods, and together created the [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane]] and [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of Matter, Energy, Time, and Space|Creation Quadrinity]]?"
-"ff3": "... that the [[Encyclopedia Mysenvaria/Geography/Natural Features/Great Fog|Great Fog]] is believed to be the [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of What Is and Is Not|Gods of What Is and Is Not]]?"
+"ff3": "... that the [[Encyclopedia Mysenvaria/Geography/Natural Features/The Brume|Brume]] is believed to be the [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of What Is and Is Not|Gods of What Is and Is Not]]?"
 %%
 
 > [!note|callout-wip] [[Meta/Meta|Meta]] || This Article's a Work in Progress!
 > This article is currently actively in the process of being written, information it provides may not be canonical, accurate, or otherwise coherent. Think it's in urgent need of completion? File a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 
-The [[Encyclopedia Mysenvaria/Science/Phenomena/Gods|Gods]] of What Is and Is Not, also sometimes referred to as the [[Encyclopedia Mysenvaria/Geography/Natural Features/Great Fog|Great Fog]], are the two oldest and most powerful Gods. What Is and Is Not preside over the primordial domain of everything and nothing. They are the first Gods, responsible for the creation of the [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane]] and the [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of Matter, Energy, Time, and Space|Creation Quadrinity]].
+The [[Encyclopedia Mysenvaria/Science/Phenomena/Gods|Gods]] of What Is and Is Not, also sometimes referred to as the [[Encyclopedia Mysenvaria/Geography/Natural Features/The Brume|Brume]], are the two oldest and most powerful Gods. What Is and Is Not preside over the primordial domain of everything and nothing. They are the first Gods, responsible for the creation of the [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane]] and the [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of Matter, Energy, Time, and Space|Creation Quadrinity]].
 
 It's sometimes debated by [[Encyclopedia Mysenvaria/Science/Branches/Theogenesis|theogenists]] whether What Is and Is Not are one or two Gods, though they are generally considered separate entities by most scholars.
 # History

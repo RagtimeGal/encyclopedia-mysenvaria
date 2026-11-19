@@ -6,13 +6,16 @@ tags:
 type: article
 status:
   scope: brief
-  progress: stub
-  future: []
+  progress: wip
+  future: [pending]
 ---
 
-> [!note|callout-stub] [[Meta/Meta|Meta]] || This Article's a Stub!
-> This article provides a short overview of its topic but it needs to be more comprehensive before being considered complete. Think it's in urgent need of development? File a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
+> [!note|callout-wip] [[Meta/Meta|Meta]] || This Article's a Work in Progress!
+> This article is currently actively in the process of being written, information it provides may not be canonical, accurate, or otherwise coherent. Think it's in urgent need of completion? File a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 
 Gravity is a fundamental force of Reality defined in the [[Encyclopedia Mysenvaria/Geography/Stars/First Epoch Star|First Epoch Star]]. It is the reason for many other phenomena across the [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane]], such as [[Encyclopedia Mysenvaria/Science/Models/Tectonics|tectonics]] and [[Encyclopedia Mysenvaria/Science/Phenomena/Weather|weather]]. Gravity is the reason the [[Encyclopedia Mysenvaria/Geography/Stars/Harmonic Treaty|Harmonic Treaty]] impacts the [[Encyclopedia Mysenvaria/Geography/Natural Features/Atmosphere|atmosphere]] and creates [[Encyclopedia Mysenvaria/Science/Models/Atmospheric Circulation|atmospheric circulation]]. It is the reason [[Encyclopedia Mysenvaria/Science/Phenomena/Stars|stars]] fall back to the Plane when their publishing [[Encyclopedia Mysenvaria/Science/Phenomena/Gods|God]] dies.
 # History
 [[Encyclopedia Mysenvaria/Science/Phenomena/Sophonts|Sophonts]] have conceptualized and acknowledged the existence of gravity since the creation of [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Human|humans]] by [[Encyclopedia Mysenvaria/History/Biographies/Gods/Phenomena Gods/Gods of Earth/God of Porous Rock|Porous Rock]]. Early God-backed city-states during the [[Encyclopedia Mysenvaria/History/God-War Era/God-War Era|God-War Era]] saw the proliferation and spread of knowledge throughout society, and especially the trade of information between Gods and sophonts. Surviving artifacts from the God-War show humanity had known about and understood gravities existence and strength even during societies infancy.
+
+> [!abstract|callout-pending] [[Meta/Meta|Meta]] || Pending Future Development!
+> When the setting has developed further some sections of this article could be elaborated on. If you believe that the article requires urgent expansion please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
