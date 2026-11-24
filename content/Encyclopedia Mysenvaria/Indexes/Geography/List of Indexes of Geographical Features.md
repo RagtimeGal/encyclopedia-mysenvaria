@@ -16,7 +16,7 @@ index:
       type: index
     exclude:
       tags: topic/geography/astrography
-      title: List of Indexes of Geographical Features
+      title: ["List of Indexes of Geographical Features","Indexes"]
     order:
       - by: title
 ---

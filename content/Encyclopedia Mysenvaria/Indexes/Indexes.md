@@ -2,6 +2,11 @@
 title: "Indexes"
 enableToc: true
 tags:
+  - topic/art
+  - topic/biology
+  - topic/culture
+  - topic/geography
+  - topic/history
   - topic/science
 type: index
 status:
@@ -14,6 +19,8 @@ index:
     include:
       tags: "topic/art*"
       type: index
+    exclude:
+      title: "Indexes"
     order:
       - by: title
   - heading: "Biology"
@@ -21,6 +28,8 @@ index:
     include:
       tags: "topic/biology*"
       type: index
+    exclude:
+      title: "Indexes"
     order:
       - by: title
   - heading: "Culture"
@@ -28,6 +37,8 @@ index:
     include:
       tags: "topic/culture*"
       type: index
+    exclude:
+      title: "Indexes"
     order:
       - by: title
   - heading: "Geography"
@@ -35,6 +46,8 @@ index:
     include:
       tags: "topic/geography*"
       type: index
+    exclude:
+      title: "Indexes"
     order:
       - by: title
   - heading: "History"
@@ -44,7 +57,7 @@ index:
       type: index
     exclude:
       tags: [topic/history/decade, topic/history/century]
-      title: Timeline
+      title: ["Timeline","Indexes"]
     order:
       - by: title
   - heading: "Science"
@@ -52,11 +65,13 @@ index:
     include:
       tags: "topic/science*"
       type: index
+    exclude:
+      title: "Indexes"
     order:
       - by: title
 ---
 
-The following article serves to index all of the indexes throughout the *[[Encyclopedia Mysenvaria/Arts/Useful Arts/Literature/Non-fiction/Encyclopedia Mysenvaria|Encyclopedia Mysenvaria]]*. Indexes are sorted in headers categorically based on the Encyclopedia's six primary topics ([[Encyclopedia Mysenvaria/Arts/Art|art]], [[Encyclopedia Mysenvaria/Biology/Biology|biology]], [[Encyclopedia Mysenvaria/Culture/Culture|culture]], [[Encyclopedia Mysenvaria/Geography/Geography|geography]], [[Encyclopedia Mysenvaria/History/History|history]], and [[Encyclopedia Mysenvaria/Science/Science|science]]).
+The following article serves to index all of the indexes throughout the *[[Encyclopedia Mysenvaria/Arts/Useful Arts/Literature/Non-fiction/Encyclopedia Mysenvaria|Encyclopedia Mysenvaria]]*. Indexes are sorted alphabetically in categorical headers based on the Encyclopedia's six primary topics ([[Encyclopedia Mysenvaria/Arts/Art|art]], [[Encyclopedia Mysenvaria/Biology/Biology|biology]], [[Encyclopedia Mysenvaria/Culture/Culture|culture]], [[Encyclopedia Mysenvaria/Geography/Geography|geography]], [[Encyclopedia Mysenvaria/History/History|history]], and [[Encyclopedia Mysenvaria/Science/Science|science]]).
 # Arts
 - [[Encyclopedia Mysenvaria/Indexes/Art/Cuisine/List of Foods & Cuisines|List of Foods & Cuisines]]
 - [[Encyclopedia Mysenvaria/Indexes/Art/Games/List of Games|List of Games]]
@@ -82,6 +97,7 @@ The following article serves to index all of the indexes throughout the *[[Encyc
 - [[Encyclopedia Mysenvaria/Indexes/Geography/List of Indexes of Geographical Features|List of Indexes of Geographical Features]]
 - [[Encyclopedia Mysenvaria/Indexes/Geography/Stars/List of Indexes of Stars|List of Indexes of Stars]]
 - [[Encyclopedia Mysenvaria/Indexes/Geography/Natural Features/List of Natural Features|List of Natural Features]]
+- [[Encyclopedia Mysenvaria/Indexes/Geography/Stars/List of Stars by Size|List of Stars by Size]]
 - [[Encyclopedia Mysenvaria/Indexes/Geography/List of all Geographical Features|List of all Geographical Features]]
 - [[Encyclopedia Mysenvaria/Indexes/Geography/Stars/List of all Stars Published During the God-War Era|List of all Stars Published During the God-War Era]]
 
@@ -96,7 +112,6 @@ The following article serves to index all of the indexes throughout the *[[Encyc
 - [[Encyclopedia Mysenvaria/Indexes/History/Biographies/Gods/List of Reaction Gods|List of Reaction Gods]]
 
 # Science
-- [[Encyclopedia Mysenvaria/Indexes/Indexes|Indexes]]
 - [[Encyclopedia Mysenvaria/Indexes/Science/Phenomena/List of Phenomena|List of Phenomena]]
 - [[Encyclopedia Mysenvaria/Indexes/Science/Branches/List of Scientific Branches|List of Scientific Branches]]
 - [[Encyclopedia Mysenvaria/Indexes/Science/Models/List of Scientific Models|List of Scientific Models]]

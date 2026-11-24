@@ -1,6 +1,7 @@
 ---
 title: "Stars"
 aliases:
+  - "star"
   - "artificial stars"
   - "true star"
   - "legal star"

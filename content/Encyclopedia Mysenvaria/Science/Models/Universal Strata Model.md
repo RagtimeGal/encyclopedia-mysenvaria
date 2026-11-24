@@ -1,5 +1,13 @@
 ---
 title: "Universal Strata Model"
+aliases:
+  - "USM"
+  - "Reality"
+  - "Real"
+  - "Unreal"
+  - "Real and Unreal"
+  - "Universe"
+  - "Nature"
 enableToc: true
 tags:
   - topic/science/model

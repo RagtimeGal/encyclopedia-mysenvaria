@@ -23,6 +23,7 @@ index:
 ---
 The following is an index of indexes which list [[Encyclopedia Mysenvaria/Science/Phenomena/Stars|stars]], sorted alphabetically.
 # Indexes of Stars
+- [[Encyclopedia Mysenvaria/Indexes/Geography/Stars/List of Stars by Size|List of Stars by Size]]
 - [[Encyclopedia Mysenvaria/Indexes/Geography/Stars/List of all Stars Published During the God-War Era|List of all Stars Published During the God-War Era]]
 
 > [!abstract|callout-generated] [[Meta/Meta|Meta]] || Beep Boop!

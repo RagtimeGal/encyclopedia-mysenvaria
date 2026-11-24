@@ -16,6 +16,7 @@ index:
       type: article
     exclude:
       tags: topic/geography/astrography
+      title: ["Geography"]
     order:
       - by: title
         group: first_letter
@@ -35,7 +36,6 @@ The following is an index of all articles describing [[Encyclopedia Mysenvaria/G
 - [[Encyclopedia Mysenvaria/Geography/Natural Features/Eastern Archipelago|Eastern Archipelago]]
 - [[Encyclopedia Mysenvaria/Geography/Abstract Features/Edge|Edge]]
 ## G
-- [[Encyclopedia Mysenvaria/Geography/Geography|Geography]]
 - [[Encyclopedia Mysenvaria/History/God-War Era/Geography During the God-War|Geography During the God-War]]
 - [[Encyclopedia Mysenvaria/Geography/Natural Features/Great Oceanic Crater|Great Oceanic Crater]]
 - [[Encyclopedia Mysenvaria/Geography/Natural Features/Great Tear|Great Tear]]

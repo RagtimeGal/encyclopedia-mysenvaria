@@ -214,6 +214,7 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - First Dysprosium Molecules Star
 - First Einsteinium Molecules Star
 - First Elemental States Star
+- [[Encyclopedia Mysenvaria/Geography/Stars/First Epoch Star|First Epoch Star]]
 - First Erbium Molecules Star
 - First Europium Molecules Star
 - First Fermium Molecules Star
@@ -925,7 +926,6 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[Encyclopedia Mysenvaria/Geography/Stars/Elven Star System/Elves Star|Elves Star]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/First Crater System/First Crater Star|First Crater Star]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Star Systems/First Crater System|First Crater System]]
-- [[Encyclopedia Mysenvaria/Geography/Stars/First Epoch Star|First Epoch Star]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Flood System/Flood Star|Flood Star]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Star Systems/Flood System|Flood System]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of Matter, Energy, Time, and Space|God of Energy]]
