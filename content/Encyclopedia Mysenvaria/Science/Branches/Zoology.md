@@ -1,5 +1,7 @@
 ---
 title: "Zoology"
+aliases:
+  - "Zoologist"
 enableToc: true
 tags:
   - topic/science/branch

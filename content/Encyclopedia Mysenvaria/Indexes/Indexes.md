@@ -114,6 +114,7 @@ The following article serves to index all of the indexes throughout the *[[Encyc
 # Science
 - [[Encyclopedia Mysenvaria/Indexes/Science/Phenomena/List of Phenomena|List of Phenomena]]
 - [[Encyclopedia Mysenvaria/Indexes/Science/Branches/List of Scientific Branches|List of Scientific Branches]]
+- [[Encyclopedia Mysenvaria/Indexes/Science/Conjecture/List of Scientific Conjectures|List of Scientific Conjectures]]
 - [[Encyclopedia Mysenvaria/Indexes/Science/Models/List of Scientific Models|List of Scientific Models]]
 - [[Encyclopedia Mysenvaria/Indexes/Science/Technologies/List of Technologies|List of Technologies]]
 

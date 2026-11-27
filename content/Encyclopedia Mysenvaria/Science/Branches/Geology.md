@@ -1,5 +1,7 @@
 ---
 title: "Geology"
+aliases:
+  - "Geologist"
 enableToc: true
 tags:
   - topic/science/branch

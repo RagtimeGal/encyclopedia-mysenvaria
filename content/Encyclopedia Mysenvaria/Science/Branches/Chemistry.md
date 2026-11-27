@@ -1,5 +1,7 @@
 ---
 title: "Chemistry"
+aliases:
+  - "Chemist"
 enableToc: true
 tags:
   - topic/science/branch

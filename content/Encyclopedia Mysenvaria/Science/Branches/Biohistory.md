@@ -1,5 +1,7 @@
 ---
 title: "Biohistory"
+aliases:
+  - "Biohistorian"
 enableToc: true
 tags:
   - topic/science/branch

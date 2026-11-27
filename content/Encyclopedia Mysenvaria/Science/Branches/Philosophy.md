@@ -1,5 +1,7 @@
 ---
 title: "Philosophy"
+aliases:
+  - "Philosopher"
 enableToc: true
 tags:
   - topic/science/branch

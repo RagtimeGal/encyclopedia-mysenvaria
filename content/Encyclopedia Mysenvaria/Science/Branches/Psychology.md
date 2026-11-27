@@ -1,5 +1,7 @@
 ---
 title: "Psychology"
+aliases:
+  - "Psychologist"
 enableToc: true
 tags:
   - topic/science/branch

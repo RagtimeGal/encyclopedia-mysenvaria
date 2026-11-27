@@ -1,5 +1,7 @@
 ---
 title: "Medicine"
+aliases:
+  - "Physician"
 enableToc: true
 tags:
   - topic/science/branch

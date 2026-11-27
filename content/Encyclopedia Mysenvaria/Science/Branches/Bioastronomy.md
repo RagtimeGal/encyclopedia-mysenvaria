@@ -1,5 +1,7 @@
 ---
 title: "Bioastronomy"
+aliases:
+  - "Bioastronomer"
 enableToc: true
 tags:
   - topic/science/branch

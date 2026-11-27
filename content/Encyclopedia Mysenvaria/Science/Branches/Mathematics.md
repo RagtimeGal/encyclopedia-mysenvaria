@@ -1,5 +1,7 @@
 ---
 title: "Mathematics"
+aliases:
+  - "Mathematician"
 enableToc: true
 tags:
   - topic/science/branch

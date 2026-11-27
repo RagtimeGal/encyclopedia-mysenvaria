@@ -1,5 +1,7 @@
 ---
 title: "Biogeography"
+aliases:
+  - "Biogeographer"
 enableToc: true
 tags:
   - topic/science/branch

@@ -1,5 +1,7 @@
 ---
 title: "Meteorology"
+aliases:
+  - "Meteorologist"
 enableToc: true
 tags:
   - topic/science/branch

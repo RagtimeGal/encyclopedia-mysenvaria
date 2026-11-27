@@ -1,5 +1,7 @@
 ---
 title: "Genetics"
+aliases:
+  - "Geneticist"
 enableToc: true
 tags:
   - topic/science/branch

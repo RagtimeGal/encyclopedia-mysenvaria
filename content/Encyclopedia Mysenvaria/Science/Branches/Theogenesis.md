@@ -1,9 +1,9 @@
 ---
 title: "Theogenesis"
 aliases:
-  - "Theogenists"
+  - "Theogenist"
   - "Hemitheogenesis"
-  - "Hemitheogenists"
+  - "Hemitheogenist"
 enableToc: true
 tags:
   - topic/science/branch

@@ -21,18 +21,19 @@ star:
     star_type: "legal"
     size: 32
 featured_data:
-  fun_facts: ["ff1"]
+  fun_facts: ["ff1","ff2"]
 callout_notes:
   pending: "*This page could use expansion on its historical impact on the Plane. It could also use a section about the star's various translations and translators throughout history.*\n>\n> *Various details may become outdated, though I have tried to avoid it as much as possible by being vague. Being vague is also a reason to return to this page later.*"
 ---
 %%
-publisher: [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of What Is and Is Not|Gods of What Is and Is Not]]
-star_desc: The oldest star, created by the [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of What Is and Is Not|Gods of What Is and Is Not]] to create the primeval [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane]].
-ff1: ... that the [[Encyclopedia Mysenvaria/Geography/Stars/First Epoch Star|First Epoch Star]] was the first [[Encyclopedia Mysenvaria/Science/Phenomena/Stars|star]] ever created?
-pub_desc1: **[[Encyclopedia Mysenvaria/Geography/Stars/First Epoch Star|The First Epoch Star]]** is published by the [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of What Is and Is Not|Gods of What Is and Is Not]] creating the primeval [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane]].
+"publisher": "[[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of What Is and Is Not|Gods of What Is and Is Not]]"
+"star_desc": "The oldest star, created by the [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of What Is and Is Not|Gods of What Is and Is Not]] to create the primeval [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane]]."
+"ff1": "... that the [[Encyclopedia Mysenvaria/Geography/Stars/First Epoch Star|First Epoch Star]] was the first [[Encyclopedia Mysenvaria/Science/Phenomena/Stars|star]] ever created?"
+"ff2": "... that the [[Encyclopedia Mysenvaria/Geography/Stars/First Epoch Star|First Epoch Star]] is responsible for the creation of the [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane]] and [[Encyclopedia Mysenvaria/Culture/Languages/God Tongue|God Tongue]]?"
+"pub_desc1": "**[[Encyclopedia Mysenvaria/Geography/Stars/First Epoch Star|The First Epoch Star]]** is published by the [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of What Is and Is Not|Gods of What Is and Is Not]] creating the primeval [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane]]."
 %%
 
-The First Epoch Star is a legal [[Encyclopedia Mysenvaria/Science/Phenomena/Stars|star]] published by the [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of What Is and Is Not|Gods of What Is and Is Not]] to create the [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane]] in its most fundamental and primeval state. The First Epoch Star, based on current data, is understood to be the first star ever created and the second thing to ever exist in [[Encyclopedia Mysenvaria/Science/Models/Universal Strata Model|Reality]]. 
+The First Epoch Star is a legal [[Encyclopedia Mysenvaria/Science/Phenomena/Stars|star]] published by the [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of What Is and Is Not|Gods of What Is and Is Not]] to create the [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane]] in its most fundamental and primeval state. The First Epoch Star, based on current data, is understood to be the first star ever created and the second thing to ever exist in [[Encyclopedia Mysenvaria/Science/Models/Universal Strata Model|Reality]]. As far as [[Encyclopedia Mysenvaria/Science/Branches/Astronomy|astronomers]] are aware as well it is responsible for the creation of the first [[Encyclopedia Mysenvaria/Science/Technologies/Language|language]], that being [[Encyclopedia Mysenvaria/Culture/Languages/God Tongue|God Tongue]].
 
 The First Epoch Star is a resting star located directly above the [[Encyclopedia Mysenvaria/Geography/Abstract Features/Central Pole|Central Pole]] at the coordinates \[0,90,3844]. The First Epoch Star is extraordinarily large, with a diameter of around 32km, placing it amongst the [[Encyclopedia Mysenvaria/Indexes/Geography/Stars/List of Stars by Size|largest stars]]. The star's large size means, similarly to larger stars like the [[Encyclopedia Mysenvaria/Geography/Stars/Harmonic Treaty|Harmonic Treaty]], it is yet to be translated in full. The First Epoch Star is visible from most places on the Plane which have nearly or entirely clear [[Encyclopedia Mysenvaria/Geography/Natural Features/Sky|skies]].
 # The Primeval Plane

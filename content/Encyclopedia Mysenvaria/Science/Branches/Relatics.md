@@ -1,5 +1,7 @@
 ---
 title: "Relatics"
+aliases:
+  - "Relatician"
 enableToc: true
 tags:
   - topic/science/branch

@@ -23,6 +23,7 @@ The following is an index of all articles across the Encyclopedia which describe
 # Scientific Branches
 ## A
 - [[Encyclopedia Mysenvaria/Science/Branches/Aesthetics|Aesthetics]]
+- [[Encyclopedia Mysenvaria/Science/Branches/Agriculture|Agriculture]]
 - [[Encyclopedia Mysenvaria/Science/Branches/Anatomy|Anatomy]]
 - [[Encyclopedia Mysenvaria/Science/Branches/Anthropology|Anthropology]]
 - [[Encyclopedia Mysenvaria/Science/Branches/Astronomy|Astronomy]]
@@ -31,6 +32,7 @@ The following is an index of all articles across the Encyclopedia which describe
 - [[Encyclopedia Mysenvaria/Science/Branches/Biogeography|Biogeography]]
 - [[Encyclopedia Mysenvaria/Science/Branches/Biohistory|Biohistory]]
 ## C
+- [[Encyclopedia Mysenvaria/Science/Branches/Cartography|Cartography]]
 - [[Encyclopedia Mysenvaria/Science/Branches/Chemistry|Chemistry]]
 - [[Encyclopedia Mysenvaria/Science/Branches/Climatology|Climatology]]
 ## E
@@ -50,6 +52,7 @@ The following is an index of all articles across the Encyclopedia which describe
 - [[Encyclopedia Mysenvaria/Science/Branches/Relatics|Relatics]]
 ## S
 - [[Encyclopedia Mysenvaria/Science/Branches/Sociobiology|Sociobiology]]
+- [[Encyclopedia Mysenvaria/Science/Branches/Surgery|Surgery]]
 ## T
 - [[Encyclopedia Mysenvaria/Science/Branches/Taxonomy|Taxonomy]]
 - [[Encyclopedia Mysenvaria/Science/Branches/Theogenesis|Theogenesis]]

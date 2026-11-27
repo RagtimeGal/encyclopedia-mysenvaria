@@ -1,5 +1,7 @@
 ---
 title: "Aesthetics"
+aliases:
+  - "Aesthetician"
 enableToc: true
 tags:
   - topic/science/branch

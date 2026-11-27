@@ -13,12 +13,16 @@ has:
 needs:
   - image
 featured_data:
+  featured_desc: "featured_desc"
+  featured_image: "featured_image"
   fun_facts: ["ff1"]
 callout_notes:
   pending: "*This article's history section could be expanded upon, especially in regards to the Edge's importance to later history. This article coule use a section on the ecoloy of the Edge.*"
 ---
 %%
-ff1: ... that the Edge is an abstract geographic feature equidistant in all directions from the [[Encyclopedia Mysenvaria/Geography/Abstract Features/Central Pole|Central Pole]]; It represents the furthest part of the [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane's]] [[Encyclopedia Mysenvaria/Geography/Natural Features/Habitable Zone|habitable zone]]?
+"featured_desc": "**[[Encyclopedia Mysenvaria/Geography/Abstract Features/Edge|The Edge]]** is an abstract geographic feature equidistant in all directions from the [[Encyclopedia Mysenvaria/Geography/Abstract Features/Central Pole|Central Pole]] which represents the furthest part of the [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane's]] [[Encyclopedia Mysenvaria/Geography/Natural Features/Habitable Zone|habitable zone]]. The Edge is where the [[Encyclopedia Mysenvaria/Geography/Natural Features/Atmosphere|atmosphere]], [[Encyclopedia Mysenvaria/Geography/Natural Features/Heaven|heavens]], and Plane all converge and where the [[Encyclopedia Mysenvaria/Geography/Natural Features/The Brume|Brume]] begins. The Edge is not only an important [[Encyclopedia Mysenvaria/Geography/Geography|geographic]] reference point, but also an important scientific curiosity that explains a lot about the natural world."
+"featured_image": "![[Media/Images/Infographics/world_diagram.png|world_diagram.png]]"
+"ff1": "... that the [[Encyclopedia Mysenvaria/Geography/Abstract Features/Edge|Edge]] is an abstract geographic feature equidistant in all directions from the [[Encyclopedia Mysenvaria/Geography/Abstract Features/Central Pole|Central Pole]]; It represents the furthest part of the [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane's]] [[Encyclopedia Mysenvaria/Geography/Natural Features/Habitable Zone|habitable zone]]?"
 %%
 
 The Edge is an abstract geographic feature equidistant in all directions from the [[Encyclopedia Mysenvaria/Geography/Abstract Features/Central Pole|Central Pole]] which represents the furthest part of the [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane's]] [[Encyclopedia Mysenvaria/Geography/Natural Features/Habitable Zone|habitable zone]]. The Edge is where the [[Encyclopedia Mysenvaria/Geography/Natural Features/Atmosphere|atmosphere]], [[Encyclopedia Mysenvaria/Geography/Natural Features/Heaven|heavens]], and Plane all converge and where the [[Encyclopedia Mysenvaria/Geography/Natural Features/The Brume|Brume]] begins. The Edge is not only an important [[Encyclopedia Mysenvaria/Geography/Geography|geographic]] reference point, but also an important scientific curiosity that explains a lot about the natural world.[^figure1]

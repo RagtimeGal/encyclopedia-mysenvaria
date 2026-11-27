@@ -18,7 +18,7 @@ callout_notes:
   pending: "*This page could use further elaboration on the history of the Heavens, especially its cultural impact.*"
 ---
 %%
-ff1: ... that [[Encyclopedia Mysenvaria/Geography/Natural Features/Heaven|heaven]] exists beyond the [[Encyclopedia Mysenvaria/Geography/Natural Features/Atmosphere|atmosphere]], is devoid of air, and is where [[Encyclopedia Mysenvaria/Science/Phenomena/Stars|published stars]] reside?
+"ff1": "... that [[Encyclopedia Mysenvaria/Geography/Natural Features/Heaven|heaven]] exists beyond the [[Encyclopedia Mysenvaria/Geography/Natural Features/Atmosphere|atmosphere]], is devoid of air, and is where [[Encyclopedia Mysenvaria/Science/Phenomena/Stars|published stars]] reside?"
 %%
 
 Heaven, or the heavens, is the area which exists outside of the [[Encyclopedia Mysenvaria/Geography/Natural Features/Atmosphere|atmosphere]]. The heavens may be observed anywhere on the [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane]] by looking to the [[Encyclopedia Mysenvaria/Geography/Natural Features/Sky|sky]]. The heavens extends indefinitely past the [[Encyclopedia Mysenvaria/Geography/Abstract Features/Edge|Edge]] and is devoid of [[Encyclopedia Mysenvaria/Geography/Natural Features/Atmosphere|air]]; because of this [[Encyclopedia Mysenvaria/Science/Phenomena/Organisms|organisms]] are incapable of surviving in the heavens. 

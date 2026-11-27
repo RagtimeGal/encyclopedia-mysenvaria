@@ -21,8 +21,6 @@ index:
 
 The following is an index of all articles across the Encyclopedia which describe [[Encyclopedia Mysenvaria/Science/Science#Technologies|technologies]], sorted alphabetically.
 # Technologies
-## A
-- [[Encyclopedia Mysenvaria/Science/Technologies/Agriculture|Agriculture]]
 ## C
 - [[Encyclopedia Mysenvaria/Science/Technologies/Clock|Clock]]
 ## G
@@ -46,7 +44,6 @@ The following is an index of all articles across the Encyclopedia which describe
 - [[Encyclopedia Mysenvaria/Science/Technologies/Printing Press|Printing Press]]
 ## S
 - [[Encyclopedia Mysenvaria/Science/Technologies/Star Map|Star Map]]
-- [[Encyclopedia Mysenvaria/Science/Technologies/Surgery|Surgery]]
 ## T
 - [[Encyclopedia Mysenvaria/Science/Technologies/Telescope|Telescope]]
 - [[Encyclopedia Mysenvaria/Science/Technologies/Trade Secret|Trade Secret]]

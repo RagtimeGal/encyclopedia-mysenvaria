@@ -23,7 +23,7 @@ callout_notes:
   pending: "*This article could use a subsection describing the history of its invention and the impact it made on the Plane.*"
 ---
 %%
-ff1: ... that [[Encyclopedia Mysenvaria/Geography/Abstract Features/Azimuth, Altitude, & Distance|azimuth, altitude, and distance]] is the most commonly used coordinate system for [[Encyclopedia Mysenvaria/Science/Technologies/Measurement|measuring]] and describing the position of [[Encyclopedia Mysenvaria/Geography/Natural Features/Heaven|heavenly]] objects?
+"ff1": "... that [[Encyclopedia Mysenvaria/Geography/Abstract Features/Azimuth, Altitude, & Distance|azimuth, altitude, and distance]] is the most commonly used coordinate system for [[Encyclopedia Mysenvaria/Science/Technologies/Measurement|measuring]] and describing the position of [[Encyclopedia Mysenvaria/Geography/Natural Features/Heaven|heavenly]] objects?"
 %%
 
 Azimuth, altitude, and distance (AAD) is the most commonly used coordinate system for [[Encyclopedia Mysenvaria/Science/Technologies/Measurement|measuring]] and describing the position of [[Encyclopedia Mysenvaria/Geography/Natural Features/Heaven|heavenly]] objects. AAD is a three dimensional coordinate system, differentiated from [[Encyclopedia Mysenvaria/Geography/Abstract Features/Span & Reach|span & reach]] which is used to tell something's position in two dimensional space on the [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane]]. Altitude, azimuth, and distance is used for a multitude of purposes but primarily by [[Encyclopedia Mysenvaria/Science/Branches/Astronomy|astronomers]] to describe the position of [[Encyclopedia Mysenvaria/Science/Phenomena/Stars|stars]].

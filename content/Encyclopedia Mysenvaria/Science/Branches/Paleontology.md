@@ -1,5 +1,7 @@
 ---
 title: "Paleontology"
+aliases:
+  - "Paleontologist"
 enableToc: true
 tags:
   - topic/science/branch

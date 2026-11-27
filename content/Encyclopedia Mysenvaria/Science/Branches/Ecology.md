@@ -1,5 +1,7 @@
 ---
 title: "Ecology"
+aliases:
+  - "Ecologist"
 enableToc: true
 tags:
   - topic/science/branch

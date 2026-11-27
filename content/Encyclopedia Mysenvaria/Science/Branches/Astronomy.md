@@ -22,7 +22,7 @@ featured_data:
 > [!note|callout-outdated] [[Meta/Meta|Meta]] || This Article's Outdated!
 > This article is known to no longer provide a sufficiently comprehensive and up-to-date overview of its topic. Think it's in urgent need of being rewritten? File a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 
-Astronomy is a study often confused with [[Encyclopedia Mysenvaria/Culture/Occupations & Crafts/Wizard|wizardry]]. While many wizards may also practice astronomy it is a separate area of study. Astronomy involves the observation and interpretation of stars to create a better understanding of the [[Encyclopedia Mysenvaria/Science/Phenomena/Gods|Gods]] and [[Encyclopedia Mysenvaria/Culture/Languages/God Tongue]]. 
+Astronomy is a study often confused with [[Encyclopedia Mysenvaria/Culture/Occupations & Crafts/Wizardry|wizardry]]. While many wizards may also practice astronomy it is a separate area of study. Astronomy involves the observation and interpretation of stars to create a better understanding of the [[Encyclopedia Mysenvaria/Science/Phenomena/Gods|Gods]] and [[Encyclopedia Mysenvaria/Culture/Languages/God Tongue]]. 
 
 To become an astronomer requires a keen eye and great understanding of the natural world, one that anyone can master with years of study and practice. Wizardry can sometimes play a role in easing the process of proper measurements. Enchantments can be used on astronomical tools to provide more accurate measurements and more recently have even been used to [[Encyclopedia Mysenvaria/Science/Technologies/Printing Press|print]] the proper measurements.
 

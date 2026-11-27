@@ -28,6 +28,7 @@ The following is an index of all articles across the Encyclopedia which describe
 ## C
 - [[Encyclopedia Mysenvaria/Science/Models/Classification of Organisms|Classification of Organisms]]
 - [[Encyclopedia Mysenvaria/Science/Models/Common Ancestors|Common Ancestors]]
+- [[Encyclopedia Mysenvaria/Science/Phenomena/Consciousness|Consciousness]]
 - [[Encyclopedia Mysenvaria/Science/Models/Criterial Classification|Criterial Classification]]
 ## D
 - [[Encyclopedia Mysenvaria/Science/Models/Darwinian Classification|Darwinian Classification]]
@@ -36,7 +37,6 @@ The following is an index of all articles across the Encyclopedia which describe
 - [[Encyclopedia Mysenvaria/Science/Models/Evolutionary Classification|Evolutionary Classification]]
 ## F
 - [[Encyclopedia Mysenvaria/Science/Models/Food Chain|Food Chain]]
-- [[Encyclopedia Mysenvaria/Science/Models/Formation Theory|Formation Theory]]
 ## G
 - [[Encyclopedia Mysenvaria/Science/Models/Godly Lineage Models|Godly Lineage Models]]
 ## H
@@ -49,7 +49,6 @@ The following is an index of all articles across the Encyclopedia which describe
 ## R
 - [[Encyclopedia Mysenvaria/Science/Models/Relationships (model)|Relationships (model)]]
 ## S
-- [[Encyclopedia Mysenvaria/Science/Phenomena/Sophonts|Sophonts]]
 - [[Encyclopedia Mysenvaria/Science/Models/Star Families|Star Families]]
 ## T
 - [[Encyclopedia Mysenvaria/Science/Models/Tectonics|Tectonics]]

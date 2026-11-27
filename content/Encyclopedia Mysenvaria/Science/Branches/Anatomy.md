@@ -1,5 +1,7 @@
 ---
 title: "Anatomy"
+aliases:
+  - "Anatomist"
 enableToc: true
 tags:
   - topic/science/branch

@@ -10,7 +10,13 @@ status:
   future: [pending]
 callout_notes:
   pending: "*This article could use a subsection describing the historical significance of this area. This article could use a section describing the physical geography and climate of this area in more detail.*"
+featured_data:
+  fun_facts: ["ff1"]
 ---
+%%
+"ff1": "... that the [[Encyclopedia Mysenvaria/Geography/Abstract Features/Inner Circle|Inner Circle]] is the area of the [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane]] located inside of the [[Encyclopedia Mysenvaria/Geography/Abstract Features/Harmony Line|Harmony Line]]?"
+%%
+
 
 The Inner Circle is the area of the [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane]] located inside of the [[Encyclopedia Mysenvaria/Geography/Abstract Features/Harmony Line|Harmony Line]]. It is often used in conjunction with the [[Encyclopedia Mysenvaria/Geography/Abstract Features/Outer Ring|Outer Ring]] to refer to the location of things on the Plane. The Inner Circle represents a smaller portion of the Plane's area than the Outer Ring, about 24.2% or 12 million square kilometers. The Inner Circle contains 9.8% of the Plane's land by area but 40.1% of its oceans.[^figure1]
 

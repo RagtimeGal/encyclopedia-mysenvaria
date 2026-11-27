@@ -1,5 +1,7 @@
 ---
-title: "Doctor"
+title: "Sailing"
+aliases:
+  - "Sailor"
 enableToc: true
 tags:
   - topic/culture/occupation

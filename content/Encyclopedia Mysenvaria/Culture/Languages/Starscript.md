@@ -11,7 +11,12 @@ status:
   future: [pending]
 callout_notes:
   pending: "*This article could use a section on the history of its discovery, its impact on civilization, and possibly in the future an elaboration on the language itself.*"
+featured_data:
+  fun_facts: ["ff1"]
 ---
+%%
+"ff1": "... that [[Encyclopedia Mysenvaria/Culture/Languages/Starscript|Starscript]] is a complex written-only [[Encyclopedia Mysenvaria/Science/Technologies/Language|language]] used by [[Encyclopedia Mysenvaria/Science/Phenomena/Gods|Gods]] to write [[Encyclopedia Mysenvaria/Science/Phenomena/Stars|stars]]?"
+%%
 
 Starscript is a complex written-only [[Encyclopedia Mysenvaria/Culture/Culture#Languages|language]] which is hypothesized to exist as a result of [[Encyclopedia Mysenvaria/Science/Phenomena/Natural Personification#Relational Concentration|relational concentration]]. Starscript exists only in the written form of [[Encyclopedia Mysenvaria/Science/Phenomena/Stars|stars]] and has no true spoken form; although [[Encyclopedia Mysenvaria/Science/Branches/Astronomy|astronomers]] have created spoken representations of the language in the past. Starscript is the parent language of [[Encyclopedia Mysenvaria/Culture/Languages/God Tongue|God Tongue]], which was created by the first [[Encyclopedia Mysenvaria/Science/Phenomena/Gods|Gods]] and can be spoken—though not via traditional methods.
 

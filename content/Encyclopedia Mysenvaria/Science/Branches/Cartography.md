@@ -1,8 +1,10 @@
 ---
-title: "Scalper"
+title: "Cartography"
+aliases:
+  - "Cartographer"
 enableToc: true
 tags:
-  - topic/culture/occupation
+  - topic/science/branch
 type: article
 status:
   scope: standard

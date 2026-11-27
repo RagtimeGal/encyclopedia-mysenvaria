@@ -1,5 +1,7 @@
 ---
-title: "Mage"
+title: "Scalping"
+aliases:
+  - "Scalper"
 enableToc: true
 tags:
   - topic/culture/occupation

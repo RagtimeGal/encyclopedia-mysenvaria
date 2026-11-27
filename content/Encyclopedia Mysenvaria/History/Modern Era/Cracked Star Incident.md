@@ -6,31 +6,18 @@ tags:
 type: article
 status:
   scope: standard
-  progress: empty
+  progress: stub
   future: []
-event:
-  - start_desc: "start_desc"
-    end_desc: "end_desc"
-    start_date: []
-    end_date: []
-    major_event: true
+featured_data:
+  fun_facts: ["ff1"]
 ---
 %%
-start_desc: 
-end_desc:
+"ff1": "... that the [[Encyclopedia Mysenvaria/History/Modern Era/Cracked Star Incident|Cracked Star Incident]] was a catastrophic accident which occurred at the [[Encyclopedia Mysenvaria/Culture/Organizations/Great Astronomy Foundation|Great Astronomy Foundation's]] primary university during an experiment being performed with a [[Encyclopedia Mysenvaria/Science/Phenomena/Stars|fallen star]] and [[Encyclopedia Mysenvaria/Science/Phenomena/Half-Gods|Demi-God]]?"
 %%
 
-> [!note|callout-empty] [[Meta/Meta|Meta]] || Here be Dragons!
-> This article provides no information on its given topic, it's an empty page. Think it's in urgent need of expansion? File a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
+> [!note|callout-stub] [[Meta/Meta|Meta]] || This Article's a Stub!
+> This article provides a short overview of its topic but it needs to be more comprehensive before being considered complete. Think it's in urgent need of development? File a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 
-# Overview
+The Cracked Star Incident was a catastrophic accident which occurred at the [[Encyclopedia Mysenvaria/Culture/Organizations/Great Astronomy Foundation|Great Astronomy Foundation's]] primary university during an experiment being performed with a [[Encyclopedia Mysenvaria/Science/Phenomena/Stars|fallen star]] and [[Encyclopedia Mysenvaria/Science/Phenomena/Half-Gods|Demi-God]]. The researchers performing the experiment wanted to see if it was possible for a Demi-God to republish a fallen star, ultimately the experiment proved that Demi-Gods cannot republish stars, but that they can reactivate them.
 
-# Prelude
-
-# Events 
-
-# Significance
-
-# Timeline
-
-# Prominent Figures
+Leading up to the event the researchers hired a Demi-God to come to the university and attempt to republish the school's smallest fallen star. Upon the Demi-God making physical contact with the star it reactivated, violently exploding and destroying the east wing of the university, killing all of the researchers and hundreds of students and faculty. The Demi-God would also die in the accident, causing the star to deactivate again and leaving the university's ruins safe.

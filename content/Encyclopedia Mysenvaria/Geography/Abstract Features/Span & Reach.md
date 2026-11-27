@@ -22,7 +22,7 @@ callout_notes:
   pending: "*This article could use a subsection describing the history of its invention and the impact it made on the Plane.*"
 ---
 %%
-ff1: ... that [[Encyclopedia Mysenvaria/Geography/Abstract Features/Span & Reach|span & reach]] is the most commonly used coordinate system for [[Encyclopedia Mysenvaria/Science/Technologies/Measurement|measuring]] and describing position of things on the [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane]]?
+"ff1": "... that [[Encyclopedia Mysenvaria/Geography/Abstract Features/Span & Reach|span & reach]] is the most commonly used coordinate system for [[Encyclopedia Mysenvaria/Science/Technologies/Measurement|measuring]] and describing position of things on the [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane]]?"
 %%
 
 Span and reach (S&R) is the most commonly used coordinate system for [[Encyclopedia Mysenvaria/Science/Technologies/Measurement|measuring]] and describing the position of things on the [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane]]. Span and reach is a two dimensional coordinate system, differentiated from [[Encyclopedia Mysenvaria/Geography/Abstract Features/Azimuth, Altitude, & Distance|altitude, azimuth, and distance]] which are used to tell something's position in three dimensional space in the [[Encyclopedia Mysenvaria/Geography/Natural Features/Heaven|heavens]]. Span and reach is used for a multitude of purposes across a plethora of different occupations and crafts.

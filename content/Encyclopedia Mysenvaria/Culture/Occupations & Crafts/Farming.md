@@ -1,11 +1,13 @@
 ---
-title: "Surgery"
+title: "Farming"
+aliases:
+  - "Farmer"
 enableToc: true
 tags:
-  - topic/science/technology
+  - topic/culture/occupation
 type: article
 status:
-  scope: brief
+  scope: standard
   progress: empty
   future: []
 ---
@@ -15,6 +17,8 @@ status:
 
 # History
 
-# Function
+# Processes
 
 # Significance
+
+# Notable Figures

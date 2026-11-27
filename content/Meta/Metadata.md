@@ -153,6 +153,7 @@ tags:
   - topic/science/phenomenon # This article covers a specific scientific phenomenon.
   - topic/science/model # This article covers a specific scientific model.
   - topic/science/technology # This article covers a particular technology.
+  - topic/science/conjecture # This article covers a particular conjectural topic.
 ---
 ```
 ## Subjects

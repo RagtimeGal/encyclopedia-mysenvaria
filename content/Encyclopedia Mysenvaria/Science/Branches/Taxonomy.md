@@ -1,5 +1,7 @@
 ---
 title: "Taxonomy"
+aliases:
+  - "Taxonomist"
 enableToc: true
 tags:
   - topic/science/branch

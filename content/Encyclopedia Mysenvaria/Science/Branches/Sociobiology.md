@@ -1,5 +1,7 @@
 ---
 title: "Sociobiology"
+aliases:
+  - "Sociobiologist"
 enableToc: true
 tags:
   - topic/science/branch

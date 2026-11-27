@@ -53,7 +53,7 @@ The following is an index of all articles across the Encyclopedia which describe
 - [[Encyclopedia Mysenvaria/Science/Phenomena/Mountains|Mountains]]
 ## N
 - [[Encyclopedia Mysenvaria/Science/Phenomena/Natural Personification|Natural Personification]]
-- [[Encyclopedia Mysenvaria/Science/Phenomena/Necromance|Necromance]]
+- [[Encyclopedia Mysenvaria/Science/Branches/Necromancy|Necromancy]]
 ## O
 - [[Encyclopedia Mysenvaria/Science/Phenomena/Oceanic Circulation|Oceanic Circulation]]
 - [[Encyclopedia Mysenvaria/Science/Phenomena/Ore|Ore]]
