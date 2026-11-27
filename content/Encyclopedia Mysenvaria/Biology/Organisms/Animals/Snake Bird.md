@@ -8,8 +8,6 @@ status:
   scope: brief
   progress: complete
   future: [pending]
-needs:
-  - infobox
 ---
 
 Snake Bird are a species of large flightless birds known for their extremely long necks which are often hidden within their dense plumage. 

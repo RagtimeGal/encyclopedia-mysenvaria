@@ -16,8 +16,6 @@ status:
   scope: standard
   progress: stub
   future: []
-needs:
-  - infobox
 subpage:
   - title: "God of Matter"
     aliases:

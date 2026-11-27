@@ -8,10 +8,6 @@ status:
   scope: brief
   progress: complete
   future: [pending]
-has:
-  - featured_data
-needs:
-  - infobox
 featured_data:
   fun_facts: ["ff1"]
 ---

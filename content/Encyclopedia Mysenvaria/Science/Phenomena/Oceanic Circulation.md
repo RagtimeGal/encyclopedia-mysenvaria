@@ -7,9 +7,9 @@ type: article
 status:
   scope: standard
   progress: wip
-  future: []
-needs:
-  - image
+  future: [pending]
+callout_notes:
+  pending: "*This article could use an image to help readers visualize the concept.*"
 ---
 
 > [!note|callout-wip] [[Meta/Meta|Meta]] || This Article's a Work in Progress!
@@ -22,3 +22,8 @@ Oceanic circulation is commonly divided into two categories, surface circulation
 Surface circulation comes in the form of gyres, circular surface currents driven by a mix of atmospheric circulation and [[Encyclopedia Mysenvaria/Science/Phenomena/Gravity|gravity]] from the [[Encyclopedia Mysenvaria/Geography/Stars/Harmonic Treaty|Harmonic Treaty]]. Gyres drive warm water from regions close to the [[Encyclopedia Mysenvaria/Geography/Abstract Features/Harmony Line|harmony line]] towards the [[Encyclopedia Mysenvaria/Geography/Abstract Features/Edge|edge]] and [[Encyclopedia Mysenvaria/Geography/Abstract Features/Central Pole|pole]] of the Plane, and inversely drive cold water from those regions back towards the harmony line. Surface level circulation greatly impacts the Planes [[Encyclopedia Mysenvaria/Science/Phenomena/Climate|climate]] and weather, moderating costal temperatures.
 
 Deep circulation comes in the form of the thermohaline. Believed to be driven by density gradients in the ocean caused by varying temperatures and salinity. As cold, salty water sinks at the pole and edge it moves back towards the harmony line, moving across the sea floor and bringing nutrients with it. As it nears the harmony line and deposits salt on the ocean floor it begins to warm and rise. This process creates a cyclical pattern which helps distribute nutrients through the Plane's ocean.
+
+> [!abstract|callout-pending] [[Meta/Meta|Meta]] || Pending Future Development!
+> When the setting has developed further some sections of this article could be elaborated on. If you believe that the article requires urgent expansion please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
+>
+> *This article could use an image to help readers visualize the concept.*

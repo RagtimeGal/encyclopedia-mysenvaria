@@ -8,8 +8,6 @@ status:
   scope: brief
   progress: complete
   future: [pending]
-needs:
-  - infobox
 ---
 
 Summoning grass is a species of grass which has a symbiotic relationship with some species of grasshopper and mesopredators. When eaten the grass notifies the insects of damage, who then release a call which attracts predators.

@@ -8,8 +8,6 @@ status:
   scope: brief
   progress: wip
   future: []
-has:
-  - image
 ---
 
 > [!note|callout-wip] [[Meta/Meta|Meta]] || This Article's a Work in Progress!

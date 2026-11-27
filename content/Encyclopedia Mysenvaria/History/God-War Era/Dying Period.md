@@ -8,9 +8,6 @@ status:
   scope: standard
   progress: complete
   future: [review]
-has:
-  - image
-  - featured_data
 event:
   - start_desc: "start_desc"
     end_desc: "end_desc"

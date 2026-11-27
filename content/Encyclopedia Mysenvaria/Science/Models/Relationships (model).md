@@ -8,10 +8,8 @@ status:
   scope: brief
   progress: complete
   future: [pending]
-needs:
-  - graphics
 callout_notes:
-  pending: "*This article could use a section on the history of its discovery.*"
+  pending: "*This article could use a section on the history of its discovery. This article could use a graphic to help readers visualize the concept.*"
 ---
 
 *For linguistic relationships, see [[Encyclopedia Mysenvaria/Culture/Languages/Concepts/Relationships (linguistics)|Relationships (linguistics)]].*
@@ -34,4 +32,4 @@ Relationships are complex and hard to understand, but they are made up of a few 
 > [!abstract|callout-pending] [[Meta/Meta|Meta]] || Pending Future Development!
 > When the setting has developed further some sections of this article could be elaborated on. If you believe that the article requires urgent expansion please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 >
-> *This article could use a section on the history of its discovery.*
+> *This article could use a section on the history of its discovery. This article could use a graphic to help readers visualize the concept.*

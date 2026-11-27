@@ -118,8 +118,6 @@ status:
   scope: standard
   progress: empty
   future: []
-needs:
-  - infobox
 subpage:
   - title: "God of Actinium"
     aliases:

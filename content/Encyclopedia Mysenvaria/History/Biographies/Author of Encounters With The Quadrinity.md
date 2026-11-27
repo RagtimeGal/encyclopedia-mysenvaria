@@ -8,8 +8,6 @@ status:
   scope: standard
   progress: empty
   future: []
-needs:
-  - infobox
 person:
   - name: "Author of Encounters With The Quadrinity"
     birth_date: []

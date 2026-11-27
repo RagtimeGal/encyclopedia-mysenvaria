@@ -8,8 +8,6 @@ status:
   scope: standard
   progress: empty
   future: []
-needs:
-  - infobox
 person:
   - name: "Academy Publishing Founder"
     birth_date: []

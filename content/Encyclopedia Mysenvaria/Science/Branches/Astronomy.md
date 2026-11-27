@@ -10,8 +10,6 @@ status:
   scope: standard
   progress: outdated
   future: []
-has:
-  - featured_data
 featured_data:
   fun_facts: ["ff1"]
 ---

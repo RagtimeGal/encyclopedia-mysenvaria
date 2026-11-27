@@ -8,14 +8,10 @@ status:
   scope: brief
   progress: complete
   future: [pending]
-has:
-  - featured_data
-needs:
-  - image
 featured_data:
   fun_facts: ["ff1"]
 callout_notes:
-  pending: "*This page could use further elaboration on the history of the Heavens, especially its cultural impact.*"
+  pending: "*This page could use further elaboration on the history of the Heavens, especially its cultural impact. This article could use an image to help readers visualize the concept.*"
 ---
 %%
 "ff1": "... that [[Encyclopedia Mysenvaria/Geography/Natural Features/Heaven|heaven]] exists beyond the [[Encyclopedia Mysenvaria/Geography/Natural Features/Atmosphere|atmosphere]], is devoid of air, and is where [[Encyclopedia Mysenvaria/Science/Phenomena/Stars|published stars]] reside?"
@@ -30,4 +26,4 @@ The heavens were not necessarily created but instead have always existed. The [[
 > [!abstract|callout-pending] [[Meta/Meta|Meta]] || Pending Future Development!
 > When the setting has developed further some sections of this article could be elaborated on. If you believe that the article requires urgent expansion please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 >
-> *This page could use further elaboration on the history of the Heavens, especially its cultural impact.*
+> *This page could use further elaboration on the history of the Heavens, especially its cultural impact. This article could use an image to help readers visualize the concept.*

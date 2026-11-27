@@ -8,8 +8,6 @@ status:
   scope: brief
   progress: complete
   future: [pending]
-needs:
-  - infobox
 ---
 
 Walking snails are a small group of large snails defined primarily by the modification of their shells and tails which are modified for a tripod style of 'walking'. Walking snails are exclusively native to the [[Encyclopedia Mysenvaria/Geography/Natural Features/Northern Continent|New World]].

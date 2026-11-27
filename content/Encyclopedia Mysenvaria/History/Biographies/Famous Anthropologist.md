@@ -8,8 +8,6 @@ status:
   scope: standard
   progress: empty
   future: []
-needs:
-  - infobox
 person:
   - name: "Famous Anthropologist"
     birth_date: []

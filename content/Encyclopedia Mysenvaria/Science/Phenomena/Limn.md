@@ -8,15 +8,11 @@ status:
   scope: standard
   progress: complete
   future: [pending]
-has:
-  - featured_data
-needs:
-  - graphics
 featured_data:
   featured_desc: "featured_desc"
   fun_facts: ["ff1","ff2"]
 callout_notes:
-  pending: "*This article could use elaboration on its history and impact on cultures.*"
+  pending: "*This article could use elaboration on its history and impact on cultures. This article could use a graphic to help readers visualize the concept.*"
 ---
 %%
 "featured_desc": "**[[Encyclopedia Mysenvaria/Science/Phenomena/Limn|Limn]]**, as described in the [[Encyclopedia Mysenvaria/Science/Models/Universal Strata Model|Universal Strata Model]], is a product of [[Encyclopedia Mysenvaria/Science/Phenomena/Natural Personification|Natural Personification]], specifically Natural Diffusion: a result of Reality's unstable nature, allowing Nature to seep in. Limn is a strange substance, obeying neither the laws of the Real or Unreal. Because of this, limn is not a true [[Encyclopedia Mysenvaria/Science/Phenomena/Entity (phenomenon)|entity]] as defined by the USM, as it is not constructed from a normal [[Encyclopedia Mysenvaria/Science/Models/Material|material]] structure."
@@ -53,4 +49,4 @@ Sophonts do not possess limnary presses—instead, they press their own artifici
 > [!abstract|callout-pending] [[Meta/Meta|Meta]] || Pending Future Development!
 > When the setting has developed further some sections of this article could be elaborated on. If you believe that the article requires urgent expansion please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 >
-> *This article could use elaboration on its history and impact on cultures.*
+> *This article could use elaboration on its history and impact on cultures. This article could use a graphic to help readers visualize the concept.*

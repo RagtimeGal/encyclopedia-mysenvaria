@@ -8,8 +8,6 @@ status:
   scope: standard
   progress: outdated
   future: [pending]
-has:
-  - video
 callout_notes:
   pending: "*This article could use elaboration in its history section.*"
 ---

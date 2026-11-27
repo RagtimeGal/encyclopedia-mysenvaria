@@ -18,8 +18,6 @@ status:
   scope: standard
   progress: wip
   future: []
-needs:
-  - infobox
 subpage:
   - title: "God of Past"
     aliases:

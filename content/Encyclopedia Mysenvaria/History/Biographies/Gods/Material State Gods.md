@@ -12,8 +12,6 @@ status:
   scope: standard
   progress: stub
   future: []
-needs:
-  - infobox
 subpage:
   - title: "God of Solids"
     aliases:

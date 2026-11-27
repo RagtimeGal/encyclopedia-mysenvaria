@@ -7,12 +7,12 @@ type: article
 status:
   scope: standard
   progress: wip
-  future: []
-needs:
-  - image
+  future: [pending]
 featured_data:
   featured_desc: "featured_desc"
   fun_facts: ["ff1"]
+callout_notes:
+  pending: "*This article could use an image to help readers visualize the concept.*"
 ---
 %%
 featured_desc: **[[Encyclopedia Mysenvaria/Geography/Abstract Features/Harmony Line|The Harmony Line]]** is a simplified two-dimensional projection of the [[Encyclopedia Mysenvaria/Geography/Stars/Harmonic Treaty|Harmonic Treaties]] orbital path onto the [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane]]. The harmony line is a tool used by [[Encyclopedia Mysenvaria/Science/Branches/Astronomy|astronomers]] and [[Encyclopedia Mysenvaria/Science/Branches/Meteorology|meteorologists]] for education and prediction regarding the impact of the Harmonic Treaty on the Plane.
@@ -35,3 +35,8 @@ These factors give the Treaty its unique orbital pattern amongst the [[Encyclope
 The Harmonic Treaty was created at the end of the [[Encyclopedia Mysenvaria/History/God-War Era/God-War Era|God-War Era]], marking the beginning of the [[Encyclopedia Mysenvaria/History/Post-War Era/Post-War Era|Post-War Era]]. The Treaty's great impacts on the world would make it the focus of many developing nations interests. It would not take long following its creation for the first civilizations to begin modeling its orbit, creating the first depictions of the harmony line.
 
 These models would be used for [[Encyclopedia Mysenvaria/Science/Technologies/Measurement|measuring]] time, creating the first primitive forms of [[Encyclopedia Mysenvaria/Science/Technologies/Clock|clocks]] by tracking the position or size of the Treaty in the sky relative to one's position on the Plane. These would later be refined into more complex devices and easier tools to tell the time.
+
+> [!abstract|callout-pending] [[Meta/Meta|Meta]] || Pending Future Development!
+> When the setting has developed further some sections of this article could be elaborated on. If you believe that the article requires urgent expansion please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
+>
+> *This article could use an image to help readers visualize the concept.*

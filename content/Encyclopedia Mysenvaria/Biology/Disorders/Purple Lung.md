@@ -11,8 +11,6 @@ status:
   scope: brief
   progress: complete
   future: [pending]
-needs:
-  - infobox
 featured_data:
   fun_facts: ["ff1"]
 ---

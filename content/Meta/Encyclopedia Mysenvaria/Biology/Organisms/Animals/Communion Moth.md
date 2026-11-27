@@ -19,6 +19,7 @@ status:
 > This article is an addendum, it provides metatextual context to a diegetic article. Visit the parent article here: [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Communion Moth|Communion Moth]]!
 
 # Writer's Note
+This came from a Discord brainstorming session:
 - You have this species of moth, which in the case of Mysenvar are probably fucking massive moths, that have a life cycle incredibly similar to that of a Mexican jumping bean moth. People have domesticated these moths (and the plant they parasitize).
 - The larvae of these moths, which burrow into the seeds of the plant, are capable of long-distance communication. They communicate bad things, like drowning and burning, and when others receive the signal they hop instinctively in the hopes to get away from it (even if they aren't directly affected by it).
   - Essentially in wild individuals, you imagine that most of them are probably around the same tree, so when something happens to one it's best practice to try and get away for your own survival.

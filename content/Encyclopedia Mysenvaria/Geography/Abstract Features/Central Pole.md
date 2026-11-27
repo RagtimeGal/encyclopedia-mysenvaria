@@ -10,9 +10,6 @@ status:
   scope: standard
   progress: complete
   future: [pending]
-has:
-  - image
-  - featured_data
 featured_data:
   featured_desc: "featured_desc"
   featured_image: "featured_image"

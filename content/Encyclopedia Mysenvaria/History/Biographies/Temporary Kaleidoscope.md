@@ -12,8 +12,6 @@ status:
   scope: standard
   progress: empty
   future: []
-needs:
-  - infobox
 person:
   - name: "Temporary Kaleidoscope"
     birth_date: []

@@ -8,8 +8,6 @@ status:
   scope: generated
   progress: complete
   future: []
-has:
-  - infobox
 ---
 
 > [!summary] 7th Century AT

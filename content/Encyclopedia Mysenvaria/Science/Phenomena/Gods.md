@@ -9,15 +9,11 @@ status:
   scope: standard
   progress: complete
   future: [pending]
-has:
-  - featured_data
-needs:
-  - graphics
 featured_data:
   featured_desc: "featured_desc"
   fun_facts: ["ff1","ff2","ff3"]
 callout_notes:
-  pending: "*This article could use expansion on the history and cultural impact of Gods.*"
+  pending: "*This article could use expansion on the history and cultural impact of Gods. This article could use a graphic to help readers visualize the concept.*"
 ---
 %%
 "featured_desc": "**[[Encyclopedia Mysenvaria/Science/Phenomena/Gods|Gods]]**, as described by the [[Encyclopedia Mysenvaria/Science/Models/Universal Strata Model|Universal Strata Model]], are a product of [[Encyclopedia Mysenvaria/Science/Phenomena/Natural Personification|Natural Personification]], specifically Material Concentration: the result of the Unreal's inability to manage excess amounts of Real. Gods are subject to unique rules imposed on them by this altered and improvised form of Unreal. Despite this Gods are capable of interacting and existing in Reality like normal [[Encyclopedia Mysenvaria/Science/Phenomena/Entity (phenomenon)|entities]]."
@@ -79,4 +75,4 @@ The exact mechanisms by which a God's death works are debated, but it's believed
 > [!abstract|callout-pending] [[Meta/Meta|Meta]] || Pending Future Development!
 > When the setting has developed further some sections of this article could be elaborated on. If you believe that the article requires urgent expansion please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 >
-> *This article could use expansion on the history and cultural impact of Gods.*
+> *This article could use expansion on the history and cultural impact of Gods. This article could use a graphic to help readers visualize the concept.*

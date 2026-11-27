@@ -8,11 +8,6 @@ status:
   scope: standard
   progress: outdated
   future: [pending]
-has:
-  - image
-  - video
-  - addendum
-  - featured_data
 featured_data:
   fun_facts: ["ff1"]
 callout_notes:

@@ -8,8 +8,6 @@ status:
   scope: brief
   progress: complete
   future: [pending]
-needs:
-  - infobox
 ---
 
 Terrestrial squid is a group of squid made up of individuals who can live on land for extended periods of time. Individuals range across the [[Encyclopedia Mysenvaria/Geography/Natural Features/Northern Continent|New]] and [[Encyclopedia Mysenvaria/Geography/Natural Features/Southern Continent|Old World]] in highly humid and wet areas, ranging from the tropics to the arctic.

@@ -8,8 +8,6 @@ status:
   scope: standard
   progress: complete
   future: [review]
-has:
-  - featured_data
 event:
   - start_desc: "start_desc"
     start_date: [-178,328]

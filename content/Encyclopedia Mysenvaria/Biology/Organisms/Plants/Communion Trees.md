@@ -8,8 +8,6 @@ status:
   scope: brief
   progress: complete
   future: [pending]
-needs:
-  - infobox
 ---
 
 Communion Trees are a domesticated species of tree which have a symbiotic relationship with [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Communion Moth|communion moths]].

@@ -8,8 +8,6 @@ status:
   scope: brief
   progress: empty
   future: []
-has:
-  - featured_data
 featured_data:
   fun_facts: ["ff1"]
 ---

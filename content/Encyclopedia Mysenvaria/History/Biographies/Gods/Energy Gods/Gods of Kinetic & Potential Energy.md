@@ -13,8 +13,6 @@ status:
   scope: standard
   progress: stub
   future: []
-needs:
-  - infobox
 ---
 
 > [!note|callout-stub] [[Meta/Meta|Meta]] || This Article's a Stub!

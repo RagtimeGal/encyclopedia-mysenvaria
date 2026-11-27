@@ -8,8 +8,6 @@ status:
   scope: brief
   progress: complete
   future: [pending]
-needs:
-  - infobox
 ---
 
 Mirror flowers are a group of carnivorous flowering plants found in the [[Encyclopedia Mysenvaria/Geography/Natural Features/Northern Continent|New World]] which grow metallic mirror-like petals used to disorient and ignite prey.

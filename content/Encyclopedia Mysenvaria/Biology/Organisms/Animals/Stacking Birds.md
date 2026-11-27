@@ -8,10 +8,6 @@ status:
   scope: brief
   progress: complete
   future: [pending]
-has:
-  - addendum
-needs:
-  - infobox
 ---
 
 Stacking birds are a domesticated species of small nestless bird known for their ability to balance eggs and other individuals on their backs. Wild individuals are native to small portions of the [[Encyclopedia Mysenvaria/Geography/Natural Features/Southern Continent|Old World]] where they are not hunted by predators due to their poisonous feathers and skin.

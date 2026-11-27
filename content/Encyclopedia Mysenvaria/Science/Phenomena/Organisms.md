@@ -7,9 +7,9 @@ type: article
 status:
   scope: standard
   progress: outdated
-  future: []
-needs:
-  - graphics
+  future: [pending]
+callout_notes:
+  pending: "*This article could use a graphic to help readers visualize the concept.*"
 ---
 
 > [!note|callout-outdated] [[Meta/Meta|Meta]] || This Article's Outdated!
@@ -32,3 +32,8 @@ It is unknown what the most recently created organism is, but is hypothesized by
 [[Encyclopedia Mysenvaria/Science/Branches/Taxonomy|Taxonomy]] is the study of the classification of organisms. [[Encyclopedia Mysenvaria/Science/Models/Criterial Classification|Tri-criterial classification]] was one of the first great theories of biological taxonomy. Tri-criterial classification sorts organisms according to three criterion, their [[Encyclopedia Mysenvaria/Science/Models/Dietary Classification|diet]], [[Encyclopedia Mysenvaria/Science/Models/Body Plan|body plan]], and [[Encyclopedia Mysenvaria/Science/Models/Tri-Criterial Niches|historic niche]]. Tri-criterial classification is now widely considered an obsolete form of taxonomic ranking of organisms, replaced with the more widely recognized [[Encyclopedia Mysenvaria/Science/Models/Evolutionary Classification|evolutionary classification]]. Evolutionary classification poses that Gods conceptually or physically added to or modified organisms in order to create new organisms, creating a tree-like structure of evolving ideas. 
 
 Within evolutionary classification the idea of taxa and [[Encyclopedia Mysenvaria/Science/Models/Common Ancestors|common ancestors]] arises. Taxon are populations of related organisms, for instance the taxon for worms includes any populations of animals which share a common ancestor which lacked an internal skeletal structure and any external manipulable limbs. The current most plausible evolutionary classification taxonomical tree, proposed by [[Encyclopedia Mysenvaria/History/Biographies/Discoverer of Evolution|Discoverer of Evolution]] in his work *[[Encyclopedia Mysenvaria/Arts/Useful Arts/Literature/Non-fiction/Evolutionary Classification In The Modern World|Evolutionary Classification In The Modern World]]*, proposes over 100 separate taxa of animals and plants. This evolutionary tree has been built upon in more recent works, like  
+
+> [!abstract|callout-pending] [[Meta/Meta|Meta]] || Pending Future Development!
+> When the setting has developed further some sections of this article could be elaborated on. If you believe that the article requires urgent expansion please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
+>
+> *This article could use a graphic to help readers visualize the concept.*

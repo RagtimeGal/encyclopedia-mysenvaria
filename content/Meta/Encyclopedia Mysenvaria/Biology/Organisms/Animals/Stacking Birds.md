@@ -19,6 +19,7 @@ status:
 > This article is an addendum, it provides metatextual context to a diegetic article. Visit the parent article here: [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Stacking Birds|Stacking Birds]]!
 
 # Writer's Note
+This came from a Discord brainstorming session:
 - There's a species of very distinctly plumed kiwi-like nestless flightless bird which lay one-to-two highly conical eggs at a time and scoop them up onto their backs where they carry them.
 - These birds possibly come from a predator-free ecosystem? Or otherwise one where they have very few natural predators? Perhaps their feathers are poisonous, and so they don't naturally have to worry about predators (I like this option)?
   - I like the idea that they carry their chicks on their backs too. The chicks likely haven't developed the poison in their feathers, and so may be appetizing to prey. So, it's safer to carry them on your back where if prey gets ahold of them they may also likely get ahold of you too, thus poisoning them.

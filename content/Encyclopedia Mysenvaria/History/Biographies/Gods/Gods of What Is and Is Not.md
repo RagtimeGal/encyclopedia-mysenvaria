@@ -11,10 +11,6 @@ status:
   scope: standard
   progress: wip
   future: []
-has:
-  - featured_data
-needs:
-  - infobox
 person:
   - name: "Gods of What Is and Is Not"
     major_event: false

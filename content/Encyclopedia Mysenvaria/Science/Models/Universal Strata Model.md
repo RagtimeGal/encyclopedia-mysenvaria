@@ -16,9 +16,6 @@ status:
   scope: standard
   progress: complete
   future: [pending]
-has:
-  - image
-  - featured_data
 featured_data:
   fun_facts: ["ff1"]
 callout_notes:

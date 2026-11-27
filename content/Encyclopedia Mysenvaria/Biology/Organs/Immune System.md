@@ -8,8 +8,6 @@ status:
   scope: brief
   progress: empty
   future: []
-has:
-  - featured_data
 ---
 
 > [!note|callout-empty] [[Meta/Meta|Meta]] || Here be Dragons!

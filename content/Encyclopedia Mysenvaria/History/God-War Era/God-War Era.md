@@ -8,8 +8,6 @@ status:
   scope: overview
   progress: empty
   future: []
-has:
-  - featured_data
 event:
   - start_desc: "start_desc1"
     end_desc: "end_desc1"

@@ -8,8 +8,6 @@ status:
   scope: standard
   progress: empty
   future: []
-has:
-  - featured_data
 event:
   - start_desc: "start_desc1"
     start_date: [-145,1]

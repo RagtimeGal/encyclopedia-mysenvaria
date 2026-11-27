@@ -12,8 +12,6 @@ status:
   scope: standard
   progress: empty
   future: []
-needs:
-  - infobox
 person:
       - name: "God of Iron"
         birth_date: [-178,328]

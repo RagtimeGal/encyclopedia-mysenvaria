@@ -7,9 +7,9 @@ type: article
 status:
   scope: brief
   progress: idea
-  future: []
-needs:
-  - graphics
+  future: [pending]
+callout_notes:
+  pending: "*This article could use a graphic to help readers visualize the concept.*"
 ---
 
 > [!note|callout-idea] [[Meta/Meta|Meta]] || This Article's an Idea!
@@ -40,3 +40,8 @@ needs:
 - **Lava Domes**: Steep-sided, dome-like; formed by highly viscous lava; potential for explosive activity. 
   - **Common Locations**: Volcanic arcs, continental volcanic regions, associated with stratovolcanoes and caldera complexes.
 # Significance
+
+> [!abstract|callout-pending] [[Meta/Meta|Meta]] || Pending Future Development!
+> When the setting has developed further some sections of this article could be elaborated on. If you believe that the article requires urgent expansion please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
+>
+> *This article could use a graphic to help readers visualize the concept.*

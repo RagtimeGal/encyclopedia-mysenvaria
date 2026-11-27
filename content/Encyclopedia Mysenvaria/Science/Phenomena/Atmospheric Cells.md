@@ -8,8 +8,6 @@ status:
   scope: standard
   progress: outdated
   future: [pending]
-has:
-  - image
 callout_notes:
   pending: "*This article can use a section on how it was discovered.*"
 ---

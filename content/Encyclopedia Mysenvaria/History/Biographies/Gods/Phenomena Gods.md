@@ -10,8 +10,6 @@ status:
   scope: standard
   progress: empty
   future: []
-needs:
-  - infobox
 ---
 
 > [!note|callout-empty] [[Meta/Meta|Meta]] || Here be Dragons!
