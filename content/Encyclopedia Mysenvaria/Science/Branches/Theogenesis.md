@@ -29,6 +29,3 @@ Theogenesis is the [[Encyclopedia Mysenvaria/Science/Science#Branches|scientific
 # Sub-disciplines
 ## Hemitheogenesis
 
-# History
-
-# Significance
