@@ -16,7 +16,7 @@ status:
 Mysenvar is © 2022-2026 Ragno, all rights reserved.
 
 The *Encyclopedia Mysenvaria* (the "Project") contains both **content** (written material, lore, images, etc.) and **code** (backend, structure, and functionality powered by Quartz). Content includes:
-- Everything located in the `content/` folder of the repository.
+- Everything located in the `content/` folder of the repository, excluding everything in `content/Meta/Programs`.
 - `icon.png` and `og-image.png` located in `quartz/static/`.
 Everything in the repository which is not content is considered code. The Project's content and code are subject to two distinct licenses.
 
