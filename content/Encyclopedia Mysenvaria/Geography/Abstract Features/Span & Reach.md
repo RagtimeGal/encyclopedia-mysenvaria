@@ -15,7 +15,7 @@ status:
 featured_data:
   fun_facts: ["ff1"]
 callout_notes:
-  pending: "*This article could use a subsection describing the history of its invention and the impact it made on the Plane. This article could use an image to help readers visualize the concept.*"
+  pending: "This article could use a subsection describing the history of its invention and the impact it made on the Plane. This article could use an image to help readers visualize the concept."
 ---
 %%
 "ff1": "... that [[Encyclopedia Mysenvaria/Geography/Abstract Features/Span & Reach|span & reach]] is the most commonly used coordinate system for [[Encyclopedia Mysenvaria/Science/Technologies/Measurement|measuring]] and describing position of things on the [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane]]?"
@@ -31,4 +31,4 @@ A position in the coordinate system is represented in the format (Span°, Reach)
 > [!abstract|callout-pending] [[Meta/Meta|Meta]] || Pending Future Development!
 > When the setting has developed further some sections of this article could be elaborated on. If you believe that the article requires urgent expansion please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 >
-> *This article could use a subsection describing the history of its invention and the impact it made on the Plane. This article could use an image to help readers visualize the concept.*
+> This article could use a subsection describing the history of its invention and the impact it made on the Plane. This article could use an image to help readers visualize the concept.

@@ -7733,6 +7733,11 @@ index:
       Description: star[].desc
 ---
 
+> [!warning|callout-names] [[Meta/Meta|Meta]] || Placeholders Ahead!
+> Some names mentioned in this article are placeholders. Placeholder names may resemble the names of real people, places, or things. They may also be direct descriptions of whatever they are naming. Some may even be random strings of letters or numbers.
+>
+> Temporary placeholders are used because conlanging is hard. If you've discovered a name which has the perfect opportunity to be updated please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
+
 The Quickening System is one of the largest [[Encyclopedia Mysenvaria/Science/Phenomena/Stars|star systems]] in the [[Encyclopedia Mysenvaria/Geography/Natural Features/Sky|sky]], centered around the host of the system, the First Lessers Star, the system tracks the rapid expansion of the [[Encyclopedia Mysenvaria/Science/Phenomena/Gods|Gods]] which occurred during the [[Encyclopedia Mysenvaria/History/God-War Era/Quickening|Quickening]]. The First Lessers Star, created by the [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of Matter, Energy, Time, and Space|God of Matter]], documents their creation of the [[Encyclopedia Mysenvaria/History/Biographies/Gods/Elemental Gods|Elemental Gods]]. Every other star in the system, of which there are a total 428, was published by other Gods to document the creation of their own children via [[Encyclopedia Mysenvaria/Science/Phenomena/Gods#Creation & Domains|domain subdivision]].
 
 The quickening system is located directly above the [[Encyclopedia Mysenvaria/Geography/Abstract Features/Central Pole|central pole]] and clustered together in a spherical shape. The furthest star from the host is the ???-19 Isotopes Star, which is located 1.4k km from the First Lessers Star. The closest is the New Motion Star, which is only 46.9 km from the host. 

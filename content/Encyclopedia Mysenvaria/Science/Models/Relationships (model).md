@@ -9,12 +9,19 @@ status:
   progress: complete
   future: [pending]
 callout_notes:
-  pending: "*This article could use a section on the history of its discovery. This article could use a graphic to help readers visualize the concept.*"
+  pending: "This article could use a section on the history of its discovery. This article could use a graphic to help readers visualize the concept."
+hatnotes:
+  - type: about
+    topic: linguistic relationships
+    link: "hatnote1"
 ---
+%%
+"hatnote1": "[[Encyclopedia Mysenvaria/Culture/Languages/Concepts/Relationships (linguistics)|Relationships (linguistics)]]"
+%%
 
-*For linguistic relationships, see [[Encyclopedia Mysenvaria/Culture/Languages/Concepts/Relationships (linguistics)|Relationships (linguistics)]].*
+> [!hatnote|about] *For linguistic relationships, see [[Encyclopedia Mysenvaria/Culture/Languages/Concepts/Relationships (linguistics)|Relationships (linguistics)]].*
 
-The [[Encyclopedia Mysenvaria/Science/Models/Universal Strata Model|Universal Strata Model]] defines a relationship as the interaction between Real [[Encyclopedia Mysenvaria/Science/Phenomena/Entity (phenomenon)|entities]] and Unreal laws which creates behavior. Relationships are, at their core, rules which define how entities interact with one another. These rules turn the otherwise inert Real into the active agents of [[Encyclopedia Mysenvaria/Science/Models/Material|material structure]]. This phenomenon comes about as a result of the Real's and Unreal's interaction with one another.
+The [[Encyclopedia Mysenvaria/Science/Models/Universal Strata Model|Universal Strata Model]] defines a relationship as the interaction between Real [[Encyclopedia Mysenvaria/Science/Phenomena/Entity (Phenomenon)|entities]] and Unreal laws which creates behavior. Relationships are, at their core, rules which define how entities interact with one another. These rules turn the otherwise inert Real into the active agents of [[Encyclopedia Mysenvaria/Science/Models/Material|material structure]]. This phenomenon comes about as a result of the Real's and Unreal's interaction with one another.
 
 Unreal, and thus Relationships, are theoretically capable of [[Encyclopedia Mysenvaria/Science/Phenomena/Natural Personification|natural personification]] into [[Encyclopedia Mysenvaria/Science/Phenomena/Stars|stars]], though no instance of this has ever been recorded. The reason for this is unclear and has led to some debate by scholars over the legitimacy of the claim that stars can personify. Stars are written in one of two languages: [[Encyclopedia Mysenvaria/Culture/Languages/Starscript|Starscript]] or [[Encyclopedia Mysenvaria/Culture/Languages/God Tongue|God Tongue]]. These languages are important because unlike other languages—which have [[Encyclopedia Mysenvaria/Culture/Languages/Concepts/Relationships (linguistics)|linguistic relationships]], capable of being metaphorical, connotative, and implicative—they express relationships through literal relation gates.
 
@@ -32,4 +39,4 @@ Relationships are complex and hard to understand, but they are made up of a few 
 > [!abstract|callout-pending] [[Meta/Meta|Meta]] || Pending Future Development!
 > When the setting has developed further some sections of this article could be elaborated on. If you believe that the article requires urgent expansion please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 >
-> *This article could use a section on the history of its discovery. This article could use a graphic to help readers visualize the concept.*
+> This article could use a section on the history of its discovery. This article could use a graphic to help readers visualize the concept.

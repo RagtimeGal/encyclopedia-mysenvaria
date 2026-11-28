@@ -9,11 +9,16 @@ status:
   progress: outdated
   future: [pending]
 callout_notes:
-  pending: "*This article could use a graphic to help readers visualize the concept.*"
+  pending: "This article could use a graphic to help readers visualize the concept."
 ---
 
 > [!note|callout-outdated] [[Meta/Meta|Meta]] || This Article's Outdated!
 > This article is known to no longer provide a sufficiently comprehensive and up-to-date overview of its topic. Think it's in urgent need of being rewritten? File a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
+
+> [!warning|callout-names] [[Meta/Meta|Meta]] || Placeholders Ahead!
+> Some names mentioned in this article are placeholders. Placeholder names may resemble the names of real people, places, or things. They may also be direct descriptions of whatever they are naming. Some may even be random strings of letters or numbers.
+>
+> Temporary placeholders are used because conlanging is hard. If you've discovered a name which has the perfect opportunity to be updated please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 
 Evolutionary classification is a system of [[Encyclopedia Mysenvaria/Science/Branches/Taxonomy|taxonomic]] classification of [[Encyclopedia Mysenvaria/Science/Phenomena/Organisms|organisms]] which poses that organisms may be divided into groups based on history of creation, similarity of concept, and execution by the Gods. This type of classification gives rise to a tree-like structure showing the evolution of concepts Gods had while creating organisms during the [[Encyclopedia Mysenvaria/History/God-War Era/God-War Era|God-War]]. The idea of evolutionary classification is opposed to the idea of [[Encyclopedia Mysenvaria/Science/Models/Criterial Classification|tri-criterial classification]] which believes that organisms should not be organized by relativity of creation but instead simply by biological factors.
 # History
@@ -67,4 +72,4 @@ Taxa2-->Taxa24[Synapsids]
 > [!abstract|callout-pending] [[Meta/Meta|Meta]] || Pending Future Development!
 > When the setting has developed further some sections of this article could be elaborated on. If you believe that the article requires urgent expansion please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 >
-> *This article could use a graphic to help readers visualize the concept.*
+> This article could use a graphic to help readers visualize the concept.

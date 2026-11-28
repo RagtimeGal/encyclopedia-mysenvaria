@@ -23,6 +23,11 @@ status:
 > [!note|callout-outdated] [[Meta/Meta|Meta]] || This Article's Outdated!
 > This article is known to no longer provide a sufficiently comprehensive and up-to-date overview of its topic. Think it's in urgent need of being rewritten? File a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 
+> [!warning|callout-names] [[Meta/Meta|Meta]] || Placeholders Ahead!
+> Some names mentioned in this article are placeholders. Placeholder names may resemble the names of real people, places, or things. They may also be direct descriptions of whatever they are naming. Some may even be random strings of letters or numbers.
+>
+> Temporary placeholders are used because conlanging is hard. If you've discovered a name which has the perfect opportunity to be updated please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
+
 Sophonts are seemingly living [[Encyclopedia Mysenvaria/Science/Phenomena/Organisms|organism]]-like objects capable of self-reflection which are aware of their own existence. Known sophonts are humans, [[Encyclopedia Mysenvaria/Biology/Organisms/Plants/Elven Fungus|elves]], dwarves, [[Encyclopedia Mysenvaria/Science/Phenomena/Gods|Gods]], and [[Encyclopedia Mysenvaria/Science/Phenomena/Half-Gods|Half-Gods]]. The first sophonts outside of Gods were humans. The exact mechanics of sophonce are unknown and widely debated across many [[Encyclopedia Mysenvaria/Indexes/Science/Branches/List of Scientific Branches|branches]] of [[Encyclopedia Mysenvaria/Science/Science|science]].
 # Definition
 Sentience is the simplest form of consciousness, it is an organisms ability to sense stimuli. All organisms are to some degree sentient, although it is generally agreed upon that some organisms are more sentient than others. Animals possess a higher form of sentience than plants, but both are sentient. Sentient organisms may also be sapient, which is to be able to ponder on decisions and come up with solutions by interpreting incoming stimuli. After sentience is sophonce, the ability to understand that you are alive, to think about yourself and reflect on experience, it is the ability to be critical of oneself, to consciously make efforts in good.

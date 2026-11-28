@@ -65,6 +65,11 @@ event:
 "start_desc13": "**The** ***[[Encyclopedia Mysenvaria/Arts/Useful Arts/Literature/Non-fiction/Encyclopedia Mysenvaria|Thirteenth Edition Encyclopedia Mysenvaria]]*** is published by [[Encyclopedia Mysenvaria/Culture/Organizations/Academy Publishing|Academy Publishing]]."
 %%
 
+> [!warning|callout-names] [[Meta/Meta|Meta]] || Placeholders Ahead!
+> Some names mentioned in this article are placeholders. Placeholder names may resemble the names of real people, places, or things. They may also be direct descriptions of whatever they are naming. Some may even be random strings of letters or numbers.
+>
+> Temporary placeholders are used because conlanging is hard. If you've discovered a name which has the perfect opportunity to be updated please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
+
 The *Encyclopedia Mysenvaria* is a series of encyclopedic works which have been produced and published since [[Encyclopedia Mysenvaria/Indexes/History/Decades/1310s AT#1313 AT|1313]]. Originally hand written, compiled, and published independently by [[Encyclopedia Mysenvaria/History/Biographies/Academy Publishing Founder|Academy Publishing Founder]], today the encyclopedia is published by [[Encyclopedia Mysenvaria/Culture/Organizations/Academy Publishing|Academy Publishing]] and written by a diverse cast of scholarly contributors. The *Mysenvaria*, over its 183 years of publication, has released 13 editions. The latest edition spans 26 volumes including: 2 indexes, 14 micro-article volumes, and 10 macro-article volumes.
 
 The *Mysenvaria* during its publication history has gained its title as one of the most accredited encyclopedic works ever written.

@@ -1,9 +1,11 @@
 ---
 title: "Index of Articles by Status"
+aliases:
+  - "Indexes (Addendum)"
 enableToc: true
 tags:
-  - topic/meta
-type: index
+  - topic/meta/addendum
+type: addendum
 status:
   scope: generated
   progress: complete
@@ -25,6 +27,14 @@ index:
 
 > [!abstract|callout-meta-general] [[Meta/Meta|Meta]] || Fourth Wall Ahead!
 > The following article is metatextual. It provides information on what the *Encyclopedia Mysenvaria* is, how it should be used, how you can use it, and how you can help improve it.
+
+> [!hint|callout-addendum] [[Meta/Meta|Meta]] || Addendum Here!
+> This article is an addendum, it provides metatextual context to a diegetic article. Visit the parent article here: [[Encyclopedia Mysenvaria/Indexes/Indexes|Indexes]]!
+
+> [!warning|callout-names] [[Meta/Meta|Meta]] || Placeholders Ahead!
+> Some names mentioned in this article are placeholders. Placeholder names may resemble the names of real people, places, or things. They may also be direct descriptions of whatever they are naming. Some may even be random strings of letters or numbers.
+>
+> Temporary placeholders are used because conlanging is hard. If you've discovered a name which has the perfect opportunity to be updated please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 
 The following is a list of all articles from across the *Encyclopedia Mysenvaria*, sorted by the article's status.
 # Articles by Status
@@ -93,7 +103,7 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - Caesium Isotopes Star
 - Calcium Isotopes Star
 - Californium Isotopes Star
-- [[Meta/Callouts|Callouts]]
+- [[Meta/Writing Guidelines/Callouts|Callouts]]
 - [[Encyclopedia Mysenvaria/Geography/Abstract Features/Cardinal Points|Cardinal Points]]
 - [[Encyclopedia Mysenvaria/Geography/Abstract Features/Central Pole|Central Pole]]
 - Cerium Isotopes Star
@@ -138,7 +148,7 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[_index|Encyclopedia Home]]
 - [[Encyclopedia Mysenvaria/Arts/Useful Arts/Literature/Non-fiction/Encyclopedia Mysenvaria|Encyclopedia Mysenvaria]]
 - Energy Division Star
-- [[Encyclopedia Mysenvaria/Science/Phenomena/Entity (Phenomenon)|Entity (phenomenon)]]
+- [[Encyclopedia Mysenvaria/Science/Phenomena/Entity (Phenomenon)|Entity (Phenomenon)]]
 - Erbium Isotopes Star
 - Europium Isotopes Star
 - [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Fairy Cats|Fairy Cats]]
@@ -368,7 +378,7 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - Mendelevium Isotopes Star
 - Mercury Isotopes Star
 - [[Meta/Meta|Meta]]
-- [[Meta/Metadata|Metadata]]
+- [[Meta/Writing Guidelines/Metadata|Metadata]]
 - Metal Allotropes Star
 - [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Mimic Cuttlefish|Mimic Cuttlefish]]
 - [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Mimic Owl|Mimic Owl]]
@@ -528,6 +538,7 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - Volcanism Star
 - [[Encyclopedia Mysenvaria/Biology/Organisms/Animals/Walking Snail|Walking Snail]]
 - Weather Star
+- [[Meta/Writing Guidelines/Writing Guidelines|Writing Guidelines]]
 - Xenon Isotopes Star
 - Ytterbium Isotopes Star
 - Yttrium Isotopes Star
@@ -576,7 +587,7 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[Encyclopedia Mysenvaria/Geography/Stars/Star Systems/Ending Star System|Ending Star System]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Energy Act|Energy Act]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Energy Gods|Energy Gods]]
-- [[Encyclopedia Mysenvaria/Culture/Languages/Concepts/Entity (linguistics)|Entity (linguistics)]]
+- [[Encyclopedia Mysenvaria/Culture/Languages/Concepts/Entity (Linguistics)|Entity (Linguistics)]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Evacuation Star|Evacuation Star]]
 - [[Encyclopedia Mysenvaria/Arts/Useful Arts/Literature/Non-fiction/Evolutionary Classification In The Modern World|Evolutionary Classification In The Modern World]]
 - [[Encyclopedia Mysenvaria/Culture/Occupations & Crafts/Exploring|Exploring]]
@@ -747,6 +758,7 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[Encyclopedia Mysenvaria/History/Golden Age/Golden Age|Golden Age]]
 - [[Encyclopedia Mysenvaria/History/God-War Era/Great Flood|Great Flood]]
 - [[Encyclopedia Mysenvaria/Geography/Natural Features/Great Oceanic Crater|Great Oceanic Crater]]
+- [[Encyclopedia Mysenvaria/History/God-War Era/Great Poleward Fog Migration|Great Poleward Fog Migration]]
 - [[Encyclopedia Mysenvaria/Geography/Natural Features/Great Tear|Great Tear]]
 - [[Encyclopedia Mysenvaria/Science/Technologies/Guns|Guns]]
 - [[Encyclopedia Mysenvaria/Geography/Natural Features/Habitable Zone|Habitable Zone]]
@@ -829,7 +841,6 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[Encyclopedia Mysenvaria/Arts/Useful Arts/Literature/Non-fiction/The Collected Works of Kaleidoscope|The Collected Works of Kaleidoscope]]
 - [[Encyclopedia Mysenvaria/Geography/Natural Features/The Expanse|The Expanse]]
 - [[Encyclopedia Mysenvaria/Arts/Useful Arts/Literature/Non-fiction/The Fourth Edition Natural Lexicon|The Fourth Edition Natural Lexicon]]
-- [[Encyclopedia Mysenvaria/History/God-War Era/The Great Poleward Fog Migration|The Great Poleward Fog Migration]]
 - [[Encyclopedia Mysenvaria/Arts/Useful Arts/Literature/Non-fiction/The Mechanisms & Evolution of Starscript|The Mechanisms & Evolution of Starscript]]
 - [[Encyclopedia Mysenvaria/Arts/Useful Arts/Literature/Non-fiction/The Nature of Gods|The Nature of Gods]]
 - [[Encyclopedia Mysenvaria/Arts/Useful Arts/Literature/Non-fiction/The Phonological Directory of God's Tongues|The Phonological Directory of God's Tongues]]

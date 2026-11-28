@@ -38,6 +38,8 @@ callouts.json
                     true / false        for yes/no facts
                     {"not": ...}        anything except this
                     {"exists": true}    the key is present (false: absent)
+                  "any": [{...}, {...}] matches if any one of these sets of keys
+                  matches, e.g. {"any": [{"callouts": "names"}, {"file.placeholder_names": true}]}
   replaces        Optional. Patterns (regular expressions) matching the first line of
                   older hand-made callouts this one takes over from. Such a callout is
                   removed when this one is placed. If it has more lines than
@@ -53,6 +55,11 @@ article's addendum), and any metadata value like {status.progress}.
 In a page's front matter
 -------------------------------------------------------------------------------
   callouts: [names]            switch on callouts whose `when` is {"callouts": "..."}
+  status:
+    future: [name]             the page has placeholder names. It, and every page whose
+                               body links to it, gets file.placeholder_names (which
+                               switches on the "Placeholders Ahead!" callout). Pages with
+                               `callouts: [names]` pass it on to the pages linking to them too.
   callout_notes:               your own notes, added to the end of a callout
     pending: "Could really use a section on its history."
 
@@ -85,6 +92,8 @@ CONFIG_PATH = mc.PROGRAMS / "callouts.json"
 ALWAYS_SKIP = {".git", ".obsidian", "node_modules", ".quartz-cache", "public", "__pycache__"}
 FRONT_RE = re.compile(r"\A(﻿?---[ \t]*\n.*?\n---[ \t]*(?:\n|\Z))", re.DOTALL)
 CALLOUT_START = re.compile(r"^> \[!([\w-]+)(?:\|([^\]]*))?\]")
+COMMENT_RE = re.compile(r"%%.*?%%", re.DOTALL)
+WIKILINK_RE = re.compile(r"\[\[([^\]|#]*)[^\]]*\]\]")
 PLACEHOLDER_RE = re.compile(r"\{([\w.]+)\}")
 
 
@@ -150,17 +159,20 @@ class Vault:
         self.skip = ALWAYS_SKIP | set(settings.get("skip_folders", []))
         self.files = []
         self.meta = {}           # rel path -> front matter
+        bodies = {}
         for path in sorted(mc.VAULT.rglob("*.md")):
             rel = path.relative_to(mc.VAULT)
             if any(part in self.skip for part in rel.parts):
                 continue
             self.files.append(path)
             try:
-                _, fm, _ = read_front(path.read_text(encoding="utf-8").replace("\r\n", "\n"))
+                _, fm, body = read_front(path.read_text(encoding="utf-8").replace("\r\n", "\n"))
             except (OSError, UnicodeDecodeError):
-                fm = None
+                fm, body = None, ""
             self.meta[rel.as_posix()] = fm if isinstance(fm, dict) else {}
+            bodies[rel.as_posix()] = body or ""
         self.all_paths = set(self.meta)
+        self.placeholder_pages = self.find_placeholder_pages(bodies, settings.get("marker_prefix", "callout-"))
         # Lore Ledgers, oldest first
         ledgers = []
         for rel, fm in self.meta.items():
@@ -169,6 +181,52 @@ class Vault:
                 ledgers.append(((ld["year"], ld["week"]), rel))
         ledgers.sort()
         self.ledger_order = [rel for _, rel in ledgers]
+
+    def find_placeholder_pages(self, bodies, marker_prefix):
+        """Pages with `future: [name]`, plus every page whose body links to one of them.
+        Only the body counts: not the front matter, %% comments or the meta callouts
+        (what's in comments ends up on other pages, which then get the warning)."""
+        named = set()
+        for rel, fm in self.meta.items():
+            switched = fm.get("callouts")
+            switched = switched if isinstance(switched, list) else [switched]
+            if "names" in [str(s) for s in switched]:     # pages with `callouts: [names]` count too
+                named.add(rel)
+            elif "status" in fm or fm.get("type", "article") in mc.STATUS_TYPES:
+                if "name" in (mc.status_of(fm).get("future") or []):
+                    named.add(rel)
+        if not named:
+            return set()
+        by_path = {r[:-3].lower(): r for r in self.meta}
+        by_stem = {}
+        for r in self.meta:
+            by_stem.setdefault(pathlib.PurePosixPath(r).stem.lower(), []).append(r)
+        def resolve(target):
+            t = target.strip().replace("\\", "/").strip("/")
+            if t.lower().endswith(".md"):
+                t = t[:-3]
+            if t.lower() in by_path:
+                return by_path[t.lower()]
+            hits = by_stem.get(t.split("/")[-1].lower(), [])
+            hits = [h for h in hits if not h.startswith("Meta/")] or hits
+            return hits[0] if len(hits) == 1 else None
+        out = set(named)
+        for rel, body in bodies.items():
+            if rel in out:
+                continue
+            in_meta = False
+            for ln in COMMENT_RE.sub("", body).split("\n"):
+                m = CALLOUT_START.match(ln)
+                if m:
+                    in_meta = (m.group(2) or "").startswith(marker_prefix)
+                elif not ln.startswith(">"):
+                    in_meta = False
+                if in_meta:
+                    continue
+                if any(resolve(t) in named for t in WIKILINK_RE.findall(ln)):
+                    out.add(rel)
+                    break
+        return out
 
     def title(self, rel):
         fm = self.meta.get(rel) or {}
@@ -194,7 +252,8 @@ class Vault:
                 values["previous_ledger"] = self.link(self.ledger_order[i - 1])
             if i + 1 < len(self.ledger_order):
                 values["next_ledger"] = self.link(self.ledger_order[i + 1])
-        facts = {"path": rel, "has_addendum": has_addendum}
+        facts = {"path": rel, "has_addendum": has_addendum,
+                 "placeholder_names": rel in self.placeholder_pages}
         return facts, values
 
 
@@ -230,6 +289,11 @@ def value_matches(actual, expected):
 
 def applies(callout, data):
     for key, expected in (callout.get("when") or {}).items():
+        if key == "any":
+            options = expected if isinstance(expected, list) else [expected]
+            if not any(isinstance(o, dict) and applies({"when": o}, data) for o in options):
+                return False
+            continue
         found, actual = lookup(data, key)
         if isinstance(expected, dict) and "exists" in expected:
             if bool(expected["exists"]) != (found and actual not in (None, "", [])):

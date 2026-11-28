@@ -8,7 +8,7 @@ database that the other programs read:
 
     Meta/Programs/debug/metadata_aggregator/extracted_metadata.json
 
-While it does that it checks the metadata against the rules in Meta/Metadata.md
+While it does that it checks the metadata against the rules in Meta/Writing Guidelines/Metadata.md
 and writes a report of everything that looks wrong:
 
     Meta/Programs/debug/metadata_aggregator/metadata_warnings.txt
@@ -18,8 +18,8 @@ Issues come in three levels:
     warning - very likely a mistake.
     notice  - style or consistency; worth a look, safe to ignore.
 
-The allowed tags, types, statuses, futures and has/needs values are read from
-Meta/Metadata.md itself, so documenting a new tag there is all it takes for the
+The allowed tags, types, statuses and futures are read from
+Meta/Writing Guidelines/Metadata.md itself, so documenting a new tag there is all it takes for the
 checker to accept it.
 
 Usage:
@@ -78,16 +78,16 @@ SEVERITY_OVERRIDES = {
     # "unused-definition": "off",
 }
 
-# Used only if Meta/Metadata.md can't be read or a list can't be found in it.
+# Used only if Meta/Writing Guidelines/Metadata.md can't be read or a list can't be found in it.
 FALLBACK_ALLOWED = {
-    "type": ["article", "index", "archive", "ledger", "private", "addenda", "canvas", "template"],
+    "type": ["article", "index", "ledger", "private", "addendum", "canvas", "template"],
     "scope": mc.SCOPES,
     "progress": mc.PROGRESSES,
     "future": mc.FUTURES,
-    "has": ["infobox", "image", "video", "graphics", "featured_data", "archive", "addenda"],
     "index_type": ["list", "table"],
     "index_group": ["value", "first_letter"],
 }
+HATNOTE_TYPES = ["about", "other_uses", "main", "further", "see_also", "distinguish"]   # as in hatnote_generator.py
 STAR_TYPES = {"legal", "documentary", "index"}
 ORBIT_CENTER_MODES = {"coordinates", "explicit"}
 
@@ -112,16 +112,17 @@ CHECKS = {
     "pyyaml-missing":      ("error",   "PyYAML isn't installed, so a basic parser was used (pip install pyyaml)."),
     "read-error":          ("error",   "The file couldn't be read."),
     "malformed":           ("error",   "A key holds the wrong kind of value (a list where a single value belongs, or the reverse)."),
-    "invalid-value":       ("error",   "A value isn't one of those allowed in Meta/Metadata.md."),
+    "invalid-value":       ("error",   "A value isn't one of those allowed in Meta/Writing Guidelines/Metadata.md."),
     "unresolved-key":      ("error",   "A value looks like a definition key, but no %% definition %% has that key."),
     "invalid-date":        ("error",   "A date isn't written as [year] or [year, day] with day 1-360."),
     "ledger-mismatch":     ("error",   "A Lore Ledger's file name, title and ledger_data disagree."),
     "index-header":        ("error",   "An index block's header_name has no matching heading on the page."),
+    "hatnote-heading":     ("warning", "A hatnote's `heading` has no matching heading on the page, so it isn't placed."),
     "old-status-format":   ("error",   "The page still uses the old one-line `status:` / `future:` (run Private Programs/migrate_status.py)."),
     "missing-key":         ("warning", "A required key is missing (a default was used if there is one)."),
     "generated-mismatch":  ("warning", "`scope: generated` doesn't match whether a program actually writes the page."),
     "missing-topic-tag":   ("warning", "The page has no topic/... tag."),
-    "unknown-tag":         ("warning", "A tag isn't documented in Meta/Metadata.md."),
+    "unknown-tag":         ("warning", "A tag isn't documented in Meta/Writing Guidelines/Metadata.md."),
     "empty-date":          ("notice",  "A date is empty ([]); fine if it is not known yet."),
     "date-order":          ("warning", "An end date comes before its start date (or death before birth)."),
     "broken-link":         ("warning", "A wikilink in the metadata points to a page or file that doesn't exist."),
@@ -129,7 +130,6 @@ CHECKS = {
     "duplicate-alias":     ("warning", "An alias is used by two pages, or matches another page's title."),
     "person-name":         ("warning", "A subpage's single person block is named differently from the subpage."),
     "missing-field":       ("warning", "An event, star or person block is missing a field it needs."),
-    "has-mismatch":        ("warning", "`has` lists something the page doesn't actually have."),
     "draft-template":      ("warning", "A template isn't marked `draft: true`, so Quartz will publish it."),
     "private-published":   ("warning", "A page has type `private` but sits outside the Private folder."),
     "fun-fact-format":     ("notice",  "A fun fact should start with '...' and contain a question mark."),
@@ -192,7 +192,7 @@ def looks_like_key(value):
     return "_" in v or any(c.isdigit() for c in v) or v.islower()
 
 # =============================================================================
-#  Allowed values, read from Meta/Metadata.md
+#  Allowed values, read from Meta/Writing Guidelines/Metadata.md
 # =============================================================================
 def load_allowed_values(content_root, report):
     allowed = {k: set(v) for k, v in FALLBACK_ALLOWED.items()}
@@ -201,7 +201,7 @@ def load_allowed_values(content_root, report):
     try:
         text = path.read_text(encoding="utf-8")
     except OSError:
-        report.add("read-error", METADATA_DOC_REL, "Couldn't read Meta/Metadata.md; using built-in lists and skipping the tag check.")
+        report.add("read-error", METADATA_DOC_REL, "Couldn't read Meta/Writing Guidelines/Metadata.md; using built-in lists and skipping the tag check.")
         return allowed, None
 
     def accepts(line_key):
@@ -209,7 +209,7 @@ def load_allowed_values(content_root, report):
         return set(re.findall(r"`([^`]+)`", m.group(1))) if m else None
 
     for key, line_key in (("type", "type"), ("scope", "scope"), ("progress", "progress"), ("future", "future"),
-                          ("has", "has"), ("index_group", "group")):
+                          ("index_group", "group")):
         found = accepts(line_key)
         if found:
             allowed[key] = found
@@ -222,7 +222,7 @@ def load_allowed_values(content_root, report):
     for m in re.finditer(r"^[ \t]*-[ \t]*((?:topic|subject)/[^\s#]+)", text, re.MULTILINE):
         tags.add(m.group(1).strip())
     if not tags:
-        report.add("read-error", METADATA_DOC_REL, "Found no tags in Meta/Metadata.md; skipping the tag check.")
+        report.add("read-error", METADATA_DOC_REL, "Found no tags in Meta/Writing Guidelines/Metadata.md; skipping the tag check.")
         return allowed, None
     return allowed, tags
 
@@ -399,16 +399,6 @@ class MetadataAggregator:
             elif val is not None and str(val) not in self.allowed[key]:
                 options = ", ".join(f"`{o}`" for o in sorted(self.allowed[key]))
                 self.report.add("invalid-value", src, f"`{key}: {val}` isn't allowed. Use one of {options}.")
-        for key in ("has", "needs"):
-            val = data.get(key)
-            if val is None:
-                continue
-            if not isinstance(val, list):
-                self.report.add("malformed", src, f"`{key}` should be a list.")
-                continue
-            for item in val:
-                if str(item) not in self.allowed["has"]:
-                    self.report.add("invalid-value", src, f"`{key}` has `{item}`, which isn't one of {', '.join('`'+o+'`' for o in sorted(self.allowed['has']))}.")
 
     def is_generated_page(self, data, src):
         """Is the page made by a program? (It has an `index:` block, or it's a decade or
@@ -489,7 +479,7 @@ class MetadataAggregator:
             t = str(t).strip()
             if t not in self.allowed_tags:
                 close = difflib.get_close_matches(t, sorted(self.allowed_tags), n=1, cutoff=0.85)
-                hint = f" Did you mean `{close[0]}`?" if close else " Add it to Meta/Metadata.md if it's new."
+                hint = f" Did you mean `{close[0]}`?" if close else " Add it to Meta/Writing Guidelines/Metadata.md if it's new."
                 self.report.add("unknown-tag", src, f"Tag `{t}` isn't documented.{hint}")
 
     def check_dates(self, data, src, is_template):
@@ -598,9 +588,6 @@ class MetadataAggregator:
 
     def check_featured(self, data, src):
         fd = data.get("featured_data")
-        has = data.get("has") if isinstance(data.get("has"), list) else []
-        if "featured_data" in has and not fd:
-            self.report.add("has-mismatch", src, "`has` lists `featured_data` but there's no `featured_data` block.")
         if not isinstance(fd, dict):
             if fd is not None:
                 self.report.add("malformed", src, "`featured_data` should be a set of keys.")
@@ -636,7 +623,7 @@ class MetadataAggregator:
         walk(data, "")
 
     def check_index_blocks(self, data, src, body):
-        """The `index:` entries the index page generator reads (see the Index section of Meta/Metadata.md)."""
+        """The `index:` entries the index page generator reads (see the Index section of Meta/Writing Guidelines/Metadata.md)."""
         blocks = self._as_list(data, "index", src)
         if not blocks:
             return
@@ -648,7 +635,7 @@ class MetadataAggregator:
                 continue
             if "heading" not in b and {"header_name", "included_data", "excluded_data", "sort"} & set(b):
                 self.report.add("invalid-value", src, f"{at} uses the old index format (header_name, included_data, sort...). "
-                                "See the Index section of Meta/Metadata.md for the current one.")
+                                "See the Index section of Meta/Writing Guidelines/Metadata.md for the current one.")
                 continue
             hn = b.get("heading")
             if not hn:
@@ -678,6 +665,32 @@ class MetadataAggregator:
                 if isinstance(g, str) and g not in self.allowed["index_group"]:
                     self.report.add("invalid-value", src, f"{at}.order[{j}].group is `{g}`; it should be one of "
                                     f"{', '.join(sorted(self.allowed['index_group']))}, or a set of options.")
+
+    def check_hatnotes(self, data, src, body):
+        """The `hatnotes:` entries the hatnote generator reads (see run_on_push/hatnote_generator.py)."""
+        raw = data.get("hatnotes")
+        if raw is None:
+            return
+        if not isinstance(raw, list):
+            self.report.add("malformed", src, "`hatnotes` should be a list (start each hatnote with `- `).")
+            return
+        headings = {h.group(2).strip() for h in HEADING_RE.finditer(body)}
+        for i, h in enumerate(raw):
+            at = f"`hatnotes[{i}]`"
+            if not isinstance(h, dict):
+                self.report.add("malformed", src, f"{at} should be a set of keys (type, link, ...).")
+                continue
+            kind = str(h.get("type", "")).strip().lower()
+            if kind not in HATNOTE_TYPES:
+                self.report.add("invalid-value", src, f"{at}.type is `{h.get('type')}`; it should be one of "
+                                f"{', '.join('`' + t + '`' for t in HATNOTE_TYPES)}.")
+            if not h.get("link"):
+                self.report.add("missing-field", src, f"{at} has no `link`.")
+            hn = h.get("heading")
+            if hn and str(hn).strip() not in headings:
+                self.report.add("hatnote-heading", src, f"{at}.heading is \"{hn}\", but the page has no heading with that text.")
+            if h.get("topic") and kind != "about":
+                self.report.add("invalid-value", src, f"{at} has a `topic`, which only `about` hatnotes use.")
 
     def check_ledger(self, data, src):
         if data.get("type") != "ledger":
@@ -843,6 +856,7 @@ class MetadataAggregator:
             self.report.add("draft-template", clean_rel_path, "Add `draft: true` so the template isn't published.")
         if fm_dict.get("type") != "template":
             self.check_index_blocks(fm_dict, clean_rel_path, body_text)
+            self.check_hatnotes(fm_dict, clean_rel_path, body_text)
         self.check_ledger(fm_dict, clean_rel_path)
 
         if subpages_raw is not None and not isinstance(subpages_raw, list):

@@ -15,7 +15,7 @@ featured_data:
   featured_image: "featured_image"
   fun_facts: ["ff1"]
 callout_notes:
-  pending: "*This article's history section could be expanded upon, especially in regards to the Pole's importance to later history. This article coule use a section on the ecoloy of the Pole.*"
+  pending: "This article's history section could be expanded upon, especially in regards to the Pole's importance to later history. This article coule use a section on the ecoloy of the Pole."
 ---
 %%
 "featured_desc": "**[[Encyclopedia Mysenvaria/Geography/Abstract Features/Central Pole|The Central Pole]]**, or just the Pole, is an abstract geographic feature equidistant from all points of the [[Encyclopedia Mysenvaria/Geography/Abstract Features/Edge|Edge]] which represents the absolute center of the [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane]]. The Pole is visibly locatable via the [[Encyclopedia Mysenvaria/Geography/Stars/First Epoch Star|First Epoch Star]], which rests directly above the point and has since its creation. The Pole is an important [[Encyclopedia Mysenvaria/Geography/Geography|geographic]] reference point, serving as the center for various coordinate systems like [[Encyclopedia Mysenvaria/Geography/Abstract Features/Span & Reach|S&R]], but it is also an important scientific curiosity that explains a lot about the natural world."
@@ -38,4 +38,4 @@ On multiple occasions throughout the God-War, primarily during the [[Encyclopedi
 > [!abstract|callout-pending] [[Meta/Meta|Meta]] || Pending Future Development!
 > When the setting has developed further some sections of this article could be elaborated on. If you believe that the article requires urgent expansion please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 >
-> *This article's history section could be expanded upon, especially in regards to the Pole's importance to later history. This article coule use a section on the ecoloy of the Pole.*
+> This article's history section could be expanded upon, especially in regards to the Pole's importance to later history. This article coule use a section on the ecoloy of the Pole.

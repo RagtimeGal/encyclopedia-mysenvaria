@@ -36,7 +36,7 @@ VAULT = pathlib.Path(os.environ.get("MYSENVAR_VAULT") or pathlib.Path(__file__).
 ENCYCLOPEDIA_REL = "Encyclopedia Mysenvaria"
 DECADES_DIR_REL = "Encyclopedia Mysenvaria/Indexes/History/Decades"
 CENTURIES_DIR_REL = "Encyclopedia Mysenvaria/Indexes/History/Centuries"
-METADATA_DOC_REL = "Meta/Metadata.md"
+METADATA_DOC_REL = "Meta/Writing Guidelines/Metadata.md"
 METADATA_DIR_REL = "Meta/Programs/debug/metadata_aggregator"
 METADATA_JSON_REL = METADATA_DIR_REL + "/extracted_metadata.json"
 HOME_PAGE_REL = "_index.md"
@@ -345,14 +345,14 @@ def legacy_flat_view(data=None):
 # =============================================================================
 #  Page status (scope / progress / future)
 # =============================================================================
-# The values themselves are documented in Meta/Metadata.md (the aggregator reads
+# The values themselves are documented in Meta/Writing Guidelines/Metadata.md (the aggregator reads
 # its allowed lists from there); these are the fallbacks and the order of the ladder.
 SCOPES = ["brief", "standard", "overview", "generated"]
 PROGRESSES = ["empty", "idea", "wip", "stub", "outdated", "complete"]   # least to most finished
-FUTURES = ["pending", "rewrite", "review"]
+FUTURES = ["pending", "rewrite", "review", "name"]
 STATUS_DEFAULTS = {"scope": "brief", "progress": "empty", "future": []}
-# Page types that carry a `status` block (see Meta/Metadata.md).
-STATUS_TYPES = {"article", "index", "addenda", "canvas", "template"}
+# Page types that carry a `status` block (see Meta/Writing Guidelines/Metadata.md).
+STATUS_TYPES = {"article", "index", "addendum", "canvas", "template"}
 
 # The old one-line `status:` / `future:` values and what they became.
 OLD_STATUS_TO_PROGRESS = {"empty": "empty", "stub": "stub", "incomplete": "wip", "complete": "complete"}

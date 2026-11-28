@@ -9,7 +9,7 @@ status:
   progress: outdated
   future: [pending]
 callout_notes:
-  pending: "*This article can use a section on how it was discovered.*"
+  pending: "This article can use a section on how it was discovered."
 ---
 
 > [!note|callout-outdated] [[Meta/Meta|Meta]] || This Article's Outdated!
@@ -37,4 +37,4 @@ Starting at the harmony line and moving outwards towards the edge:
 > [!abstract|callout-pending] [[Meta/Meta|Meta]] || Pending Future Development!
 > When the setting has developed further some sections of this article could be elaborated on. If you believe that the article requires urgent expansion please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 >
-> *This article can use a section on how it was discovered.*
+> This article can use a section on how it was discovered.

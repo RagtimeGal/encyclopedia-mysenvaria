@@ -9,7 +9,7 @@ status:
   progress: complete
   future: [pending]
 callout_notes:
-  pending: "*This article could use a section on the history of its discovery and perhaps an elaboration on the predictions.*"
+  pending: "This article could use a section on the history of its discovery and perhaps an elaboration on the predictions."
 ---
 
 ️The Visibility-Aggression Filter is a proposed scientific model used by [[Encyclopedia Mysenvaria/Science/Branches/Theogenesis|theogenists]] and [[Encyclopedia Mysenvaria/History/History|historians]] to [[Encyclopedia Mysenvaria/Science/Branches/Taxonomy|taxonomically]] classify Gods and model the relationships between their behavior and chances of survival during the [[Encyclopedia Mysenvaria/History/God-War Era/God-War Era|God-War]]. The model proposes two filters which impacted the chances of a God's survival dependent on a specific aspect of their behavior during the war. A 'visibility filter', which was dependent on their publication of a [[Encyclopedia Mysenvaria/Science/Phenomena/Stars|star]] to the [[Encyclopedia Mysenvaria/Geography/Natural Features/Heaven|heavens]], and thus their visibility to other Gods. And an 'aggression filter', which was dependent on their disposition to violence when interacting with other Gods. By mapping these two variables theogenists can identify why certain Gods may have been slain during the war.
@@ -34,4 +34,4 @@ The God-War's end and the beginning of the [[Encyclopedia Mysenvaria/History/Pos
 > [!abstract|callout-pending] [[Meta/Meta|Meta]] || Pending Future Development!
 > When the setting has developed further some sections of this article could be elaborated on. If you believe that the article requires urgent expansion please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 >
-> *This article could use a section on the history of its discovery and perhaps an elaboration on the predictions.*
+> This article could use a section on the history of its discovery and perhaps an elaboration on the predictions.

@@ -19,7 +19,7 @@ status:
 featured_data:
   fun_facts: ["ff1"]
 callout_notes:
-  pending: "*This article could use a section on the history of its discovery.*"
+  pending: "This article could use a section on the history of its discovery."
 ---
 %%
 "ff1": "... that the [[Encyclopedia Mysenvaria/Science/Models/Universal Strata Model|Universal Strata Model]] is a scientific model of the universe which attempts to explain its organization composition?"
@@ -31,7 +31,7 @@ The USM models only one expression of the universe: Nature, the one which we exi
 # Layers
 The USM posits that the universe is made of possibility, it is everything that ever has, can, or will be. Given the universe's structure there are theoretically other forms it expresses itself as, the USM models only one given expression—that expression is the one we exist within, Nature. Nature is made up of the physical, metaphysical, known, unknown, and unknowable.
 
-Nature contains two primary groups of substance: the Real and the Unreal. The Real is [[Encyclopedia Mysenvaria/Science/Phenomena/Entity (phenomenon)|entities]], like matter, energy, and space. Real things act by persisting and responding. The Unreal is [[Encyclopedia Mysenvaria/Science/Models/Relationships (model)|relationships]], like logic, causality, and physics. Unreal things act by governing and limiting interaction.
+Nature contains two primary groups of substance: the Real and the Unreal. The Real is [[Encyclopedia Mysenvaria/Science/Phenomena/Entity (Phenomenon)|entities]], like matter, energy, and space. Real things act by persisting and responding. The Unreal is [[Encyclopedia Mysenvaria/Science/Models/Relationships (model)|relationships]], like logic, causality, and physics. Unreal things act by governing and limiting interaction.
 
 Reality is an emergent property of Nature, the result of an interaction between the Real and Unreal. This interaction is not perfect—think of it like two pieces of twine being braided into a rope—many things can incite instability. These instabilities between the Real and Unreal give rise to new and unique properties in Reality.
 
@@ -51,4 +51,4 @@ Ontological arguments have also been raised regarding the separation of the Real
 > [!abstract|callout-pending] [[Meta/Meta|Meta]] || Pending Future Development!
 > When the setting has developed further some sections of this article could be elaborated on. If you believe that the article requires urgent expansion please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 >
-> *This article could use a section on the history of its discovery.*
+> This article could use a section on the history of its discovery.

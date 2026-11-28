@@ -365,11 +365,18 @@ def read_config(raw: Dict[str, Any], where: str) -> Optional[Dict[str, Any]]:
 def section_span(lines: List[str], heading: str):
     """(first line, end line, heading level) of the section under `heading`. The section ends at the next
     heading of the same or a higher level, at a callout, or at a %% comment block, so definitions kept at the
-    bottom of a page are never written over, even under its last heading."""
+    bottom of a page are never written over, even under its last heading. Hatnotes straight under the
+    heading (written by the hatnote generator) stay above the section."""
     for i, ln in enumerate(lines):
         m = re.match(r"^(#{1,6})\s+(.*?)\s*$", ln)
         if m and m.group(2).strip() == heading:
             lvl = len(m.group(1))
+            k = i + 1
+            while k < len(lines) and lines[k].lower().startswith("> [!hatnote"):
+                k += 1
+                while k < len(lines) and not lines[k].strip():
+                    k += 1
+            i = k - 1
             for j in range(i + 1, len(lines)):
                 h = re.match(r"^(#{1,6})\s", lines[j])
                 if lines[j].startswith("> [!") or lines[j].lstrip().startswith("%%") or (h and len(h.group(1)) <= lvl):

@@ -13,6 +13,11 @@ status:
 > [!note|callout-outdated] [[Meta/Meta|Meta]] || This Article's Outdated!
 > This article is known to no longer provide a sufficiently comprehensive and up-to-date overview of its topic. Think it's in urgent need of being rewritten? File a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 
+> [!warning|callout-names] [[Meta/Meta|Meta]] || Placeholders Ahead!
+> Some names mentioned in this article are placeholders. Placeholder names may resemble the names of real people, places, or things. They may also be direct descriptions of whatever they are naming. Some may even be random strings of letters or numbers.
+>
+> Temporary placeholders are used because conlanging is hard. If you've discovered a name which has the perfect opportunity to be updated please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
+
 Tri-criterial classification is a theory of [[Encyclopedia Mysenvaria/Science/Branches/Taxonomy|taxonomic]] classification of [[Encyclopedia Mysenvaria/Science/Phenomena/Organisms|organisms]] now widely considered obsolete which posed that organisms may be classified according to three criteria; [[Encyclopedia Mysenvaria/Science/Models/Body Plan|body plan]], [[Encyclopedia Mysenvaria/Science/Models/Tri-Criterial Niches|historic niche]], and [[Encyclopedia Mysenvaria/Science/Models/Dietary Classification|diet]]. Originally proposed by [[Encyclopedia Mysenvaria/History/Biographies/Famous Taxonomer|Famous Taxonomer]] the theory would go on to create a legacy, only recently being outdated by the onset of [[Encyclopedia Mysenvaria/Science/Models/Evolutionary Classification|evolutionary classification]]. 
 # History
 

@@ -12,15 +12,15 @@ featured_data:
   featured_desc: "featured_desc"
   fun_facts: ["ff1","ff2"]
 callout_notes:
-  pending: "*This article could use elaboration on its history and impact on cultures. This article could use a graphic to help readers visualize the concept.*"
+  pending: "This article could use elaboration on its history and impact on cultures. This article could use a graphic to help readers visualize the concept."
 ---
 %%
-"featured_desc": "**[[Encyclopedia Mysenvaria/Science/Phenomena/Limn|Limn]]**, as described in the [[Encyclopedia Mysenvaria/Science/Models/Universal Strata Model|Universal Strata Model]], is a product of [[Encyclopedia Mysenvaria/Science/Phenomena/Natural Personification|Natural Personification]], specifically Natural Diffusion: a result of Reality's unstable nature, allowing Nature to seep in. Limn is a strange substance, obeying neither the laws of the Real or Unreal. Because of this, limn is not a true [[Encyclopedia Mysenvaria/Science/Phenomena/Entity (phenomenon)|entity]] as defined by the USM, as it is not constructed from a normal [[Encyclopedia Mysenvaria/Science/Models/Material|material]] structure."
+"featured_desc": "**[[Encyclopedia Mysenvaria/Science/Phenomena/Limn|Limn]]**, as described in the [[Encyclopedia Mysenvaria/Science/Models/Universal Strata Model|Universal Strata Model]], is a product of [[Encyclopedia Mysenvaria/Science/Phenomena/Natural Personification|Natural Personification]], specifically Natural Diffusion: a result of Reality's unstable nature, allowing Nature to seep in. Limn is a strange substance, obeying neither the laws of the Real or Unreal. Because of this, limn is not a true [[Encyclopedia Mysenvaria/Science/Phenomena/Entity (Phenomenon)|entity]] as defined by the USM, as it is not constructed from a normal [[Encyclopedia Mysenvaria/Science/Models/Material|material]] structure."
 "ff1": "... that [[Encyclopedia Mysenvaria/Science/Phenomena/Limn|limn]] can materialize inside of [[Encyclopedia Mysenvaria/Science/Phenomena/Organisms|organisms]], and while typically benign, it has been known on rare occasions to cause medical complications and even death?"
 "ff2": "... that, according to the [[Encyclopedia Mysenvaria/Science/Models/Universal Strata Model|USM]], [[Encyclopedia Mysenvaria/Science/Phenomena/Limn|limn's]] materialization is a result of the unstable nature of Reality allowing Nature to seep in?"
 %%
 
-Limn, as described in the [[Encyclopedia Mysenvaria/Science/Models/Universal Strata Model|Universal Strata Model]], is a product of [[Encyclopedia Mysenvaria/Science/Phenomena/Natural Personification|Natural Personification]], specifically Natural Diffusion: a result of Reality's unstable nature, allowing Nature to seep in[^graphic]. Limn is a strange substance, obeying neither the exact laws of the Real or Unreal. Because of this, limn is not a true [[Encyclopedia Mysenvaria/Science/Phenomena/Entity (phenomenon)|entity]] as defined by the USM, as it is not constructed from a normal [[Encyclopedia Mysenvaria/Science/Models/Material|material]] structure.
+Limn, as described in the [[Encyclopedia Mysenvaria/Science/Models/Universal Strata Model|Universal Strata Model]], is a product of [[Encyclopedia Mysenvaria/Science/Phenomena/Natural Personification|Natural Personification]], specifically Natural Diffusion: a result of Reality's unstable nature, allowing Nature to seep in[^graphic]. Limn is a strange substance, obeying neither the exact laws of the Real or Unreal. Because of this, limn is not a true [[Encyclopedia Mysenvaria/Science/Phenomena/Entity (Phenomenon)|entity]] as defined by the USM, as it is not constructed from a normal [[Encyclopedia Mysenvaria/Science/Models/Material|material]] structure.
 # Characteristics
 Limn is observed and [[Encyclopedia Mysenvaria/Science/Technologies/Measurement|measured]] easily with the naked eye and basic tools. However, it is under closer examination that its unique composition is revealed. Limn does not resemble other particulate grains, such as salts or sugars. Instead, each grain appears to be constructed from a repeating concentric geometric fractal pattern—best described as claws.
 
@@ -49,4 +49,4 @@ Sophonts do not possess limnary presses—instead, they press their own artifici
 > [!abstract|callout-pending] [[Meta/Meta|Meta]] || Pending Future Development!
 > When the setting has developed further some sections of this article could be elaborated on. If you believe that the article requires urgent expansion please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 >
-> *This article could use elaboration on its history and impact on cultures. This article could use a graphic to help readers visualize the concept.*
+> This article could use elaboration on its history and impact on cultures. This article could use a graphic to help readers visualize the concept.

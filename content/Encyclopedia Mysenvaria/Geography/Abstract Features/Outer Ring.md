@@ -9,7 +9,7 @@ status:
   progress: complete
   future: [pending]
 callout_notes:
-  pending: "*This article could use a subsection describing the historical significance of this area. This article could use a section describing the physical geography and climate of this area in more detail.*"
+  pending: "This article could use a subsection describing the historical significance of this area. This article could use a section describing the physical geography and climate of this area in more detail."
 featured_data:
   fun_facts: ["ff1"]
 ---
@@ -25,4 +25,4 @@ The Outer Ring is the area of the [[Encyclopedia Mysenvaria/Geography/Natural Fe
 > [!abstract|callout-pending] [[Meta/Meta|Meta]] || Pending Future Development!
 > When the setting has developed further some sections of this article could be elaborated on. If you believe that the article requires urgent expansion please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 >
-> *This article could use a subsection describing the historical significance of this area. This article could use a section describing the physical geography and climate of this area in more detail.*
+> This article could use a subsection describing the historical significance of this area. This article could use a section describing the physical geography and climate of this area in more detail.

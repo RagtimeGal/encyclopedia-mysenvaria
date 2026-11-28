@@ -9,7 +9,7 @@ status:
   progress: complete
   future: [pending]
 callout_notes:
-  pending: "*This article could use a section on the history of its discovery and impact on cultures. This article could use a graphic to help readers visualize the concept.*"
+  pending: "This article could use a section on the history of its discovery and impact on cultures. This article could use a graphic to help readers visualize the concept."
 ---
 
 Climate is the long-term [[Encyclopedia Mysenvaria/Science/Phenomena/Weather|weather]] patterns for a region of the [[Encyclopedia Mysenvaria/Geography/Natural Features/Plane|Plane]], determined through various [[Encyclopedia Mysenvaria/Science/Branches/Meteorology|meteorological]] variables like precipitation, temperatures, wind speeds, and humidity.
@@ -23,4 +23,4 @@ Climates are divided and organized in a variety of models, each mapping climates
 > [!abstract|callout-pending] [[Meta/Meta|Meta]] || Pending Future Development!
 > When the setting has developed further some sections of this article could be elaborated on. If you believe that the article requires urgent expansion please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 >
-> *This article could use a section on the history of its discovery and impact on cultures. This article could use a graphic to help readers visualize the concept.*
+> This article could use a section on the history of its discovery and impact on cultures. This article could use a graphic to help readers visualize the concept.
