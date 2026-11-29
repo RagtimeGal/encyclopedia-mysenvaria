@@ -22,8 +22,7 @@ index:
         group: first_letter
 ---
 
-This page serves as an index of [[Encyclopedia Mysenvaria/History/Biographies/Gods/Elemental Gods|elemental Gods]]. Elemental [[Encyclopedia Mysenvaria/Science/Phenomena/Gods|Gods]] are defined by [[Encyclopedia Mysenvaria/Science/Models/Godly Lineage Models|Godly Lineage Models]] as third-generation Gods created solely by the [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of Matter, Energy, Time, and Space|Gods of Matter]].
-
+The following is an index of [[Encyclopedia Mysenvaria/History/Biographies/Gods/Elemental Gods|Elemental Gods]] sorted alphabetically. Elemental Gods were the first group of [[Encyclopedia Mysenvaria/Science/Phenomena/Gods|Gods]], created by the [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of Matter, Energy, Time, and Space|God of Matter]]. A large number of Elemental Gods remain unknown in the modern day. And some Elemental Gods are known to be deceased.
 # Elemental Gods
 ## A
 - God of Actinium

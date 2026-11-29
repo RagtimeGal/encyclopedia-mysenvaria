@@ -8,7 +8,7 @@ tags:
 type: article
 status:
   scope: standard
-  progress: wip
+  progress: outdated
   future: []
 event:
   - start_desc: "start_desc"

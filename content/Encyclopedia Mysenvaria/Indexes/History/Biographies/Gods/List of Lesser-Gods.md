@@ -20,7 +20,7 @@ index:
         group: first_letter
 ---
 
-This page serves as an index of lesser-[[Encyclopedia Mysenvaria/Science/Phenomena/Gods|Gods]], defined as Gods whose elements of nature would continue to exist upon death.
+The following is an index of all known lesser-[[Encyclopedia Mysenvaria/Science/Phenomena/Gods|Gods]] sorted alphabetically. Lesser-Gods are defined as Gods whose domains in Reality would continue to exist upon the God's death.
 # Lesser-Gods
 ## A
 - God of Actinium

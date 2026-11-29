@@ -20,7 +20,7 @@ index:
         group: first_letter
 ---
 
-This page serves as an index of higher-[[Encyclopedia Mysenvaria/Science/Phenomena/Gods|Gods]], defined as Gods whose elements of nature would cease existence upon death.
+The following is an index of all known higher-[[Encyclopedia Mysenvaria/Science/Phenomena/Gods|Gods]] sorted alphabetically. Higher-Gods are defined as Gods whose domains in Reality would cease to exist upon the God's death.
 # Higher-Gods
 ## E
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of Matter, Energy, Time, and Space|God of Energy]]

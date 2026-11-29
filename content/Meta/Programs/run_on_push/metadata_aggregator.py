@@ -18,9 +18,9 @@ Issues come in three levels:
     warning - very likely a mistake.
     notice  - style or consistency; worth a look, safe to ignore.
 
-The allowed tags, types, statuses and futures are read from
-Meta/Writing Guidelines/Metadata.md itself, so documenting a new tag there is all it takes for the
-checker to accept it.
+The allowed types, statuses and futures are read from Meta/Writing Guidelines/Metadata.md,
+and the allowed tags from Meta/Writing Guidelines/Tags.md, so documenting a new tag there is all
+it takes for the checker to accept it.
 
 Usage:
     python metadata_aggregator.py              # write the JSON and the report
@@ -69,6 +69,7 @@ REQUIRED_KEYS = ["title", "enableToc", "tags", "type"]
 STATUS_TYPES = mc.STATUS_TYPES
 EXCLUDE_DIRS = {".git", ".github", ".obsidian", ".quartz-cache", "node_modules", "dist", "public", "__pycache__", "Private"}
 METADATA_DOC_REL = mc.METADATA_DOC_REL
+TAGS_DOC_REL = mc.TAGS_DOC_REL
 OUTPUT_DIR_REL = mc.METADATA_DIR_REL
 DRY_RUN = False  # Same as --dry-run
 
@@ -122,7 +123,7 @@ CHECKS = {
     "missing-key":         ("warning", "A required key is missing (a default was used if there is one)."),
     "generated-mismatch":  ("warning", "`scope: generated` doesn't match whether a program actually writes the page."),
     "missing-topic-tag":   ("warning", "The page has no topic/... tag."),
-    "unknown-tag":         ("warning", "A tag isn't documented in Meta/Writing Guidelines/Metadata.md."),
+    "unknown-tag":         ("warning", "A tag isn't documented in Meta/Writing Guidelines/Tags.md."),
     "empty-date":          ("notice",  "A date is empty ([]); fine if it is not known yet."),
     "date-order":          ("warning", "An end date comes before its start date (or death before birth)."),
     "broken-link":         ("warning", "A wikilink in the metadata points to a page or file that doesn't exist."),
@@ -192,7 +193,7 @@ def looks_like_key(value):
     return "_" in v or any(c.isdigit() for c in v) or v.islower()
 
 # =============================================================================
-#  Allowed values, read from Meta/Writing Guidelines/Metadata.md
+#  Allowed values, read from Meta/Writing Guidelines/Metadata.md (tags from Tags.md)
 # =============================================================================
 def load_allowed_values(content_root, report):
     allowed = {k: set(v) for k, v in FALLBACK_ALLOWED.items()}
@@ -219,10 +220,15 @@ def load_allowed_values(content_root, report):
         if "table" in values:
             allowed["index_type"] = values
 
-    for m in re.finditer(r"^[ \t]*-[ \t]*((?:topic|subject)/[^\s#]+)", text, re.MULTILINE):
+    try:
+        tag_text = (content_root / TAGS_DOC_REL).read_text(encoding="utf-8")
+    except OSError:
+        report.add("read-error", TAGS_DOC_REL, f"Couldn't read {TAGS_DOC_REL}; skipping the tag check.")
+        return allowed, None
+    for m in re.finditer(r"^[ \t]*-[ \t]*((?:topic|subject)/[^\s#]+)", tag_text, re.MULTILINE):
         tags.add(m.group(1).strip())
     if not tags:
-        report.add("read-error", METADATA_DOC_REL, "Found no tags in Meta/Writing Guidelines/Metadata.md; skipping the tag check.")
+        report.add("read-error", TAGS_DOC_REL, f"Found no tags in {TAGS_DOC_REL}; skipping the tag check.")
         return allowed, None
     return allowed, tags
 
@@ -479,7 +485,7 @@ class MetadataAggregator:
             t = str(t).strip()
             if t not in self.allowed_tags:
                 close = difflib.get_close_matches(t, sorted(self.allowed_tags), n=1, cutoff=0.85)
-                hint = f" Did you mean `{close[0]}`?" if close else " Add it to Meta/Writing Guidelines/Metadata.md if it's new."
+                hint = f" Did you mean `{close[0]}`?" if close else " Add it to Meta/Writing Guidelines/Tags.md if it's new."
                 self.report.add("unknown-tag", src, f"Tag `{t}` isn't documented.{hint}")
 
     def check_dates(self, data, src, is_template):

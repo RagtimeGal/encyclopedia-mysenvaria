@@ -116,7 +116,7 @@ tags:
 type: article
 status:
   scope: standard
-  progress: empty
+  progress: stub
   future: []
 subpage:
   - title: "God of Actinium"
@@ -1420,19 +1420,26 @@ event:
     start_date: [-178,328]
     major_event: true
     order: 2
+hatnotes:
+  - type: see_also
+    text: "For a more comprehensive list see:"
+    link: ["hatnote1"]
 ---
 %%
-start_desc: **[[Encyclopedia Mysenvaria/History/Biographies/Gods/Elemental Gods|The Elemental Gods]]** are created by the [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of Matter, Energy, Time, and Space|God of Matter]], beginning the [[Encyclopedia Mysenvaria/History/God-War Era/Quickening|Quickening]].
+"start_desc": "**[[Encyclopedia Mysenvaria/History/Biographies/Gods/Elemental Gods|The Elemental Gods]]** are created by the [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of Matter, Energy, Time, and Space|God of Matter]], beginning the [[Encyclopedia Mysenvaria/History/God-War Era/Quickening|Quickening]]."
+"hatnote1": "[[Encyclopedia Mysenvaria/Indexes/History/Biographies/Gods/List of Elemental Gods|List of Elemental Gods]]"
 %%
 
 > [!note|callout-empty] [[Meta/Meta|Meta]] || Here be Dragons!
 > This article provides no information on its given topic, it's an empty page. Think it's in urgent need of expansion? File a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 
-Elemental [[Encyclopedia Mysenvaria/Science/Phenomena/Gods|Gods]] are those created by the [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of Matter, Energy, Time, and Space|God of Matter]] to preside over the [[Encyclopedia Mysenvaria/Science/Models/Material|material elements]].
-# History
-# Domains
-# Classification
-Elemental Gods, much like the material elements are divided into two groups: the common elements, and uncommon elements.
+> [!hatnote|see-also] *See also: [[Encyclopedia Mysenvaria/Indexes/History/Biographies/Gods/List of Elemental Gods|List of Elemental Gods]]*
+
+Elemental [[Encyclopedia Mysenvaria/Science/Phenomena/Gods|Gods]] are those created by the [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of Matter, Energy, Time, and Space|God of Matter]] to preside over the [[Encyclopedia Mysenvaria/Science/Models/Material|material elements]]. The creation of the Elemental Gods is documented in the [[Encyclopedia Mysenvaria/Geography/Stars/Star Systems/Quickening System|First Lessers Star]]. The Elemental Gods are also the first Gods created through the process of domain subdivision following the creation of the Creation Quadrinity.
+
+Elemental Gods, much like the material elements, are divided into two groups: the common elements, and uncommon elements.
+# Notable Individuals
+## [[Encyclopedia Mysenvaria/History/Biographies/Gods/Elemental Gods/God of Calcium|Calcium]]
 
 %%
 "god_of_actinium": "God of Actinium"

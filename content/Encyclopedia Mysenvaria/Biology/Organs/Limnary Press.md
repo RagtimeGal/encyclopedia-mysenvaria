@@ -3,6 +3,7 @@ title: "Limnary Press"
 enableToc: true
 tags:
   - topic/science/phenomenon
+  - subject/anatomy
 type: article
 status:
   scope: brief

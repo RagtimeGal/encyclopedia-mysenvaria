@@ -1,5 +1,5 @@
 ---
-title: "List of Compound Gods"
+title: "List of Molecular Gods"
 enableToc: true
 tags:
   - topic/history/biography
@@ -20,7 +20,7 @@ index:
         group: first_letter
 ---
 
-This page serves as an index of Compound [[Encyclopedia Mysenvaria/Science/Phenomena/Gods|Gods]], defined as the first generation of Gods created by the [[Encyclopedia Mysenvaria/Indexes/History/Biographies/Gods/List of Elemental Gods|Elemental Gods]].
+The following is a non-comprehensive index of Molecular [[Encyclopedia Mysenvaria/Science/Phenomena/Gods|Gods]] sorted alphabetically. Molecular Gods were created by the [[Encyclopedia Mysenvaria/History/Biographies/Gods/Isotope Gods|Isotope Gods]] with help from their [[Encyclopedia Mysenvaria/History/Biographies/Gods/Elemental Gods|Elemental]] parents. The first Molecular Gods were created by the [[Encyclopedia Mysenvaria/History/Biographies/Gods/Elemental Gods/God of Carbon|God of Carbon]] and various Carbon Isotopes, documented in the [[Encyclopedia Mysenvaria/Geography/Stars/Star Systems/Quickening System|First Molecules Star]].
 # Compound Gods
 ## A
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Compound Gods/God of Aspartic Acid|God of Aspartic Acid]]

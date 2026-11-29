@@ -26,6 +26,8 @@ title: "Example Article" # The title of the article.
 aliases: # A list of aliases for the title.
   - "Example"
 draft: false # Optional. Defaults to false. If `true` the page does not render on the website.
+tags: # Necessary. All articles must have at least one tag.
+  - example
 link: "page_link" # Optional. If not included it defaults to the generic wikilink for the article. Programs use this to refer to the page in generated articles.
 enableToc: true # Whether or not to render a Table of Contents on the article.
 type: article # The type of article. Defaults to `article`. Accepts: `article`, `index`, `ledger`, `private`, `addendum`, `canvas`, or `template`.
@@ -34,6 +36,8 @@ type: article # The type of article. Defaults to `article`. Accepts: `article`, 
 "page_link": "[[Meta/Metadata|Metadata]]"
 %%
 ```
+
+For a list of viable tags see: [[Meta/Writing Guidelines/Tags|Tags]].
 # Status
 ```YAML
 status: # Status contains data used to gauge an articles lore content.
@@ -63,6 +67,7 @@ Status is required on articles of the types: `article`, `index`, `addendum`, `ca
 Anytime a `date` is asked for it is written as `[year,day]`, where day can be omitted for less precision. Day is any number between 1 and 360 (As a single year in Mysenvar consists of 360 days) and year can be any number, including negatives. For example, `[-360,56]` means the 56th day of the year 360 BT (Before Treaty), whereas `[360,56]` means the 56th day of the year 360 AT (After Treaty).
 
 When the metadata aggregator reads a date it writes it into `extracted_metadata.json` as a set of fields, so programs and indexes can read any part of it directly (for example `star[].publications[0].date.decade`):
+
 ```json
 "date": {
   "original": [-178, 329],            // The date exactly as written on the page.
@@ -78,123 +83,6 @@ When the metadata aggregator reads a date it writes it into `extracted_metadata.
   "formal_without_year": "59th of Winter",
   "informal": "-178-329"
 }
-```
-
-# Tags
-Tags are broken into two groups: **topics** and **subjects**. Topics are broad and overarching, but also straightforward in what articles they should apply to. Every article should have *at least one* topic tag. Subjects are more narrow in the topics which they cover. Not every article is required to have a subject tag.
-## Topics
-
-```yaml
----
-tags:
-###
-# These are meta tags: they are used to tag articles which cover meta topics.
-###
-  - topic/meta # This article covers a general meta topic.
-  - topic/meta/writing_guidelines # This article covers something relating to the Encyclopedia's writing guidelines.
-  - topic/meta/ledger # This article is a Lore Ledger; a changelog for the Encyclopedia.
-  - topic/meta/addendum # This article is an addendum; articles providing meta information on non-meta pages.
-###
-# These are the art tags:
-###
-  - topic/art # This article covers a topic relating to the arts.
-  - topic/art/game # This article covers something related to the art of games.
-  - topic/art/music # This article covers something related to the art of music.
-  - topic/art/cuisine # This article covers something related to the art of food.
-  - topic/art/literature # This article covers something related to the art of literary works.
-  - topic/art/literature/non-fiction # This article covers something related to the art of non-fiction literary works.
-  - topic/art/literature/fiction # This article covers something related to the art of fictional literary works.
-  - topic/art/performance # This article covers something related to the art of performative arts.
-  - topic/art/visual # This article covers something related to the visual arts.
-###
-# These are the biology tags:
-###
-  - topic/biology # This article covers a topic relating to biology.
-  - topic/biology/organism # This article covers a specific organism.
-  - topic/biology/animal # This article covers a specific taxon of animal.
-  - topic/biology/disorder # This page covers a specific disease or affliction.
-###
-# These are the culture tags:
-###
-  - topic/culture # This article covers a topic relating to the humanities.
-  - topic/culture/belief # This article covers a certain belief system.
-  - topic/culture/ethnicity # This article covers a certain ethnic group.
-  - topic/culture/holiday # This article covers a certain holiday or group of holidays.
-  - topic/culture/language # This article covers a certain language or language family.
-  - topic/culture/occupation # This article covers a certain occupation.
-  - topic/culture/organization # This article covers a certain organization.
-###
-# These are the geography tags:
-###
-  - topic/geography # This article covers a topic relating to the Plane's geography.
-  - topic/geography/natural # This article covers a certain natural geographical feature or phenomenon.
-  - topic/geography/abstract # This article covers a certain abstract geographical feature or phenomenon.
-  - topic/geography/artificial # This article covers a certain artificial geographical feature or phenomenon.
-  - topic/geography/astrography # This article covers a particular star or star system.
-###
-# These are the history tags:
-###
-  - topic/history # This article covers a topic relating to history.
-  - topic/history/god-war_era # This article covers events which occurred during the God-War Era.
-  - topic/history/post-war_era # This article covers events which occurred during the Post-War Era.
-  - topic/history/golden_age # This article covers events which occurred during the Golden Age.
-  - topic/history/modern_era # This article covers events which occurred during the Modern Era.
-  - topic/history/biography # This article covers the lives of a particular person or persons.
-  - topic/history/decade # This article covers a specific decade of history.
-  - topic/history/century # This article covers a specific century of history.
-###
-# These are the science tags:
-###
-  - topic/science # This article covers a topic relating to the sciences.
-  - topic/science/branch # This article covers a particular scientific branch.
-  - topic/science/phenomenon # This article covers a specific scientific phenomenon.
-  - topic/science/model # This article covers a specific scientific model.
-  - topic/science/technology # This article covers a particular technology.
-  - topic/science/conjecture # This article covers a particular conjectural topic.
----
-```
-## Subjects
-```yaml
----
-tags:
-# These tags are used for articles which cover information regaring Gods.
-  - subject/god # This article covers information regarding Gods.
-  - subject/god/higher-god # This article covers information regarding higher-Gods.
-  - subject/god/lesser-god # This article covers information regarding lesser-Gods.
-  - subject/god/molecular_god # This article covers information regarding Gods of the chemical compounds.
-  - subject/god/isotope_god # This articles covers information regarding Gods of isotopes.
-  - subject/god/elemental_god # This article covers information regarding Gods of the elements.
-  - subject/god/energy_god # This article covers information regarding Gods of energies.
-  - subject/god/reaction_god # This article covers information regarding Gods of chemical reactions.
-  - subject/god/phenomena_god # This article covers information regarding Gods of phenomena.
-  - subject/god/silent_god # This article covers information regarding Gods who haven't published a star.
-  - subject/god/outspoken_god # This article covers information regarding Gods who have published stars.
-  - subject/god/unknown # This article covers information regarding a God of which not particularly much is known.
-# These tags are used for articles which cover information regarding half-Gods.
-  - subject/half-god # This article covers information regarding Half-Gods.
-  - subject/half-god/demi-god # This article covers information regarding Demi-Gods.
-  - subject/half-god/womb-god # This article covers information regarding Womb-Gods.
-# These tags are used for articles which cover information regarding stars. 
-  - subject/star # This article covers information regarding stars.
-  - subject/star/host # This article covers information regarding the host of a star system.
-  - subject/star/child # This article covers information regarding a child star in a star system.
-  - subject/star_system # This article covers information regarding a star system.
-  - subject/star_family # This article covers information regarding a specific kind of star.
-# These tags are used for articles which cover information specifically relating to one or more of the Plane's sophonts.
-  - subject/humans # This article covers information regarding an aspect of humans.
-  - subject/elves # This article covers information regarding an aspect of elves.
-  - subject/dwarves # This article covers information regarding an aspect of dwarves.
-# These tags are used for articles covering literary works.
-  - subject/literature/genre # This article covers information regarding a literary genre.
-  - subject/literature/genre/non-fiction # This article covers a literary work of the genre: fiction.
-  - subject/literature/genre/fiction # This article covers a literary work of the genre: non-fiction.
-# These tags are used for misc. subjects.
-  - subject/old_world # This article covers information which occurred in the Old World.
-  - subject/new_world # This article covers information which occurred in the New World.
-  - subject/war # This article covers information regarding a war.
-  - subject/linguistics # This article covers information regarding the study of linguistics
-  - subject/conspiracy_theory # This articles covers information regarding a conspiracy theory.
----
 ```
 # Subpage Example
 ```yaml
@@ -385,6 +273,7 @@ index:
       Publisher(s): star[].publications[0].publishers # A list is written with commas between its items.
 ---
 ```
+
 A table has one row per page, unless a column reads a list with `[]`, like `star[].name` above. Then every item of that list is a row of its own (one row per star), and every path that starts with that list (`star[]...`, in `columns`, `include`, `exclude` and `order` alike) reads from that row's own item. So `star[].publications[].date` in `include` above picks out individual stars, not whole pages.
 # Callout Notes Example
 It's possible to add notes to [[Meta/Writing Guidelines/Callouts|callouts]]. These notes are primarily used on status callouts to help readers and writers understand why the page has the status' it does.

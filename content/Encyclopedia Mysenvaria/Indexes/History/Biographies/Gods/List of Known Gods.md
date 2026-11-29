@@ -1,5 +1,5 @@
 ---
-title: "List of Gods"
+title: "List of Known Gods"
 enableToc: true
 tags:
   - topic/history/biography
@@ -20,7 +20,7 @@ index:
         group: first_letter
 ---
 
-The following is an index of all [[Encyclopedia Mysenvaria/Science/Phenomena/Gods|Gods]], sorted alphabetically.
+The following is an index of all known [[Encyclopedia Mysenvaria/Science/Phenomena/Gods|Gods]] sorted alphabetically.
 # Gods
 ## A
 - God of Actinium

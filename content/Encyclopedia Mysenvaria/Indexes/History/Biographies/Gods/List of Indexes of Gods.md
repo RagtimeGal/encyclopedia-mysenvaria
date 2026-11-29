@@ -21,12 +21,12 @@ index:
       - by: title
 ---
 
-The following is an index of indexes which list [[Encyclopedia Mysenvaria/Science/Phenomena/Gods|Gods]], sorted alphabetically.
+The following is an index of indexes regarding [[Encyclopedia Mysenvaria/Science/Phenomena/Gods|Gods]] which is sorted alphabetically.
 # Indexes of Gods
-- [[Encyclopedia Mysenvaria/Indexes/History/Biographies/Gods/List of Compound Gods|List of Compound Gods]]
+- [[Encyclopedia Mysenvaria/Indexes/History/Biographies/Gods/List of Molecular Gods|List of Molecular Gods]]
 - [[Encyclopedia Mysenvaria/Indexes/History/Biographies/Gods/List of Elemental Gods|List of Elemental Gods]]
 - [[Encyclopedia Mysenvaria/Indexes/History/Biographies/Gods/List of Energy Gods|List of Energy Gods]]
-- [[Encyclopedia Mysenvaria/Indexes/History/Biographies/Gods/List of Gods|List of Gods]]
+- [[Encyclopedia Mysenvaria/Indexes/History/Biographies/Gods/List of Known Gods|List of Known Gods]]
 - [[Encyclopedia Mysenvaria/Indexes/History/Biographies/Gods/List of Higher-Gods|List of Higher-Gods]]
 - [[Encyclopedia Mysenvaria/Indexes/History/Biographies/Gods/List of Indexes of Gods|List of Indexes of Gods]]
 - [[Encyclopedia Mysenvaria/Indexes/History/Biographies/Gods/List of Lesser-Gods|List of Lesser-Gods]]

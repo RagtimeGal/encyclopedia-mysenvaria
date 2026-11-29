@@ -3,6 +3,7 @@ title: "Immune System"
 enableToc: true
 tags:
   - topic/science/phenomenon
+  - subject/anatomy
 type: article
 status:
   scope: brief
