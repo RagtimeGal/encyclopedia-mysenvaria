@@ -20,6 +20,12 @@ ledger_data:
 There's ben a lot of progress on the Encyclopedia these last two weeks since the last ledger! A lot of it has been on the backend, but there's also been some good progress on geography-related articles! I think between now and the next ledger I'm going to be updating the site to Quartz v5 and perhaps reformatting the actual layout of the website itself.
 
 This week also saw the reintroduction of the writing guidelines page, with changes to the formatting and guidelines.
+
+There's a new topic in science: conjecture. This is for theories which have not been proved like phenomenon or scientific models.
+
+Hatnotes across articles are now generated based on the article's metadata too.
+
+The Featured Article & Fun Facts block has also been completely revamped to no longer work by pushing to the repo every day.
 # Changes
 - [Commit dd707c8: "New `outdated` Callout"](https://github.com/RagtimeGal/encyclopedia-mysenvaria/commit/dd707c8569cea73dc50193927e76e0597240a36d)
 - [Commit 11cfbc3: "Update .gitignore"](https://github.com/RagtimeGal/encyclopedia-mysenvaria/commit/11cfbc3a929f865621618e4cf69a0e42917f5370)
