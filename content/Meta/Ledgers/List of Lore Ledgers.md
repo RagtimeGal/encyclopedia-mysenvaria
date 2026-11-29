@@ -29,7 +29,7 @@ index:
 The following article serves as an index of the Encyclopedia's Lore Ledgers. Lore Ledgers are [[Meta/Meta|meta]] overviews of recent progress and updates across the Encyclopedia, intended to help readers explore and understand how the Encyclopedia is updated.
 # Lore Ledgers
 ## 2026
-- [[Meta/Ledgers/Ledger 26.47|Lore Ledger 26.47]]
+- [[Meta/Ledgers/Ledger 26.48|Lore Ledger 26.48]]
 - [[Meta/Ledgers/Ledger 26.46|Lore Ledger 26.46]]
 - [[Meta/Ledgers/Ledger 26.36|Lore Ledger 26.36]]
 - [[Meta/Ledgers/Ledger 26.12|Lore Ledger 26.12]]

@@ -65,9 +65,4 @@ featured_data:
 > [!note|callout-wip] [[Meta/Meta|Meta]] || This Article's a Work in Progress!
 > This article is currently actively in the process of being written, information it provides may not be canonical, accurate, or otherwise coherent. Think it's in urgent need of completion? File a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 
-> [!warning|callout-names] [[Meta/Meta|Meta]] || Placeholders Ahead!
-> Some names mentioned in this article are placeholders. Placeholder names may resemble the names of real people, places, or things. They may also be direct descriptions of whatever they are naming. Some may even be random strings of letters or numbers.
->
-> Temporary placeholders are used because conlanging is hard. If you've discovered a name which has the perfect opportunity to be updated please file a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
-
 The [[Encyclopedia Mysenvaria/Science/Phenomena/Gods|Gods]] of Past, Present, and Future, sometimes referred to as the Time Trinity, are Lesser Gods created by the [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of Matter, Energy, Time, and Space|God of Time]] as a way to subdivide their domain. The three operate very similarly and often appear together rather than apart.

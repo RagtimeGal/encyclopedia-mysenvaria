@@ -1430,10 +1430,10 @@ hatnotes:
 "hatnote1": "[[Encyclopedia Mysenvaria/Indexes/History/Biographies/Gods/List of Elemental Gods|List of Elemental Gods]]"
 %%
 
-> [!note|callout-empty] [[Meta/Meta|Meta]] || Here be Dragons!
-> This article provides no information on its given topic, it's an empty page. Think it's in urgent need of expansion? File a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
+> [!note|callout-stub] [[Meta/Meta|Meta]] || This Article's a Stub!
+> This article provides a short overview of its topic but it needs to be more comprehensive before being considered complete. Think it's in urgent need of development? File a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 
-> [!hatnote|see-also] *See also: [[Encyclopedia Mysenvaria/Indexes/History/Biographies/Gods/List of Elemental Gods|List of Elemental Gods]]*
+> [!hatnote|see-also] *For a more comprehensive list see: [[Encyclopedia Mysenvaria/Indexes/History/Biographies/Gods/List of Elemental Gods|List of Elemental Gods]]*
 
 Elemental [[Encyclopedia Mysenvaria/Science/Phenomena/Gods|Gods]] are those created by the [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of Matter, Energy, Time, and Space|God of Matter]] to preside over the [[Encyclopedia Mysenvaria/Science/Models/Material|material elements]]. The creation of the Elemental Gods is documented in the [[Encyclopedia Mysenvaria/Geography/Stars/Star Systems/Quickening System|First Lessers Star]]. The Elemental Gods are also the first Gods created through the process of domain subdivision following the creation of the Creation Quadrinity.
 

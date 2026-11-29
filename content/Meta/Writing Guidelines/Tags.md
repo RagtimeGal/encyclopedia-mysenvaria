@@ -10,6 +10,9 @@ status:
   future: []
 ---
 
+> [!abstract|callout-meta-general] [[Meta/Meta|Meta]] || Fourth Wall Ahead!
+> The following article is metatextual. It provides information on what the *Encyclopedia Mysenvaria* is, how it should be used, how you can use it, and how you can help improve it.
+
 The following article serves as a list of all valid tags which can be used across the *Mysenvaria* and what they should be used for. Tags are used by a multitude of programs for a multitude of purposes.
 
 Tags are broken into two categories: **topics** and **subjects**. You can think of tags as defining books in the library. **Topics** define what shelf the book would be placed onto, it can talk about history or geography. While **subjects** define the more narrow things that the book itself discusses, like specific people or stars.

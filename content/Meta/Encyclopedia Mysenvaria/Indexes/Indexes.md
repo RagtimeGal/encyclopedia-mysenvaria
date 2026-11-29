@@ -498,6 +498,7 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - Sulfur Isotopes Star
 - [[Encyclopedia Mysenvaria/Biology/Organisms/Plants/Summoning Grass|Summoning Grass]]
 - Supercooling Star
+- [[Meta/Writing Guidelines/Tags|Tags]]
 - Tantalum Isotopes Star
 - Technetium Isotopes Star
 - Tellurium Isotopes Star
@@ -582,7 +583,6 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[Encyclopedia Mysenvaria/Geography/Natural Features/Eastern Archipelago|Eastern Archipelago]]
 - [[Encyclopedia Mysenvaria/Science/Branches/Ecology|Ecology]]
 - [[Encyclopedia Mysenvaria/Science/Phenomena/Ecosystem|Ecosystem]]
-- [[Encyclopedia Mysenvaria/History/Biographies/Gods/Elemental Gods|Elemental Gods]]
 - [[Encyclopedia Mysenvaria/Arts/Useful Arts/Literature/Non-fiction/Encounters With The Quadrinity|Encounters With The Quadrinity]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Star Systems/Ending Star System|Ending Star System]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Energy Act|Energy Act]]
@@ -605,154 +605,46 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[Encyclopedia Mysenvaria/Science/Branches/Geology|Geology]]
 - [[Encyclopedia Mysenvaria/Science/Phenomena/Glaciers|Glaciers]]
 - [[Encyclopedia Mysenvaria/History/God-War Era/God Councils|God Councils]]
-- God of Actinium
-- God of Aluminum
-- God of Americium
-- God of Antimony
-- God of Argon
-- God of Arsenic
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Compound Gods/God of Aspartic Acid|God of Aspartic Acid]]
-- God of Astatine
-- God of Barium
-- God of Berkelium
-- God of Beryllium
-- God of Bismuth
-- God of Bohrium
-- God of Boron
-- God of Bromine
-- God of Cadmium
-- God of Caesium
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Elemental Gods/God of Calcium|God of Calcium]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Compound Gods/God of Calcium Acetate|God of Calcium Acetate]]
-- God of Californium
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Elemental Gods/God of Carbon|God of Carbon]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Compound Gods/God of Carbon Dioxide|God of Carbon Dioxide]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Compound Gods/God of Carbon Disulfide|God of Carbon Disulfide]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Compound Gods/God of Carbon Monoxide|God of Carbon Monoxide]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Elemental Gods/God of Cerium|God of Cerium]]
-- God of Chlorine
-- God of Chromium
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Energy Gods/God of Chromodynamic Energy|God of Chromodynamic Energy]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Compound Gods/God of Cinnamic Acid|God of Cinnamic Acid]]
-- God of Cobalt
-- God of Copernicium
-- God of Copper
-- God of Curium
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Compound Gods/God of Cyclopentadecanolide|God of Cyclopentadecanolide]]
-- God of Darmstadtium
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Compound Gods/God of Diethyl Dixanthogen Disulfide|God of Diethyl Dixanthogen Disulfide]]
-- God of Dubnium
-- God of Dysprosium
-- God of Einsteinium
-- God of Erbium
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Compound Gods/God of Ethionamide|God of Ethionamide]]
-- God of Europium
-- God of Fermium
-- God of Flerovium
-- God of Fluorine
-- God of Francium
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Phenomena Gods/Gods of Earth/God of Fulgurite|God of Fulgurite]]
-- God of Gadolinium
-- God of Gallium
-- God of Germanium
-- God of Gold
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Phenomena Gods/Gods of Earth/God of Greenschist|God of Greenschist]]
-- God of Hafnium
-- God of Hassium
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Phenomena Gods/Gods of Weather/God of Heat Lightning|God of Heat Lightning]]
-- God of Helium
-- God of Holmium
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Elemental Gods/God of Hydrogen|God of Hydrogen]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Compound Gods/God of Hydrogen Cyanide|God of Hydrogen Cyanide]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Compound Gods/God of Hydrogen Peroxide|God of Hydrogen Peroxide]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Phenomena Gods/Gods of Earth/God of Igneous Rock|God of Igneous Rock]]
-- God of Indium
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Elemental Gods/God of Iodine|God of Iodine]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Elemental Gods/God of Iridium|God of Iridium]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Elemental Gods/God of Iron|God of Iron]]
-- God of Krypton
-- God of Lanthanum
-- God of Lawrencium
-- God of Lead
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Phenomena Gods/Gods of Weather/God of Lightning|God of Lightning]]
-- God of Lithium
-- God of Livermorium
-- God of Lutetium
-- God of Magnesium
-- God of Manganese
-- God of Meitnerium
-- God of Mendelevium
-- God of Mercury
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Phenomena Gods/Gods of Earth/God of Metapsammite|God of Metapsammite]]
-- God of Molybdenum
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Compound Gods/God of Molybdenum Bromide|God of Molybdenum Bromide]]
-- God of Moscovium
-- God of Neodymium
-- God of Neon
-- God of Neptunium
-- God of Nickel
-- God of Nihonium
-- God of Niobium
-- God of Nitrogen
-- God of Nobelium
-- God of Oganesson
-- God of Osmium
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Elemental Gods/God of Oxygen|God of Oxygen]]
-- God of Palladium
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Compound Gods/God of Penguinone|God of Penguinone]]
-- God of Phosphorus
-- God of Platinum
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Elemental Gods/God of Plutonium|God of Plutonium]]
-- God of Polonium
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Phenomena Gods/Gods of Earth/God of Porous Rock|God of Porous Rock]]
-- God of Potassium
-- God of Praseodymium
-- God of Promethium
-- God of Protactinium
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Phenomena Gods/Gods of Earth/God of Pyrolite|God of Pyrolite]]
-- God of Radium
-- God of Radon
-- God of Rhenium
-- God of Rhodium
-- God of Roentgenium
-- God of Rubidium
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Compound Gods/God of Rubidium Perchlorate|God of Rubidium Perchlorate]]
-- God of Ruthenium
-- God of Rutherfordium
-- God of Samarium
-- God of Scandium
-- God of Seaborgium
-- God of Selenium
-- God of Silicon
-- God of Silver
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Elemental Gods/God of Sodium|God of Sodium]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Compound Gods/God of Sodium Ethyl Xanthate|God of Sodium Ethyl Xanthate]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Compound Gods/God of Sodium Formate|God of Sodium Formate]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Energy Gods/God of Sound|God of Sound]]
-- God of Strontium
-- God of Sulfur
-- God of Tantalum
-- God of Technetium
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Phenomena Gods/Gods of Earth/God of Tectonics|God of Tectonics]]
-- God of Tellurium
-- God of Tennessine
-- God of Terbium
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Compound Gods/God of Tetrahydropyridine|God of Tetrahydropyridine]]
-- God of Thallium
-- God of Thorium
-- God of Thulium
-- God of Tin
-- God of Titanium
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Compound Gods/God of Trioxidane|God of Trioxidane]]
-- God of Tungsten
-- God of Uranium
-- God of Vanadium
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Compound Gods/God of Water|God of Water]]
-- God of Xenon
-- God of Ytterbium
-- God of Yttrium
-- God of Zinc
-- God of Zirconium
 - [[Encyclopedia Mysenvaria/History/God-War Era/God-War Era|God-War Era]]
 - [[Encyclopedia Mysenvaria/Arts/Useful Arts/Literature/Non-fiction/Gods and Phonology|Gods and Phonology]]
 - [[Encyclopedia Mysenvaria/History/Golden Age/Golden Age|Golden Age]]
@@ -872,6 +764,7 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[Encyclopedia Mysenvaria/Culture/Culture|Culture]]
 - [[Encyclopedia Mysenvaria/Science/Phenomena/Day|Day]]
 - [[Encyclopedia Mysenvaria/Science/Models/Evolutionary Classification|Evolutionary Classification]]
+- [[Encyclopedia Mysenvaria/History/God-War Era/First Convening|First Convening]]
 - [[Encyclopedia Mysenvaria/Geography/Geography|Geography]]
 - [[Encyclopedia Mysenvaria/History/History|History]]
 - [[Encyclopedia Mysenvaria/Science/Phenomena/Organisms|Organisms]]
@@ -900,6 +793,7 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[Encyclopedia Mysenvaria/Geography/Stars/Effigy Star|Effigy Star]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Elder's Star|Elder's Star]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Elemental Act|Elemental Act]]
+- [[Encyclopedia Mysenvaria/History/Biographies/Gods/Elemental Gods|Elemental Gods]]
 - [[Encyclopedia Mysenvaria/Biology/Organisms/Plants/Elven Fungus|Elven Fungus]]
 - [[Encyclopedia Mysenvaria/Culture/Languages/Elven Languages|Elven Languages]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Star Systems/Elven Star System|Elven Star System]]
@@ -908,16 +802,125 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[Encyclopedia Mysenvaria/Geography/Stars/Star Systems/First Crater System|First Crater System]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Flood System/Flood Star|Flood Star]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Star Systems/Flood System|Flood System]]
+- God of Actinium
+- God of Aluminum
+- God of Americium
+- God of Antimony
+- God of Argon
+- God of Arsenic
+- God of Astatine
+- God of Barium
+- God of Berkelium
+- God of Beryllium
+- God of Bismuth
+- God of Bohrium
+- God of Boron
+- God of Bromine
+- God of Cadmium
+- God of Caesium
+- God of Californium
+- God of Chlorine
+- God of Chromium
+- God of Cobalt
+- God of Copernicium
+- God of Copper
+- God of Curium
+- God of Darmstadtium
+- God of Dubnium
+- God of Dysprosium
+- God of Einsteinium
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of Matter, Energy, Time, and Space|God of Energy]]
+- God of Erbium
+- God of Europium
+- God of Fermium
+- God of Flerovium
+- God of Fluorine
+- God of Francium
+- God of Gadolinium
+- God of Gallium
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Material State Gods#Gasses|God of Gasses]]
+- God of Germanium
+- God of Gold
+- God of Hafnium
+- God of Hassium
+- God of Helium
+- God of Holmium
+- God of Indium
+- God of Krypton
+- God of Lanthanum
+- God of Lawrencium
+- God of Lead
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Material State Gods#Liquids|God of Liquids]]
+- God of Lithium
+- God of Livermorium
+- God of Lutetium
+- God of Magnesium
+- God of Manganese
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of Matter, Energy, Time, and Space|God of Matter]]
+- God of Meitnerium
+- God of Mendelevium
+- God of Mercury
+- God of Molybdenum
+- God of Moscovium
+- God of Neodymium
+- God of Neon
+- God of Neptunium
+- God of Nickel
+- God of Nihonium
+- God of Niobium
+- God of Nitrogen
+- God of Nobelium
+- God of Oganesson
+- God of Osmium
+- God of Palladium
+- God of Phosphorus
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Material State Gods#Plasma|God of Plasma]]
+- God of Platinum
+- God of Polonium
+- God of Potassium
+- God of Praseodymium
+- God of Promethium
+- God of Protactinium
+- God of Radium
+- God of Radon
+- God of Rhenium
+- God of Rhodium
+- God of Roentgenium
+- God of Rubidium
+- God of Ruthenium
+- God of Rutherfordium
+- God of Samarium
+- God of Scandium
+- God of Seaborgium
+- God of Selenium
+- God of Silicon
+- God of Silver
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Material State Gods#Solids|God of Solids]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of Matter, Energy, Time, and Space|God of Space]]
+- God of Strontium
+- God of Sulfur
+- God of Tantalum
+- God of Technetium
+- God of Tellurium
+- God of Tennessine
+- God of Terbium
+- God of Thallium
+- God of Thorium
+- God of Thulium
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of Matter, Energy, Time, and Space|God of Time]]
+- God of Tin
+- God of Titanium
+- God of Tungsten
+- God of Uranium
+- God of Vanadium
+- God of Xenon
+- God of Ytterbium
+- God of Yttrium
+- God of Zinc
+- God of Zirconium
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Energy Gods/Gods of Kinetic & Potential Energy|Gods of Kinetic & Potential Energy]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of Matter, Energy, Time, and Space|Gods of Matter, Energy, Time, and Space]]
+- [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of What Is and Is Not|Gods of What Is and Is Not]]
 - [[Encyclopedia Mysenvaria/Science/Technologies/Grafting|Grafting]]
 - [[Encyclopedia Mysenvaria/Culture/Organizations/Great Astronomy Foundation|Great Astronomy Foundation]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Afterlife System/Greater God Star|Greater God Star]]
@@ -953,13 +956,11 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[Encyclopedia Mysenvaria/Science/Phenomena/Day & Night|Day & Night]]
 - Death's Star
 - [[Encyclopedia Mysenvaria/Geography/Stars/Star Systems/Death's System|Death's System]]
-- [[Encyclopedia Mysenvaria/History/God-War Era/First Convening|First Convening]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of Past, Present, and Future|God of Future]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of Past, Present, and Future|God of Past]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of Past, Present, and Future|God of Present]]
 - [[Encyclopedia Mysenvaria/Science/Models/Godly Lineage Models|Godly Lineage Models]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of Past, Present, and Future|Gods of Past, Present, and Future]]
-- [[Encyclopedia Mysenvaria/History/Biographies/Gods/Gods of What Is and Is Not|Gods of What Is and Is Not]]
 - [[Encyclopedia Mysenvaria/Science/Phenomena/Gravity|Gravity]]
 - [[Encyclopedia Mysenvaria/Geography/Abstract Features/Harmony Line|Harmony Line]]
 - [[Encyclopedia Mysenvaria/Arts/Fine Arts/Games/Nemein|Nemein]]

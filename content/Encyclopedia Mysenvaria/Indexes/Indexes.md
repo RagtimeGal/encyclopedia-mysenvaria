@@ -102,13 +102,14 @@ The following article serves to index all of the indexes throughout the *[[Encyc
 - [[Encyclopedia Mysenvaria/Indexes/Geography/Stars/List of all Stars Published During the God-War Era|List of all Stars Published During the God-War Era]]
 
 # History
-- [[Encyclopedia Mysenvaria/Indexes/History/Biographies/Gods/List of Molecular Gods|List of Molecular Gods]]
+- [[Encyclopedia Mysenvaria/Indexes/History/Biographies/Gods/List of Deceased Gods|List of Deceased Gods]]
 - [[Encyclopedia Mysenvaria/Indexes/History/Biographies/Gods/List of Elemental Gods|List of Elemental Gods]]
 - [[Encyclopedia Mysenvaria/Indexes/History/Biographies/Gods/List of Energy Gods|List of Energy Gods]]
-- [[Encyclopedia Mysenvaria/Indexes/History/Biographies/Gods/List of Known Gods|List of Known Gods]]
 - [[Encyclopedia Mysenvaria/Indexes/History/Biographies/Gods/List of Higher-Gods|List of Higher-Gods]]
 - [[Encyclopedia Mysenvaria/Indexes/History/Biographies/Gods/List of Indexes of Gods|List of Indexes of Gods]]
+- [[Encyclopedia Mysenvaria/Indexes/History/Biographies/Gods/List of Known Gods|List of Known Gods]]
 - [[Encyclopedia Mysenvaria/Indexes/History/Biographies/Gods/List of Lesser-Gods|List of Lesser-Gods]]
+- [[Encyclopedia Mysenvaria/Indexes/History/Biographies/Gods/List of Molecular Gods|List of Molecular Gods]]
 - [[Encyclopedia Mysenvaria/Indexes/History/Biographies/Gods/List of Reaction Gods|List of Reaction Gods]]
 
 # Science

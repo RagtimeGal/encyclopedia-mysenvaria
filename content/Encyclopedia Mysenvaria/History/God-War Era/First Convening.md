@@ -19,8 +19,8 @@ event:
 "start_desc":  **[[Encyclopedia Mysenvaria/History/God-War Era/First Convening|The First Convening]]** is held by the [[Encyclopedia Mysenvaria/History/Biographies/Gods/Phenomena Gods/Gods of Earth/God of Fulgurite|God of Fulgurite]]. 20 [[Encyclopedia Mysenvaria/Science/Phenomena/Gods|Gods]], all of whom witnessed the [[Encyclopedia Mysenvaria/History/God-War Era/First Death|First Death]], are invited however only 16 arrive. The convening sees the formation of many ideas and theories regarding the [[Encyclopedia Mysenvaria/History/God-War Era/God-War Era|God-War]].
 %%
 
-> [!note|callout-wip] [[Meta/Meta|Meta]] || This Article's a Work in Progress!
-> This article is currently actively in the process of being written, information it provides may not be canonical, accurate, or otherwise coherent. Think it's in urgent need of completion? File a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
+> [!note|callout-outdated] [[Meta/Meta|Meta]] || This Article's Outdated!
+> This article is known to no longer provide a sufficiently comprehensive and up-to-date overview of its topic. Think it's in urgent need of being rewritten? File a [GitHub issue](https://github.com/RagtimeGal/encyclopedia-mysenvaria/issues/new/choose).
 
 The First Convening was a small but influential gathering of [[Encyclopedia Mysenvaria/Science/Phenomena/Gods|Gods]] organized and led by the [[Encyclopedia Mysenvaria/History/Biographies/Gods/Phenomena Gods/Gods of Earth/God of Fulgurite|God of Fulgurite]]. Attendees of the event, of which there were 16, are referred to as or otherwise given the title of First Participants. Fulgurite organized the event with the intention of gathering a diverse party of individuals to discuss the [[Encyclopedia Mysenvaria/History/God-War Era/First Death|First Death]], its immediate repercussions, and hypothesize the future of the world in the midst of the growing [[Encyclopedia Mysenvaria/History/God-War Era/God-War Era|God-War]].
 
