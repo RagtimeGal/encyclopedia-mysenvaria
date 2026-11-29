@@ -587,7 +587,7 @@ The following is a list of all articles from across the *Encyclopedia Mysenvaria
 - [[Encyclopedia Mysenvaria/Geography/Stars/Star Systems/Ending Star System|Ending Star System]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Energy Act|Energy Act]]
 - [[Encyclopedia Mysenvaria/History/Biographies/Gods/Energy Gods|Energy Gods]]
-- [[Encyclopedia Mysenvaria/Culture/Languages/Concepts/Entity (Linguistics)|Entity (Linguistics)]]
+- [[Encyclopedia Mysenvaria/Culture/Languages/Concepts/Entity (linguistics)|Entity (Linguistics)]]
 - [[Encyclopedia Mysenvaria/Geography/Stars/Evacuation Star|Evacuation Star]]
 - [[Encyclopedia Mysenvaria/Arts/Useful Arts/Literature/Non-fiction/Evolutionary Classification In The Modern World|Evolutionary Classification In The Modern World]]
 - [[Encyclopedia Mysenvaria/Culture/Occupations & Crafts/Exploring|Exploring]]

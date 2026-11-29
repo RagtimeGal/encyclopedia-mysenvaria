@@ -21,7 +21,7 @@ hatnotes:
 "hatnote1": "[[Encyclopedia Mysenvaria/Culture/Languages/Concepts/Entity (Linguistics)|Entity (Linguistics)]]"
 %%
 
-> [!hatnote|about] *For linguistic entities, see [[Encyclopedia Mysenvaria/Culture/Languages/Concepts/Entity (Linguistics)|Entity (Linguistics)]].*
+> [!hatnote|about] *For linguistic entities, see [[Encyclopedia Mysenvaria/Culture/Languages/Concepts/Entity (linguistics)|Entity (Linguistics)]].*
 
 The [[Encyclopedia Mysenvaria/Science/Models/Universal Strata Model|Universal Strata Model]] defines entities as physically distinct and discrete phenomena which exist in Reality as a result of the Real, and whose basal components are granted agency through [[Encyclopedia Mysenvaria/Science/Models/Relationships (model)|relationships]] governed by the Unreal. Entities can be made up of other entities, and emergent properties can arise in some entities which do not exist in their component parts. An entities attributes and properties are defined foremost by their [[Encyclopedia Mysenvaria/Science/Models/Material|material composition]], especially the most basal components of that composition.
 
