@@ -53,7 +53,7 @@ WEBHOOK_ENV = "DISCORD_FEATURED_WEBHOOK"
 THREAD_ID = ""
 FACTS_SHOWN = fbg.FACTS_SHOWN
 USERNAME = "Encyclopedia Mysenvaria"
-COLOUR = 0xD8CD00                          # the embed's side stripe
+COLOUR = 0x5EBCB7                          # the embed's side stripe
 
 LINK_RE = re.compile(r"(!?)\[\[([^\]|#]*)(?:#([^\]|]*))?(?:\|([^\]]*))?\]\]")
 

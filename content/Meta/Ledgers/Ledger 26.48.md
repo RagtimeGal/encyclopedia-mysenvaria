@@ -25,7 +25,7 @@ There's a new topic in science: conjecture. This is for theories which have not 
 
 Hatnotes across articles are now generated based on the article's metadata too.
 
-The Featured Article & Fun Facts block has also been completely revamped to no longer work by pushing to the repo every day.
+The Featured Article & Fun Facts block has also been completely revamped to no longer work by pushing to the repo every day. There is also now a program that runs once a day and sends an embed of the callout to the discord server. This also now applies to newly published lore ledgers too.
 # Changes
 - [Commit dd707c8: "New `outdated` Callout"](https://github.com/RagtimeGal/encyclopedia-mysenvaria/commit/dd707c8569cea73dc50193927e76e0597240a36d)
 - [Commit 11cfbc3: "Update .gitignore"](https://github.com/RagtimeGal/encyclopedia-mysenvaria/commit/11cfbc3a929f865621618e4cf69a0e42917f5370)
