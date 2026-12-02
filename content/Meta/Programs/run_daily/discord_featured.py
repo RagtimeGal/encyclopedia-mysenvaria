@@ -180,7 +180,7 @@ def build_message(day):
     date = time.strftime("%d %B %Y", time.gmtime(day * 86400)).lstrip("0")
 
     featured = {
-        "title": clip(f"Featured Article: {article['title']}", 256),
+        "title": clip(f"Today's Featured Article: {article['title']}", 256),
         "url": url_for(article["src_rel"]),
         "description": clip(to_discord(article["desc"], resolver), 4096),
         "color": COLOUR,
