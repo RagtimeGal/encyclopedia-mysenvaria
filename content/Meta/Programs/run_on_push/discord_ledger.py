@@ -51,6 +51,9 @@ STATE_FILE = mc.PROGRAMS / "discord_ledgers_posted.json"
 WEBHOOK_ENVS = ("DISCORD_LEDGER_WEBHOOK", "DISCORD_FEATURED_WEBHOOK")
 LEDGER_FILE_RE = re.compile(r"^Ledger (\d{2})\.(\d{2})\.md$")
 COLOUR = df.COLOUR
+# The role pinged when a ledger is announced (copied the same way as in discord_featured.py).
+# Empty for no ping; it can be the same role as the featured article's or a different one.
+PING_ROLE_ID = "1115484901278494850"
 
 
 def is_draft(path):
@@ -104,7 +107,8 @@ def build_message(path, resolver):
     embed = {"title": df.clip(title, 256), "url": url, "description": description, "color": COLOUR}
     if footer:
         embed["footer"] = {"text": footer}
-    return {"username": df.USERNAME, "embeds": [embed], "allowed_mentions": {"parse": []}}
+    return df.with_ping({"username": df.USERNAME, "embeds": [embed], "allowed_mentions": {"parse": []}},
+                        PING_ROLE_ID)
 
 
 def main():

@@ -51,6 +51,10 @@ WEBHOOK_ENV = "DISCORD_FEATURED_WEBHOOK"
 # The forum post the messages go into (the last number in the post's link). The webhook has to belong
 # to the forum channel that post is in. Leave it empty if the webhook is for an ordinary text channel.
 THREAD_ID = ""
+# The role pinged with each post (Server Settings > Roles, right-click the role > Copy Role ID; needs
+# Developer Mode on in Discord's Advanced settings). Leave it empty for no ping. The role has to be
+# mentionable, or the webhook needs the Mention Everyone permission.
+PING_ROLE_ID = "1115484901278494850"
 FACTS_SHOWN = fbg.FACTS_SHOWN
 USERNAME = "Encyclopedia Mysenvaria"
 COLOUR = 0x5EBCB7                          # the embed's side stripe
@@ -201,7 +205,15 @@ def build_message(day):
     else:
         featured["footer"] = {"text": f"Encyclopedia Mysenvaria · {date}"}
 
-    return {"username": USERNAME, "embeds": embeds, "allowed_mentions": {"parse": []}}
+    return with_ping({"username": USERNAME, "embeds": embeds, "allowed_mentions": {"parse": []}}, PING_ROLE_ID)
+
+
+def with_ping(payload, role_id):
+    """Adds a role ping above the embeds, and allows only that role to be pinged."""
+    if role_id:
+        payload["content"] = f"<@&{role_id}>"
+        payload["allowed_mentions"] = {"parse": [], "roles": [str(role_id)]}
+    return payload
 
 
 def webhook_url(webhook, thread_id=THREAD_ID):
