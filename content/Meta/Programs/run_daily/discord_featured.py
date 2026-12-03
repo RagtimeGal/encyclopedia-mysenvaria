@@ -54,7 +54,7 @@ THREAD_ID = ""
 # The role pinged with each post (Server Settings > Roles, right-click the role > Copy Role ID; needs
 # Developer Mode on in Discord's Advanced settings). Leave it empty for no ping. The role has to be
 # mentionable, or the webhook needs the Mention Everyone permission.
-PING_ROLE_ID = "1115484901278494850"
+PING_ROLE_ID = ""
 FACTS_SHOWN = fbg.FACTS_SHOWN
 USERNAME = "Encyclopedia Mysenvaria"
 COLOUR = 0x5EBCB7                          # the embed's side stripe
